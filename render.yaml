@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: signal-stack-api
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SEED_ON_BOOT
+        value: "true"
+      - key: DB_PATH
+        value: /tmp/signalstack.db
+# Notes (see README + docs/architecture.md):
+# - Render Free has no persistent disk: DB_PATH points at /tmp so the DB is
+#   rebuilt from seed/research.json on every deploy/restart, then re-crawled
+#   by the hourly scheduler. Do NOT point DB_PATH at a path that must persist.
+# - Free web services sleep after inactivity; first load after sleep takes
+#   ~30-60 s. The frontend should tolerate that (or use Render's free cron
+#   alternative: an external uptime ping — not configured here).
+# - CORS is open (cors() default) so the Vercel frontend can call this API.
+# - No secrets are needed: no API keys are used anywhere in the app.

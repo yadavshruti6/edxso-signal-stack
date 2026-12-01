@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+# Build outputs
+frontend/dist/
+# Local databases (re-seeded from seed/research.json on boot)
+backend/data/
+# Environment files (never commit secrets; .env.example is the template)
+.env
+backend/.env
+frontend/.env
+# OS / editor
+.DS_Store
+*.log
