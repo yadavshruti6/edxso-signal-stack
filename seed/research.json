@@ -1,0 +1,951 @@
+{
+  "companies": [
+    {
+      "assumptions": [
+        {
+          "assumption": "A material share of revenue comes from partner-university commissions and premium mentoring fees, in addition to any fees paid by students.",
+          "basis": "Standard study-abroad agency model in India; the revenue mix is not stated anywhere on the site."
+        },
+        {
+          "assumption": "Postgraduate (MS/MBA) applicants are a larger revenue segment than undergraduate applicants.",
+          "basis": "The site gives equal prominence to UG and PG programmes; PG demand is widely reported as the larger Indian outbound segment, but this is not verified for MeetUniversity specifically."
+        },
+        {
+          "assumption": "Enquiries and enrolments cluster around the September and January intakes of destination countries.",
+          "basis": "Standard academic calendar for the USA, UK, Canada and Australia; not stated on the site."
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Leverage Edu",
+          "reason": "End-to-end Indian study-abroad platform with AI-powered matching, loans and visa support; directly overlaps MeetUniversity's core services.",
+          "website": "https://leverageedu.com/"
+        },
+        {
+          "name": "Yocket",
+          "reason": "Indian study-abroad platform with university shortlisting tools, peer community, loans and visa support.",
+          "website": "https://yocket.com/"
+        },
+        {
+          "name": "IDP Education",
+          "reason": "Global student-placement major and IELTS co-owner with a large India counsellor network covering the same destinations.",
+          "website": "https://www.idp.com/india/"
+        },
+        {
+          "name": "LeapScholar",
+          "reason": "Bengaluru-based study-abroad platform offering counselling, IELTS prep, loans and visa support for the same Indian student audience.",
+          "website": "https://leapscholar.com/"
+        },
+        {
+          "name": "ApplyBoard",
+          "reason": "Global platform connecting students and recruitment partners with 1,500+ institutions; a technology-first substitute for agency counselling.",
+          "website": "https://www.applyboard.com/"
+        },
+        {
+          "name": "UniScholars",
+          "reason": "Mumbai-based study-abroad platform offering counselling, applications, visas, finance and accommodation.",
+          "website": "https://unischolars.com/"
+        },
+        {
+          "name": "Edwise International",
+          "reason": "Long-established Indian overseas-education consultancy covering the same destinations and services.",
+          "website": "https://www.edwiseinternational.com/"
+        },
+        {
+          "name": "CollegeDekho",
+          "reason": "Large Indian college-discovery platform whose abroad vertical competes for the same student search and counselling demand.",
+          "website": "https://www.collegedekho.com/"
+        }
+      ],
+      "description": "Indian study-abroad platform founded in 2013 that helps Indian students discover, apply to and enrol at foreign universities, with personalised counselling, test preparation, scholarship guidance and visa support.",
+      "industry": "Education technology / study-abroad counselling",
+      "interviewAnswers": [
+        {
+          "answer": "Our main lines are personalised counselling, university and course search, application assistance, test preparation, scholarship guidance and visa and immigration support. We do not publish our revenue mix, so we cannot break revenue down by line here.",
+          "basis": "verified",
+          "topic": 1
+        },
+        {
+          "answer": "Our highest-value students are Indian graduates applying for postgraduate degrees abroad and Ivy-League aspirants on our Pathfinder mentoring programme, because they use several of our services end to end.",
+          "basis": "assumed",
+          "topic": 2
+        },
+        {
+          "answer": "Students struggle to choose the right university and course from thousands of options, to write strong SOPs, to arrange finances and scholarships, and to keep up with visa rules that change frequently.",
+          "basis": "assumed",
+          "topic": 3
+        },
+        {
+          "answer": "Students choose us for one-on-one personalised guidance, mentors who have studied at top institutions worldwide, direct connections to universities, current students and alumni, and a fully online process.",
+          "basis": "verified",
+          "topic": 4
+        },
+        {
+          "answer": "Our main competitors are Leverage Edu, Yocket, IDP Education, LeapScholar and ApplyBoard, plus large consultancies such as Edwise; students also compare us with free university search sites and applying directly to universities.",
+          "basis": "verified",
+          "topic": 5
+        },
+        {
+          "answer": "Visa and post-study work rules in the UK, Canada, Australia and the US change frequently and demand shifts quickly between destinations, while AI tools are changing how students shortlist universities.",
+          "basis": "assumed",
+          "topic": 6
+        },
+        {
+          "answer": "Changes to student visa policy, post-study work rights, tuition fees and education-loan rates in our main destination countries could materially affect applications and enrolments.",
+          "basis": "assumed",
+          "topic": 7
+        },
+        {
+          "answer": "Over the next 6-12 months we want to grow postgraduate and Ivy-League mentoring enrolments, deepen scholarship and education-loan support, and improve our online counselling experience.",
+          "basis": "assumed",
+          "topic": 8
+        },
+        {
+          "answer": "Internal information that should shape decisions includes which destination countries and courses convert best, counsellor capacity by intake, and which scholarship and loan partners approve fastest.",
+          "basis": "assumed",
+          "topic": 9
+        },
+        {
+          "answer": "The system should help me decide where to focus counsellor capacity by intake, which destination countries and courses to promote, which competitors are winning students and why, and when visa or policy changes require us to change our advice.",
+          "basis": "assumed",
+          "topic": 10
+        }
+      ],
+      "key": "meetuniversity",
+      "name": "MeetUniversity",
+      "products": [
+        "Personalised counselling",
+        "University and course search (UG and PG programmes)",
+        "Application assistance (SOPs, LORs, document verification)",
+        "Test preparation (SAT, GRE, GMAT, IELTS, TOEFL)",
+        "Scholarship guidance and financial planning",
+        "Visa and immigration support",
+        "Ivy-League profile building (Pathfinder Mentoring Program)",
+        "Pre-departure and ongoing support"
+      ],
+      "segments": [
+        "Indian school students applying for undergraduate degrees abroad",
+        "Indian graduates applying for postgraduate (MS/MBA) degrees abroad",
+        "Ivy-League and top-university aspirants (premium mentoring)",
+        "Parents and families funding study abroad",
+        "Working professionals seeking overseas degrees"
+      ],
+      "sources": [
+        {
+          "category": "customer",
+          "intervalHours": 24,
+          "name": "MeetUniversity blog",
+          "reason": "Guides on UK universities, visas, costs and work options — what prospective students read before enquiring.",
+          "type": "website",
+          "url": "https://www.meetuniversity.com/blog"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 12,
+          "name": "Google News: study abroad India students",
+          "reason": "News Indian study-abroad aspirants follow: demand, destinations and policy shifts.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=study%20abroad%20India%20students&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 12,
+          "name": "Google News: UK student visa India",
+          "reason": "UK visa news directly affects the UK applicant pipeline, a core destination.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=UK%20student%20visa%20India&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 12,
+          "name": "Google News: Canada study permit India students",
+          "reason": "Canadian study-permit news affects a second core destination pipeline.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=Canada%20study%20permit%20India%20students&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 24,
+          "name": "GOV.UK Student visa guidance",
+          "reason": "Official UK student-visa rules counsellors must track for UK applicants.",
+          "type": "website",
+          "url": "https://www.gov.uk/student-visa"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Leverage Edu blog",
+          "reason": "Main competitor's content and positioning on study-abroad topics.",
+          "type": "website",
+          "url": "https://leverageedu.com/blog/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 12,
+          "name": "Google News: Leverage Edu",
+          "reason": "News on the largest Indian venture-backed competitor: funding, products, positioning.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=Leverage%20Edu&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Yocket",
+          "reason": "Competitor platform: track its tools, community features and offers.",
+          "type": "website",
+          "url": "https://yocket.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "IDP Education India",
+          "reason": "Global placement major and IELTS co-owner; track its India counselling and offers.",
+          "type": "website",
+          "url": "https://www.idp.com/india/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "LeapScholar",
+          "reason": "Fast-growing Bengaluru competitor; track its counselling, test-prep and loan products.",
+          "type": "website",
+          "url": "https://leapscholar.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "ApplyBoard",
+          "reason": "Global application platform; track its institution network and partner moves.",
+          "type": "website",
+          "url": "https://www.applyboard.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "UniScholars",
+          "reason": "Mumbai-based competitor platform; track its counselling, finance and housing offers.",
+          "type": "website",
+          "url": "https://unischolars.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Edwise International",
+          "reason": "Established consultancy competitor; track its destination and service coverage.",
+          "type": "website",
+          "url": "https://www.edwiseinternational.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "CollegeDekho",
+          "reason": "Large discovery platform whose abroad vertical competes for the same student search demand.",
+          "type": "website",
+          "url": "https://www.collegedekho.com/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "ICEF Monitor",
+          "reason": "Leading international-education industry publication: enrolment trends, policy and agent news.",
+          "type": "rss",
+          "url": "https://monitor.icef.com/feed/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "The PIE News",
+          "reason": "International-education trade publication covering policy, mobility and sector deals.",
+          "type": "rss",
+          "url": "https://thepienews.com/feed/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Google News: MeetUniversity",
+          "reason": "Any press or mentions of MeetUniversity itself.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=MeetUniversity&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "market",
+          "intervalHours": 24,
+          "name": "MeetUniversity homepage",
+          "reason": "Own positioning, offers and university network as presented to students.",
+          "type": "website",
+          "url": "https://www.meetuniversity.com/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 24,
+          "name": "MeetUniversity About page",
+          "reason": "Own mission, history and service framing.",
+          "type": "website",
+          "url": "https://www.meetuniversity.com/about"
+        },
+        {
+          "category": "market",
+          "intervalHours": 24,
+          "name": "MeetUniversity Immigration page",
+          "reason": "Own visa and immigration service offering; watch for changes in scope.",
+          "type": "website",
+          "url": "https://www.meetuniversity.com/immigration"
+        },
+        {
+          "category": "market",
+          "intervalHours": 24,
+          "name": "MeetUniversity Ivy page",
+          "reason": "Premium Ivy-League mentoring programme page (Ivy Profile Building); watch for new claims, pricing or programme changes. URL corrected 1 Dec 2026: the app.meetuniversity.com/ivyleague link is unreachable (connection failure); the same programme page on the main domain returns HTTP 200.",
+          "type": "website",
+          "url": "https://www.meetuniversity.com/ivy"
+        },
+        {
+          "category": "internal",
+          "intervalHours": 168,
+          "name": "CRM export (to be uploaded)",
+          "reason": "INTERNAL / user-provided: student enquiries, counsellor notes and conversion stages. Upload a CRM export to activate.",
+          "type": "internal",
+          "url": ""
+        },
+        {
+          "category": "internal",
+          "intervalHours": 168,
+          "name": "Counselling enquiries spreadsheet (to be uploaded)",
+          "reason": "INTERNAL / user-provided: enquiry and application tracker maintained by the team. Upload the spreadsheet to activate.",
+          "type": "internal",
+          "url": ""
+        }
+      ],
+      "verifiedFacts": [
+        {
+          "accessed": "2026-12-01",
+          "fact": "Founded in 2013 by an Ivy League alumnus and two seasoned edupreneurs, with the aim of making studying abroad accessible, personalised and hassle-free for students in India.",
+          "source": "https://www.meetuniversity.com/about"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its stated mission is to empower students to achieve their dreams of studying abroad by offering comprehensive, technology-driven educational guidance.",
+          "source": "https://www.meetuniversity.com/about"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Services listed on its About page are personalised counselling, university and course search, application assistance, test preparation (SAT, GRE, GMAT, IELTS, TOEFL) and scholarship guidance.",
+          "source": "https://www.meetuniversity.com/about"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its programme database covers undergraduate and postgraduate courses in the USA, UK, Australia, New Zealand, Canada, Singapore, Germany, France, Ireland, Italy and more.",
+          "source": "https://www.meetuniversity.com/about"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "The homepage states it works with over 1,035 trusted universities worldwide and has 13+ years of experience.",
+          "source": "https://www.meetuniversity.com/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its immigration service covers visa application assistance, document preparation and review, interview preparation, up-to-date immigration information and post-visa support.",
+          "source": "https://www.meetuniversity.com/immigration"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "It lists offices at B-4, First Floor, B Block, Sector 63, Noida, Uttar Pradesh 201301 and at Ground Floor, Chromium, Jogeshwari-Vikhroli Link Rd, Andheri East, Mumbai, Maharashtra 400076, with contact +91 8375034794 and connect@meetuniversity.com.",
+          "source": "https://www.meetuniversity.com/about"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its Ivy page describes the Pathfinder Mentoring Program for Ivy-League admissions and states a 95% success rate for students securing admissions to their dream schools, and 10+ years of guiding students to top global universities.",
+          "source": "https://app.meetuniversity.com/ivyleague?src=metaads"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its blog publishes guides on UK universities, student expenses in the UK, UK student visa requirements and work opportunities for international students.",
+          "source": "https://www.meetuniversity.com/blog"
+        }
+      ],
+      "website": "https://www.meetuniversity.com"
+    },
+    {
+      "assumptions": [
+        {
+          "assumption": "Services is the fastest-growing profit contributor, while iPhone remains the largest revenue line.",
+          "basis": "Widely reported from Apple's results releases; not verified from a source opened in this task."
+        },
+        {
+          "assumption": "A large share of new iPhone buyers already own another Apple device, so ecosystem lock-in drives repeat purchases.",
+          "basis": "Follows from Apple's integrated hardware-software-services strategy; the exact share is not published."
+        },
+        {
+          "assumption": "India is a priority growth market for retail expansion and manufacturing.",
+          "basis": "Public reporting on Apple Stores and manufacturing in India; not verified from a source opened in this task."
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Samsung",
+          "reason": "Only rival matching Apple product-for-product: Galaxy phones, tablets, watches, laptops and services.",
+          "website": "https://www.samsung.com/in/"
+        },
+        {
+          "name": "Google",
+          "reason": "Android runs most of the world's smartphones and Pixel phones, Pixel Watch and Gemini compete directly with iPhone, Watch and Apple Intelligence.",
+          "website": "https://store.google.com/category/phones"
+        },
+        {
+          "name": "Xiaomi",
+          "reason": "High-volume Android rival competing on price-performance across phones, tablets and wearables.",
+          "website": "https://www.mi.com/"
+        },
+        {
+          "name": "Spotify",
+          "reason": "Largest music-streaming rival to Apple Music and a key App Store policy adversary.",
+          "website": "https://www.spotify.com/"
+        }
+      ],
+      "description": "American multinational technology company that designs and sells consumer electronics, software and online services, best known for iPhone, Mac, iPad and the App Store ecosystem.",
+      "industry": "Consumer electronics / technology",
+      "interviewAnswers": [
+        {
+          "answer": "Our business lines are iPhone, Mac, iPad, Wearables, Home and Accessories, and Services including the App Store, Apple Music, Apple TV, iCloud and Apple Pay.",
+          "basis": "verified",
+          "topic": 1
+        },
+        {
+          "answer": "Our highest-value customers are iPhone owners who buy across the ecosystem — Mac, iPad, Watch and AirPods — and subscribe to services; we also serve education, small business, enterprise and government customers.",
+          "basis": "verified",
+          "topic": 2
+        },
+        {
+          "answer": "Customers want longer battery life and durability, AI features that work reliably, fairer App Store terms for developers, and easier repair and upgrade options.",
+          "basis": "assumed",
+          "topic": 3
+        },
+        {
+          "answer": "Customers choose Apple because the hardware, operating systems, apps and services are designed to work together, with privacy protections and support through Apple Stores and AppleCare.",
+          "basis": "verified",
+          "topic": 4
+        },
+        {
+          "answer": "Our main competitors are Samsung and Google in phones, Microsoft and PC makers such as Lenovo, HP and Dell in computers, and Spotify, Amazon and Google in services.",
+          "basis": "verified",
+          "topic": 5
+        },
+        {
+          "answer": "AI assistants are becoming the main interface on devices, regulators are reshaping app stores and payments, and supply chains and tariffs affect device pricing.",
+          "basis": "assumed",
+          "topic": 6
+        },
+        {
+          "answer": "Regulation of the App Store and AI, shifts in smartphone demand, and component or tariff costs could materially affect our business.",
+          "basis": "assumed",
+          "topic": 7
+        },
+        {
+          "answer": "Over the next 6-12 months our priorities are advancing Apple Intelligence across devices, growing services subscriptions, and launching new hardware generations.",
+          "basis": "assumed",
+          "topic": 8
+        },
+        {
+          "answer": "Internal information that should shape decisions includes product sales mix by region, services attach rates, App Store trends, and supply and inventory positions.",
+          "basis": "assumed",
+          "topic": 9
+        },
+        {
+          "answer": "The system should help leadership decide where to invest in AI features, how to respond to regulatory and competitor moves, which markets and segments to prioritise, and when to adjust pricing or the product roadmap.",
+          "basis": "assumed",
+          "topic": 10
+        }
+      ],
+      "key": "apple",
+      "name": "Apple",
+      "products": [
+        "iPhone",
+        "Mac",
+        "iPad",
+        "Apple Watch",
+        "AirPods",
+        "Apple TV",
+        "HomePod",
+        "Apple Vision Pro",
+        "App Store",
+        "Apple Music",
+        "Apple TV",
+        "Apple Arcade",
+        "Apple Fitness+",
+        "Apple News+",
+        "Apple Podcasts",
+        "Apple Books",
+        "iCloud+",
+        "Apple Pay",
+        "AppleCare"
+      ],
+      "segments": [
+        "Premium consumers (iPhone/Mac/iPad buyers)",
+        "Services subscribers (Music, TV, iCloud, Arcade)",
+        "Education institutions",
+        "Small and mid-size businesses",
+        "Enterprise customers",
+        "Government customers",
+        "App developers (App Store)",
+        "Creative professionals (Final Cut Pro, Logic Pro)"
+      ],
+      "sources": [
+        {
+          "category": "customer",
+          "intervalHours": 24,
+          "name": "Apple Support",
+          "reason": "What customers struggle with: support topics, repairs and service programmes.",
+          "type": "website",
+          "url": "https://support.apple.com/"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 12,
+          "name": "Google News: Apple iPhone",
+          "reason": "Customer-facing iPhone news: reviews, demand signals and reception of new models.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=Apple%20iPhone&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Samsung India",
+          "reason": "Closest end-to-end rival: track Galaxy launches, pricing and offers in India.",
+          "type": "website",
+          "url": "https://www.samsung.com/in/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Google Store phones",
+          "reason": "Pixel phones and Google hardware: track Pixel launches and pricing.",
+          "type": "website",
+          "url": "https://store.google.com/category/phones"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Xiaomi",
+          "reason": "High-volume Android rival: track its phones, tablets and wearables.",
+          "type": "website",
+          "url": "https://www.mi.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Spotify",
+          "reason": "Largest music-streaming rival to Apple Music and App Store policy counterpart.",
+          "type": "website",
+          "url": "https://www.spotify.com/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Apple Newsroom RSS",
+          "reason": "Official Apple announcements: product launches, results and corporate news.",
+          "type": "rss",
+          "url": "https://www.apple.com/newsroom/rss-feed.rss"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "9to5Mac",
+          "reason": "Apple-focused news: leaks, software betas and product coverage.",
+          "type": "rss",
+          "url": "https://9to5mac.com/feed/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "MacRumors",
+          "reason": "Apple news and rumours: upcoming products and supply-chain reports.",
+          "type": "rss",
+          "url": "https://www.macrumors.com/feed/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Macworld",
+          "reason": "Apple product news, reviews and buying advice.",
+          "type": "rss",
+          "url": "https://www.macworld.com/feed"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "AppleInsider",
+          "reason": "Apple news, analysis and earnings coverage.",
+          "type": "rss",
+          "url": "https://appleinsider.com/rss/news"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Daring Fireball",
+          "reason": "Influential Apple commentary and analysis by John Gruber.",
+          "type": "rss",
+          "url": "https://daringfireball.net/feeds/main"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Google News: Apple earnings",
+          "reason": "Earnings, results and analyst reaction to Apple performance.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=Apple%20earnings&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "market",
+          "intervalHours": 24,
+          "name": "Apple Services page",
+          "reason": "Own services line-up: TV, Music, Arcade, Fitness+, News+, Podcasts, Books.",
+          "type": "website",
+          "url": "https://www.apple.com/services/"
+        },
+        {
+          "category": "internal",
+          "intervalHours": 168,
+          "name": "Internal sales data (to be uploaded)",
+          "reason": "INTERNAL / user-provided: sales by product, region and channel. Upload an export to activate.",
+          "type": "internal",
+          "url": ""
+        },
+        {
+          "category": "internal",
+          "intervalHours": 168,
+          "name": "Customer feedback export (to be uploaded)",
+          "reason": "INTERNAL / user-provided: support and review feedback. Upload an export to activate.",
+          "type": "internal",
+          "url": ""
+        }
+      ],
+      "verifiedFacts": [
+        {
+          "accessed": "2026-12-01",
+          "fact": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, founded on 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne.",
+          "source": "https://en.wikipedia.org/wiki/Apple_Inc."
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Apple is a public company traded on Nasdaq as AAPL and is a component of the Nasdaq-100, Dow Jones and S&P 500 indices.",
+          "source": "https://en.wikipedia.org/wiki/Apple_Inc."
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its products include iPhone, iPad, Mac, Apple Watch, AirPods, Apple TV, HomePod and Apple Vision Pro, and its services include the App Store, Apple Music, Apple Pay, Apple TV and iCloud.",
+          "source": "https://en.wikipedia.org/wiki/Apple_Inc."
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Apple operates 540 Apple Stores (2026) and serves customers worldwide.",
+          "source": "https://en.wikipedia.org/wiki/Apple_Inc."
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Wikipedia's infobox lists 2026 revenue of US$479 billion for Apple.",
+          "source": "https://en.wikipedia.org/wiki/Apple_Inc."
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Apple's services page lists Apple TV, Apple Music, Apple Arcade, Apple Fitness+, Apple News+, Apple Podcasts and Apple Books.",
+          "source": "https://www.apple.com/services/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "The Apple Newsroom RSS feed is a live Atom feed publishing company announcements, including fourth-quarter results and new MacBook Pro models.",
+          "source": "https://www.apple.com/newsroom/rss-feed.rss"
+        }
+      ],
+      "website": "https://www.apple.com"
+    },
+    {
+      "assumptions": [
+        {
+          "assumption": "Most revenue comes from active F&O and intraday traders rather than long-term delivery investors, since equity delivery is free.",
+          "basis": "Follows directly from the published pricing (Rs.0 delivery, Rs.20 F&O/intraday); the exact split is not published."
+        },
+        {
+          "assumption": "Customer acquisition is largely organic and word-of-mouth, with minimal paid marketing.",
+          "basis": "Consistent with Zerodha's stated no-gimmick, no-spam philosophy and the founders' public statements; not verified from a source opened in this task."
+        },
+        {
+          "assumption": "F&O trading volumes are sensitive to SEBI margin and regulatory changes.",
+          "basis": "Well-documented market dynamic for Indian brokers; not specific to Zerodha's internal data."
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Groww",
+          "reason": "Largest Indian broker by active clients in 2026; beginner-friendly app covering stocks, mutual funds, US stocks and gold.",
+          "website": "https://groww.in/"
+        },
+        {
+          "name": "Upstox",
+          "reason": "Tech-forward discount broker backed by Ratan Tata as an early investor, strong with active traders.",
+          "website": "https://upstox.com/"
+        },
+        {
+          "name": "Angel One",
+          "reason": "Large hybrid broker combining discount pricing with research and advisory-led features.",
+          "website": "https://www.angelone.in/"
+        },
+        {
+          "name": "Dhan",
+          "reason": "Trader-first discount broker with Rs.0 delivery, advanced option-chain and TradingView tools.",
+          "website": "https://dhan.co/"
+        }
+      ],
+      "description": "Indian discount stockbroker offering online trading and investing in stocks, derivatives, mutual funds, ETFs and bonds through its Kite platform, with free investor education via Varsity.",
+      "industry": "Financial services / stockbroking (fintech)",
+      "interviewAnswers": [
+        {
+          "answer": "Our revenue comes from brokerage on intraday and F&O trades (flat Rs.20 or 0.03% per order) plus value-added services; equity delivery and direct mutual funds are free, and we do not publish a detailed revenue split.",
+          "basis": "verified",
+          "topic": 1
+        },
+        {
+          "answer": "Our highest-value customers are active traders who trade frequently in F&O and intraday, and long-term investors who hold large portfolios on Kite and Coin.",
+          "basis": "assumed",
+          "topic": 2
+        },
+        {
+          "answer": "Customers want a platform that stays fast and stable on volatile, high-volume days, clearer risk education for options trading, and simpler tax reporting.",
+          "basis": "assumed",
+          "topic": 3
+        },
+        {
+          "answer": "Customers choose Zerodha for Rs.0 equity delivery brokerage, transparent flat pricing, the Kite platform, free Varsity education, and our no-spam, customer-first approach.",
+          "basis": "verified",
+          "topic": 4
+        },
+        {
+          "answer": "Our main competitors are Groww, Upstox, Angel One and Dhan among discount brokers, and full-service brokers such as ICICI Direct for customers who want research and advisory.",
+          "basis": "verified",
+          "topic": 5
+        },
+        {
+          "answer": "SEBI rules on F&O margins and trading, the growth of first-time retail investors, and competition from new brokers and super-apps are the big market changes.",
+          "basis": "assumed",
+          "topic": 6
+        },
+        {
+          "answer": "Tighter SEBI regulation of derivatives, market downturns that reduce trading activity, and platform outages on volatile days could materially affect the business.",
+          "basis": "assumed",
+          "topic": 7
+        },
+        {
+          "answer": "Over the next 6-12 months we want to keep Kite fast and reliable, grow Coin and mutual-fund investing, expand investor education through Varsity, and deepen the ecosystem of partner products.",
+          "basis": "assumed",
+          "topic": 8
+        },
+        {
+          "answer": "Internal information that should shape decisions includes active-client and trading-volume trends, which products drive engagement, support-ticket themes, and platform performance on volatile days.",
+          "basis": "assumed",
+          "topic": 9
+        },
+        {
+          "answer": "The system should help us decide where to invest in platform reliability, which products to build or promote, how to respond to SEBI changes and competitor pricing, and how to keep new investors from taking excessive risk.",
+          "basis": "assumed",
+          "topic": 10
+        }
+      ],
+      "key": "zerodha",
+      "name": "Zerodha",
+      "products": [
+        "Kite (trading platform, web and mobile)",
+        "Coin (direct mutual funds)",
+        "Console (back-office, portfolio and tax reporting)",
+        "Varsity (free stock-market education)",
+        "Kite Connect API (algo/automation)",
+        "Sentinel (price alerts)",
+        "TradingQ&A (investor community)",
+        "Rainmatter (fintech fund and incubator)",
+        "Ecosystem partners: Sensibull, Streak, smallcase, Ditto, Tijori"
+      ],
+      "segments": [
+        "Retail long-term investors (equity delivery, mutual funds)",
+        "Active intraday and F&O traders",
+        "First-time investors",
+        "Mutual-fund investors (Coin)",
+        "Developers and algo traders (Kite Connect API)",
+        "Non-resident Indians (NRI accounts)"
+      ],
+      "sources": [
+        {
+          "category": "customer",
+          "intervalHours": 24,
+          "name": "Zerodha Varsity",
+          "reason": "Free education hub customers use; tracks what retail investors are learning and asking about.",
+          "type": "website",
+          "url": "https://zerodha.com/varsity/"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 24,
+          "name": "TradingQ&A community",
+          "reason": "India's most active trading and investment community; direct view of customer questions and pain points.",
+          "type": "website",
+          "url": "https://tradingqna.com/"
+        },
+        {
+          "category": "customer",
+          "intervalHours": 24,
+          "name": "Zerodha pricing page",
+          "reason": "Published brokerage and charges customers compare; watch for pricing changes.",
+          "type": "website",
+          "url": "https://zerodha.com/pricing/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Groww",
+          "reason": "Largest broker by active clients in 2026; track its products, pricing and offers.",
+          "type": "website",
+          "url": "https://groww.in/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Upstox",
+          "reason": "Trader-focused discount-broker rival; track its platform and pricing moves.",
+          "type": "website",
+          "url": "https://upstox.com/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Angel One",
+          "reason": "Hybrid broker rival with research and advisory; track its pricing and features.",
+          "type": "website",
+          "url": "https://www.angelone.in/"
+        },
+        {
+          "category": "competitor",
+          "intervalHours": 24,
+          "name": "Dhan",
+          "reason": "Trader-first discount-broker rival; track its tools and pricing.",
+          "type": "website",
+          "url": "https://dhan.co/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Zerodha Z-Connect blog RSS",
+          "reason": "Official Zerodha blog: product updates, business notes and founder posts.",
+          "type": "rss",
+          "url": "https://zerodha.com/z-connect/feed/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Zerodha Varsity RSS",
+          "reason": "New Varsity education content; signals what the firm is teaching retail investors.",
+          "type": "rss",
+          "url": "https://zerodha.com/varsity/feed/"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Google News: Zerodha",
+          "reason": "News on Zerodha itself: results, regulation, outages and product launches.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=Zerodha&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Google News: SEBI stockbroker India",
+          "reason": "SEBI regulatory news affecting all Indian brokers.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=SEBI%20stockbroker%20India&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Google News: Groww Upstox broker",
+          "reason": "Competitor news: rival broker launches, pricing and funding.",
+          "type": "news-search",
+          "url": "https://news.google.com/rss/search?q=Groww%20Upstox%20broker&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Economic Times markets RSS",
+          "reason": "Indian markets and broking-industry news.",
+          "type": "rss",
+          "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms"
+        },
+        {
+          "category": "market",
+          "intervalHours": 12,
+          "name": "Livemint Money RSS",
+          "reason": "Indian personal-finance and markets coverage.",
+          "type": "rss",
+          "url": "https://www.livemint.com/rss/money"
+        },
+        {
+          "category": "market",
+          "intervalHours": 24,
+          "name": "SEBI homepage",
+          "reason": "Regulator site: circulars, orders and investor-protection notices affecting brokers.",
+          "type": "website",
+          "url": "https://www.sebi.gov.in/"
+        },
+        {
+          "category": "internal",
+          "intervalHours": 168,
+          "name": "Trading data export (to be uploaded)",
+          "reason": "INTERNAL / user-provided: volumes, active clients and product usage. Upload an export to activate.",
+          "type": "internal",
+          "url": ""
+        },
+        {
+          "category": "internal",
+          "intervalHours": 168,
+          "name": "Support tickets export (to be uploaded)",
+          "reason": "INTERNAL / user-provided: support themes and complaints. Upload an export to activate.",
+          "type": "internal",
+          "url": ""
+        }
+      ],
+      "verifiedFacts": [
+        {
+          "accessed": "2026-12-01",
+          "fact": "Zerodha kick-started operations on 15 August 2010 with the goal of breaking barriers traders and investors face in India in terms of cost, support and technology; the name combines Zero and 'Rodha', the Sanskrit word for barrier.",
+          "source": "https://zerodha.com/about/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its homepage states 1.8+ crore customers trust Zerodha with about Rs.9 lakh crores of equity investments, making it India's largest broker and contributing to 15% of daily retail exchange volumes in India.",
+          "source": "https://zerodha.com/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "All equity delivery investments are free (Rs.0 brokerage) and all direct mutual fund investments are free; intraday and F&O trades cost a flat Rs.20 or 0.03% per executed order, whichever is lower.",
+          "source": "https://zerodha.com/pricing/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Nithin Kamath bootstrapped and founded Zerodha in 2010 and is Founder and CEO; Nikhil Kamath is co-founder and CFO and Dr Kailash Nadh is CTO.",
+          "source": "https://zerodha.com/about/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Varsity is a free and openly accessible collection of stock-market and financial lessons created by Karthik Rangappa, with no signup, no pay-wall and no ads, described as one of the largest financial education resources on the web.",
+          "source": "https://zerodha.com/varsity/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Its ecosystem includes Kite for investing, Console for back-office, Coin for mutual funds, Sensibull for options, Ditto for insurance, plus Streak, smallcase and Tijori; Rainmatter, its fintech fund and incubator, has invested in 30+ fintech startups.",
+          "source": "https://zerodha.com/"
+        },
+        {
+          "accessed": "2026-12-01",
+          "fact": "Individual account opening is free; for a non-BSDA demat account the annual maintenance charge is Rs.300 per year plus 18% GST, free for the first year on new resident individual accounts.",
+          "source": "https://zerodha.com/pricing/"
+        }
+      ],
+      "website": "https://zerodha.com"
+    }
+  ]
+}
