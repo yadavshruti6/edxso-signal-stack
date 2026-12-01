@@ -77,8 +77,10 @@ router.get('/companies/:id/dashboard', requireCompany(db), asyncHandler(async (r
       `SELECT COUNT(*) AS n FROM interview_answers a JOIN interview_questions q ON q.id = a.question_id WHERE q.company_id = ?`,
     ).get(id).n,
   };
+  // Sources per category (the Dashboard "Sources" KPI shows this breakdown, so
+  // the numbers must count sources, not developments — they add up to counts.sources).
   const byCategory = db.prepare(
-    `SELECT category, COUNT(*) AS n FROM developments WHERE company_id = ? GROUP BY category`,
+    `SELECT category, COUNT(*) AS n FROM sources WHERE company_id = ? GROUP BY category`,
   ).all(id);
   const top5 = db.prepare(
     `SELECT id, title, link, priority, dtype, category, published_at, fetched_at FROM developments

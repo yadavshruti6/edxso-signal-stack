@@ -12,7 +12,15 @@ const CATEGORIES = ['customer', 'competitor', 'market', 'internal'];
 const STATUSES = ['active', 'paused', 'dead', 'proposed'];
 
 router.get('/companies/:id/sources', requireCompany(db), asyncHandler(async (req, res) => {
-  const rows = db.prepare('SELECT * FROM sources WHERE company_id = ? ORDER BY id').all(req.company.id);
+  // Include the latest run per source: the Sources page shows "Last check" from
+  // last_run_at, and the sources table itself has no such column — the run
+  // history lives in source_runs. Same LEFT JOIN pattern as the dashboard's
+  // source_health query.
+  const rows = db.prepare(
+    `SELECT s.*, r.started_at AS last_run_at, r.status AS last_run_status
+     FROM sources s LEFT JOIN source_runs r ON r.id = (SELECT id FROM source_runs WHERE source_id = s.id ORDER BY id DESC LIMIT 1)
+     WHERE s.company_id = ? ORDER BY s.id`,
+  ).all(req.company.id);
   res.json({ sources: rows });
 }));
 
