@@ -104,11 +104,42 @@ export default function Dashboard({ activeCompany, activeId, go }) {
   }
 
   const counts = data?.counts || data || {};
-  const byCategory = data?.by_category || data?.byCategory || {};
+  // by_category arrives as an ARRAY of {category, n} rows (sources per category);
+  // convert it to a map — indexing the array by category name always yields 0.
+  const byCategoryRows = data?.by_category || data?.byCategory || [];
+  const byCategory = Array.isArray(byCategoryRows)
+    ? Object.fromEntries(byCategoryRows.map((r) => [r.category, r.n]))
+    : byCategoryRows;
   const top5 = data?.top5 || data?.top_5 || [];
-  const health = data?.source_health || data?.sourceHealth || {};
-  const lastCrawl = data?.last_crawl || data?.lastCrawl || {};
-  const nextRuns = data?.next_runs || data?.nextRuns || sched?.next_runs || sched?.nextRuns || [];
+  // source_health arrives as an ARRAY of per-source rows {id, name, status,
+  // last_run_at, last_run_status}; aggregate it into the counts this KPI reads
+  // (the backend never sends an {ok, active, failed} object).
+  const healthRows = Array.isArray(data?.source_health)
+    ? data.source_health
+    : Array.isArray(data?.sourceHealth)
+      ? data.sourceHealth
+      : [];
+  const health = {
+    ok: healthRows.filter((h) => h.last_run_status === 'ok').length,
+    failed: healthRows.filter((h) => h.last_run_status === 'failed').length,
+    partial: healthRows.filter((h) => h.last_run_status === 'partial').length,
+    never: healthRows.filter((h) => !h.last_run_at).length,
+  };
+  // last_crawl is a source_runs row {started_at, finished_at, source_id, ...} —
+  // it has no .at or .source fields. Resolve the source name from the health rows.
+  const lastCrawl = data?.last_crawl || data?.lastCrawl || null;
+  const lastCrawlAt = lastCrawl?.started_at || lastCrawl?.finished_at || lastCrawl?.at || null;
+  const lastCrawlSource =
+    (lastCrawl?.source_id != null
+      ? healthRows.find((h) => h.id === lastCrawl.source_id)?.name
+      : null) || lastCrawl?.source || null;
+  // scheduler status returns one row per company {company_name, next_brief,
+  // briefing_time, timezone, ...}; on this per-company dashboard show only
+  // this company's next brief.
+  const allNextRuns = sched?.next_runs || sched?.nextRuns || data?.next_runs || data?.nextRuns || [];
+  const nextRuns = Array.isArray(allNextRuns)
+    ? allNextRuns.filter((r) => r.company_id == null || Number(r.company_id) === Number(activeId))
+    : [];
 
   return (
     <div>
@@ -159,26 +190,30 @@ export default function Dashboard({ activeCompany, activeId, go }) {
             <div className="card kpi">
               <div className="label">Source health</div>
               <div className="value">
-                {health.ok ?? health.active ?? 0}
+                {health.ok}
                 <span style={{ fontSize: 16, color: 'var(--slate-500)' }}>
                   {' '}
                   / {counts.sources ?? 0}
                 </span>
               </div>
               <div className="detail">
-                {health.failed || health.dead
-                  ? `${health.failed || health.dead} failing or dead — see Sources.`
-                  : 'All tracked sources healthy.'}
+                {health.failed > 0
+                  ? `${health.failed} failing — see Sources.`
+                  : health.never > 0
+                    ? `${health.never} never checked yet.`
+                    : health.partial > 0
+                      ? `${health.partial} partially checked — see Sources.`
+                      : 'All tracked sources healthy.'}
               </div>
             </div>
             <div className="card kpi">
               <div className="label">Last crawl</div>
               <div className="value" style={{ fontSize: 18, paddingTop: 8 }}>
-                {lastCrawl.at ? fmtDate(lastCrawl.at) : 'Never'}
+                {lastCrawlAt ? fmtDate(lastCrawlAt) : 'Never'}
               </div>
               <div className="detail">
-                {lastCrawl.source
-                  ? `Last source checked: ${lastCrawl.source}`
+                {lastCrawlSource
+                  ? `Last source checked: ${lastCrawlSource}`
                   : 'No crawl has run yet — use “Run crawl now”.'}
               </div>
             </div>
@@ -262,8 +297,12 @@ export default function Dashboard({ activeCompany, activeId, go }) {
                   <tbody>
                     {nextRuns.map((r, i) => (
                       <tr key={i}>
-                        <td>{r.kind || r.name}</td>
-                        <td>{fmtDate(r.next_at || r.at || r.next_run)}</td>
+                        <td>
+                          {r.company_name
+                            ? `Weekly brief — ${r.company_name}`
+                            : r.kind || r.name || '—'}
+                        </td>
+                        <td>{fmtDate(r.next_brief || r.next_at || r.at || r.next_run)}</td>
                       </tr>
                     ))}
                   </tbody>

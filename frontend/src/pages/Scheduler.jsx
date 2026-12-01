@@ -186,9 +186,21 @@ export default function Scheduler({ activeCompany, activeId }) {
             <tbody>
               {nextRuns.map((r, i) => (
                 <tr key={i}>
-                  <td>{r.kind || r.name}</td>
-                  <td>{fmtDate(r.next_at || r.at || r.next_run)}</td>
-                  <td>{r.schedule || r.cron || '—'}</td>
+                  {/* The status endpoint returns one row per company
+                      {company_name, next_brief, briefing_time, timezone, ...} —
+                      not job-shaped {kind, next_at, schedule} rows. Render the
+                      fields it actually sends. */}
+                  <td>
+                    {r.company_name
+                      ? `Weekly brief — ${r.company_name}`
+                      : r.kind || r.name || '—'}
+                  </td>
+                  <td>{fmtDate(r.next_brief || r.next_at || r.at || r.next_run)}</td>
+                  <td>
+                    {r.briefing_time
+                      ? `Mondays ${r.briefing_time}${r.timezone ? ` ${r.timezone}` : ''}`
+                      : r.schedule || r.cron || '—'}
+                  </td>
                 </tr>
               ))}
             </tbody>

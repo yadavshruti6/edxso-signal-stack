@@ -27,7 +27,7 @@ function renderList(items) {
               it
             ) : (
               <>
-                {it.title && <strong>{it.title}. </strong>}
+                {(it.title || it.line) && <strong>{it.title || it.line}. </strong>}
                 {it.text || it.summary || it.description || ''}
                 {it.why_it_matters && <> — {it.why_it_matters}</>}
                 {it.link && (
@@ -49,16 +49,16 @@ function renderList(items) {
 }
 
 const SECTIONS = [
-  { key: 'executive_summary', title: '1. Executive Summary', alt: 'summary' },
-  { key: 'customer_signals', title: '2. Customer Signals', alt: 'customer' },
-  { key: 'competitor_intelligence', title: '3. Competitor Intelligence', alt: 'competitor' },
-  { key: 'market_intelligence', title: '4. Market Intelligence', alt: 'market' },
-  { key: 'internal_intelligence', title: '5. Internal Business Intelligence', alt: 'internal' },
-  { key: 'opportunities', title: '6. Opportunities Identified', alt: 'opportunity' },
-  { key: 'risks', title: '7. Risks & Threats', alt: 'threats' },
-  { key: 'recommended_actions', title: '8. Recommended Actions for This Week', alt: 'actions' },
-  { key: 'watch_list', title: '9. What We Should Watch', alt: 'watch' },
-  { key: 'source_appendix', title: '10. Source Appendix', alt: 'appendix' },
+  { n: 1, key: 'executive_summary', title: '1. Executive Summary', alt: 'summary' },
+  { n: 2, key: 'customer_signals', title: '2. Customer Signals', alt: 'customer' },
+  { n: 3, key: 'competitor_intelligence', title: '3. Competitor Intelligence', alt: 'competitor' },
+  { n: 4, key: 'market_intelligence', title: '4. Market Intelligence', alt: 'market' },
+  { n: 5, key: 'internal_intelligence', title: '5. Internal Business Intelligence', alt: 'internal' },
+  { n: 6, key: 'opportunities', title: '6. Opportunities Identified', alt: 'opportunity' },
+  { n: 7, key: 'risks', title: '7. Risks & Threats', alt: 'threats' },
+  { n: 8, key: 'recommended_actions', title: '8. Recommended Actions for This Week', alt: 'actions' },
+  { n: 9, key: 'watch_list', title: '9. What We Should Watch', alt: 'watch' },
+  { n: 10, key: 'source_appendix', title: '10. Source Appendix', alt: 'appendix' },
 ];
 
 export default function Brief({ activeCompany, activeId }) {
@@ -147,6 +147,12 @@ export default function Brief({ activeCompany, activeId }) {
   if (error) return <ErrorBox error={error} onRetry={load} />;
 
   const content = parseContent(brief);
+  // The API returns content.sections as an ARRAY of {n, title, items, note} —
+  // there are no keyed fields like content.executive_summary. Index the array
+  // by section number; fall back to the keyed shape only if it ever appears.
+  const sectionsByNum = new Map(
+    (Array.isArray(content?.sections) ? content.sections : []).map((s) => [s.n, s])
+  );
   const actions = content?.recommended_actions || content?.actions || [];
   const appendix = content?.source_appendix || content?.appendix || [];
 
@@ -188,14 +194,21 @@ export default function Brief({ activeCompany, activeId }) {
 
           {content ? (
             SECTIONS.map((s) => {
-              const value = content[s.key] ?? content[s.alt];
+              const section = sectionsByNum.get(s.n) || null;
+              const value = section
+                ? section.items
+                : content[s.key] ?? content[s.alt] ?? null;
+              const sectionNote = section?.note || null;
+              const emptyText =
+                sectionNote ||
+                'No developments in this category for the brief window — the section is intentionally empty rather than invented.';
               if (s.key === 'recommended_actions') {
                 const list = Array.isArray(value) ? value : [];
                 return (
                   <div className="brief-section" key={s.key}>
                     <h3>{s.title}</h3>
                     {list.length === 0 ? (
-                      <p className="muted">No recommended actions in this brief.</p>
+                      <p className="muted">{sectionNote || 'No recommended actions in this brief.'}</p>
                     ) : (
                       list.map((a, i) => (
                         <div className={`check-row ${checkedActions[i] ? 'done' : ''}`} key={i}>
@@ -211,12 +224,17 @@ export default function Brief({ activeCompany, activeId }) {
                               <>
                                 <strong>{a.title || a.action || ''}</strong>
                                 {a.reason ? ` — ${a.reason}` : ''}
-                                {a.owner ? ` (Owner: ${a.owner})` : ''}
-                                {a.business_area ? ` [${a.business_area}]` : ''}
-                                {a.link && (
+                                {(a.owner_area || a.owner)
+                                  ? ` (Owner: ${a.owner_area || a.owner})`
+                                  : ''}
+                                {(a.evidence_link || a.link) && (
                                   <>
                                     {' '}
-                                    <a href={a.link} target="_blank" rel="noreferrer">
+                                    <a
+                                      href={a.evidence_link || a.link}
+                                      target="_blank"
+                                      rel="noreferrer"
+                                    >
                                       Evidence ↗
                                     </a>
                                   </>
@@ -236,7 +254,7 @@ export default function Brief({ activeCompany, activeId }) {
                   <div className="brief-section" key={s.key}>
                     <h3>{s.title}</h3>
                     {list.length === 0 ? (
-                      <p className="muted">No sources in this brief&apos;s window.</p>
+                      <p className="muted">{sectionNote || "No sources in this brief's window."}</p>
                     ) : (
                       <div className="table-wrap">
                         <table>
@@ -275,14 +293,15 @@ export default function Brief({ activeCompany, activeId }) {
                   </div>
                 );
               }
+              const isEmpty =
+                value === undefined ||
+                value === null ||
+                (Array.isArray(value) && value.length === 0);
               return (
                 <div className="brief-section" key={s.key}>
                   <h3>{s.title}</h3>
-                  {value === undefined || value === null ? (
-                    <p className="muted">
-                      No developments in this category for the brief window — the section is
-                      intentionally empty rather than invented.
-                    </p>
+                  {isEmpty ? (
+                    <p className="muted">{emptyText}</p>
                   ) : (
                     renderList(value)
                   )}
