@@ -1,0 +1,3632 @@
+# Monday Morning Brief — Apple
+
+**Monday:** 2026-11-30 · **Generated:** 2026-12-01T10:17:04.414Z
+
+_Developments fetched in the last 7 days._
+
+## 1. Executive Summary
+
+- **** (priority 88, opportunity)
+  - Why it matters: Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids
+- **** (priority 88, neutral)
+  - Why it matters: A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-podcasts-replay-shows-which-podcasts-you-played-most-in-2026
+- **Apple probably won’t replace your cracked iPhone Duo anymore** (priority 88, opportunity)
+  - Why it matters: Signals a positive development relevant to Apple: "Apple probably won’t replace your cracked iPhone Duo anymore". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3301750/apple-probably-wont-replace-your-cracked-iphone-duo-anymore.html
+- **Apple unveils stunning (RED) HomePod mini, AirPods Max, and more** (priority 88, opportunity)
+  - Why it matters: Signals a positive development relevant to Apple: "Apple unveils stunning (RED) HomePod mini, AirPods Max, and more". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3301839/apple-unveils-stunning-red-homepod-mini-airpods-max-and-more.html
+- **Apple Podcasts Now Has Its Own Year-End Replay** (priority 88, opportunity)
+  - Why it matters: Signals a positive development relevant to Apple: "Apple Podcasts Now Has Its Own Year-End Replay". Worth evaluating for a fast response.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-podcasts-replay
+
+## 2. Customer Signals
+
+- **iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer** (priority 88, opportunity)
+  - Signals a positive development relevant to Apple: "iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcmJxODdKSjhnR1dvbDZkVzk1OGtOamxfRmgwQ21JaXczWnRacC1rVGxTM1JaWDRwYlZOUGYxS2M2TXJyNXNiSnk4TW9vOENtbW9XUWtKX19TQkxFUFFkZjhLdnlFcEZQek9YbkxFTkxxejBWTlZSbzVXUXJIUQ?oc=5
+- **Apple iPhone 17 gets flat 11% discount on Flipkart; additional bank offers and exchange brings it down to... - Moneycontrol.com** (priority 87, threat)
+  - Signals a risk relevant to Apple: "Apple iPhone 17 gets flat 11% discount on Flipkart; additional bank offers and exchange brings it down to... - Moneycontrol.com". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDJtbFRDNlBvREdUWUdqcVBTbFBqSGpGVDZfV0VNdXRnU0FvSE5zaUowS3RNUXJ4bHpqY29OXzh3U2FKLXZzZ0hhRWd6ZUQ4WWZBTGhieHdxbEg2UThfLTQwazBERnJRMmtQTlVtUjUtU2lVSTlPYXN1RmxXUE1fU2k5bHh1SWtqQnR6OU1CY0xlRC14OHEzc0RZWGhIaFVDWThRWTk0S2VOUDVacTlJaW93Qm1RMnN6cXk5aldIaEZ5ZjlKNXM0SEktRE9hYmFTNnM0cmFVTm9VYzJnNVdXME5OWEktOC1TOGxQWEtJaDNIanhrSElhaWY1a2JLbUdEX0I5RkVn0gGLAkFVX3lxTE9DQWI2N21fbUNtUGhUVGFqbUNQYnBkTENtcThiVjZJZ1p0cWNjT0dXQ1lId0VmTC1ud2R5YmQyS296ZjRXc3FHVi1Od08zMDAtYkFnYUZ6eF8zYjRsSWpCQW1EUVZhRjR0WjlQMi1OREptNGhnQlFYbXl2SDBvY21kVXpwbHRLd1cxTGthYndGb29EXy03bS0ya01BNkYzTGwyYzBMWlUtb1FKcFI5RWhsTnoybEpRSFNHZXNpNVM3em1FTTVMdWx2RzRTZTRMMkdEZXFBNkQ2M0tyZVFnekVwZzFOSzloMWtjeUk3N0dKWVdvLU96LWNOSFlDeGVIeUdKUVJfUU1FRDJjTQ?oc=5
+- **Samsung rejects Apple’s request for lower pricing which might mean more expensive iPhones - PhoneArena** (priority 84, neutral)
+  - A development in Apple's space: "Samsung rejects Apple’s request for lower pricing which might mean more expensive iPhones - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVl2N3I2OExLX3RSM2F6cV9fNzhZX0Q5eGdZRFlEazhBalY2bDRuYXhpSWFmTzhqRmZybzFqMXhlNWFDMDdaMnVYMWdMaWZMb205STByd0MxMkdxX1hrOFBBOU1OSTdNMHdGd1UwLTJlTTV5ZTRPcVRkQktCWUpVcy1kbjQ4QzlDU2pIRmdyS09EVlBJYTFkUE9XTWVoNVV5Y3JCR1FCU1dEbnR2S2VmdDVwMC1qMTlKX1hKNGMyQXQ?oc=5
+- **Cyber Monday iPhone deals: don't miss record-low iPhone 17 Pro prices still live — plus get a free iPad & Apple Watch with the iPhone 18 Pro and iPhone Duo - TechRadar** (priority 84, neutral)
+  - A development in Apple's space: "Cyber Monday iPhone deals: don't miss record-low iPhone 17 Pro prices still live — plus get a free iPad & Apple Watch with the iPhone 18 Pro and iPhone Duo - TechRadar". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmp5bG4xOW92bTZ6MWpmUTlYWmUxM2RrOTc2bjJaT2ZSOHJWWUdhRWFvNkV4WWtsRTBPbXZxWVpsSlFxZ0Q1cFdvOWdwS1N2TVRRTUpHTmlVb09zSnA5OTgtOEZDeXpjYWoyaTNPblpDZzBoR1ZadG5NM3pyNGh5QUM4MlhTWjU1dVE?oc=5
+- **20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products - Apple** (priority 84, neutral)
+  - A development in Apple's space: "20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products - Apple". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2NjZGthd1l0Z2RjanRSRVVGRmNTTGg3T2FYNkp3ZTdEa0w2WmVwc1JfdlJBZkFhS01vYTVOSVFnZVpPakNUWDJ5TWljYllqV0xLcHpXU1E4Z25pbDVlTnJjX2ZMSlhFOUJaWjhCVWVhaWttRkxCd1ZDM1BaMnFKeUdZYkxQV2RnRy13ZVZ2U0ctQQ?oc=5
+- **Aptronix Launches ‘The No Regret Deal’ on iPhone 17: India’s First 10-Device Exchange, Assured Buyback and iPhone 17 from inr 38,900 - ANI News** (priority 80, opportunity)
+  - Signals a positive development relevant to Apple: "Aptronix Launches ‘The No Regret Deal’ on iPhone 17: India’s First 10-Device Exchange, Assured Buyback and iPhone 17 from inr 38,900 - ANI News". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMimAJBVV95cUxNY050QWdtMGt1a2YzbDBRMGJDZ21hSTFmWDJvLURfeVB3M1JfdERWUWg0MXAtYlFrbkFQQkxpUDU0QktOYnB2d1BscFFZcGdERDBtSVl6aW9BeW15QUZxN2VuR0Rrc3VQWWxTcl9TbGN6MkJUNWdGdHJHazBJVUFXOG5ZejlxTEpDWkhTRWpIQnFiZ3dOTGkzSHdQV2VaYktsakZJUER4cm1Dc3BBQmsya3ZrV3p6ekVfa2E5ZzBGTWd4ZzFKaDZuelYwT0dyLWFNdnlKZG4xTjBudkRlalBRcTc1UnMxbjV2ZnhQeDdCN2R4czl4YUtENUpkRUoyc1dPTm5lOTJzd2t2bVdFTWdfSElyaU9QNm1n?oc=5
+- **Cyber Monday phone deals: 40 last-minute discounts on iPhones, Samsung Galaxy phones, Google Pixels, and more - TechRadar** (priority 79, neutral)
+  - A development in Apple's space: "Cyber Monday phone deals: 40 last-minute discounts on iPhones, Samsung Galaxy phones, Google Pixels, and more - TechRadar". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMigwFBVV95cUxQSU94SE94dlktNVJjd3hEekZ6aGgxTDIwSzFZQzZMSGJpQ2wyQlBnVExYRUZ4OHVuNTlRZVBWSkhNdEM2NjZWX3ZJNE10UmJxSjhhWmtfNDBxeHFsRUh6TXpoV2xxejZJbFh3RHd2U3JGR3g5SDI4Qi1QUUw4UmdXSEk2SQ?oc=5
+- **Future iPhone Prices Might Get Even Higher Thanks To Samsung - BGR** (priority 79, neutral)
+  - A development in Apple's space: "Future iPhone Prices Might Get Even Higher Thanks To Samsung - BGR". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMieEFVX3lxTE9WUEZRU2RhSXBpTHRWMjQyM0FqOGRFYksxUGJlM2U5LW1zQXlmLXJpVFlWU2s4MzNIVF8xeWNKZkpvS3lNZkcwaHNXQ2xWTnE3dC1xZ3dMaTJ0LVU4aWNqRmE1d0RMZ1dYRWdFaHF6aHphakhTU080OA?oc=5
+- **Apple Was Unprepared for Early iPhone Duo Hardware Failures, Says Report - The Mac Observer** (priority 76, neutral)
+  - A development in Apple's space: "Apple Was Unprepared for Early iPhone Duo Hardware Failures, Says Report - The Mac Observer". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmdNLUU1b1ZNcUFMWFdEbVg5NG56YXpidjE2ZHFZSEFfb3pSeWx5cnBRT2RuQ2lNcWhHQmNCcmpkRlZfZHhueHp4SHQxU2wxaTFkcVlHbzVvWDRMb0JIWE9yNmZjNkRYeXBESjhoa05ENmswSE5rcWVVM2JfQW1vOWgwZm1RWjhqZlhmZDlfZnJteWdEYUlNOEVlYTR3d2xQdUF1M3J0Nk4?oc=5
+- **Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3 - 9to5Mac** (priority 76, neutral)
+  - A development in Apple's space: "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3 - 9to5Mac". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0p1dGdjRFlvNWliMDBIUDI1UFVaZENVUHQ2NlFrcW5SbmowWTFsYjlSdmtiRy1Hd2wzMkxXQnV2NHBva0JXZXI2T3E4Q1NCc2FxallNTGE5anFaTEhSaU5nMGRDbnM5NnBnZ1gwVG9xSkpOUDRhaTE3SnEtVFpoLXZCT1ZuZV9xdEhOVFIxbTRyTnhLTW9j?oc=5
+- **UltraMob Spyware Infiltrates Apple App Store to Spy on iPhone Users - GBHackers News** (priority 76, neutral)
+  - A development in Apple's space: "UltraMob Spyware Infiltrates Apple App Store to Spy on iPhone Users - GBHackers News". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZSEp3UkMxMmZEQ1Eyc0RqRC1tQWZQY3o5Q196QUJRbEZGYXItYXBWdHhjX0lfMmVmMmFUZGhtRjUycmNBYTVnMHNNbjJGNGZHUnNIY3dqMkpsS1RSVGF2bTBOQnhlT29uaURTOURMQTdMSjFaQWfSAXtBVV95cUxQeC0ySEFJSzJpemRuM0NDeWxqdkR2eTZvcnV4OXRkSlRkNWhWWEtqcWFwRFd0b0VDWDN3SDRfekQ5VHpVb2drcGVYZy0tWDZYWDE3cV9iT2RyWG8zaFZqdWNHcGRiWmp5LXplTkZaUjR2WTlJc3hKOXFOVGM?oc=5
+- **Apple reportedly moves away from unit replacements for cracked iPhone Duo displays - 9to5Mac** (priority 76, neutral)
+  - A development in Apple's space: "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays - 9to5Mac". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmVJQTRFb19aWmF0Mjc5bUp5S1RFUV8zaVlPcW0tSkN0SWVYd2tQbkd0SW5ZenNDamo2dHc5TGRiWldLXy1sM1owdGE1SEx6TnBEU1NhZmJBSDRtbXlMWVJTdG5jbW54eEVsT1VJczhJSE5sX3FTbGVJY0Eta200WjJqNXdIMGFqMm9XeXgyM2tSaGR5OXJESEoxdF9pVXZLZ040NzZkLU84TlZJMjU5QUtBQlc?oc=5
+- **Apple iPhone Duo lead time increases, JPMorgan finds (AAPL:NASDAQ) - Seeking Alpha** (priority 76, neutral)
+  - A development in Apple's space: "Apple iPhone Duo lead time increases, JPMorgan finds (AAPL:NASDAQ) - Seeking Alpha". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDFhTl9tOHN1LWxfSXc1c3U0a3FpWENnanFFNDFld3Q1ME43MlFwZUY3Y1BCeEEyMTZmc3JBSWxhZUFXTnhLN29CdmJvenF2WnpvYU1FaVc2RXhZbEJDT2VCaUNwMXBzQWNfUWVkckxWaUFyUFNER2VpM3RDdmFBOF9KalJsQ0ZBb256ZUJNTV9JRE0?oc=5
+- **UltraMob Spyware Hid in an iPhone Network Test App on Apple's App Store - Startup Fortune** (priority 76, neutral)
+  - A development in Apple's space: "UltraMob Spyware Hid in an iPhone Network Test App on Apple's App Store - Startup Fortune". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3RKeDBrV3JnRU5MM0dYVE1CQXJ0RFBQUmdQMlBTU0NRZDFYSnd0T3NrZHlYOHd1U0E2aTZJbVNfTFZyaU9lSUI0NGg3QUF4cGpNWGM1Szh4M25XV3Z0VklVbExFVFBwVFVmSEM3Y1VlcE5RU1VOR2hDeFZ5Z0JWZzhYZmVRLTZzMGM2SzJ4My1kdVN5UkFTNFBObEhkTkE?oc=5
+- **Siri AI now in beta on HomePod mini 2, Apple clarifies iPhone Duo face unlocks - AppleInsider** (priority 76, neutral)
+  - A development in Apple's space: "Siri AI now in beta on HomePod mini 2, Apple clarifies iPhone Duo face unlocks - AppleInsider". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzlMX0Npdi1Ic1pZQU5nN1JkZEhQYnBvTWljd0J2c0NOcDBPVWxNVEltOUpOM3JFY2MtTzB4dEtxXzhfalE5Wi1KcTFBV3NsZUcyNTRkaVZBTThtSUcwNEFKYW03dEJPalZ2V3k2cW1tT0tMSGxacEZiQmg2RjlQN2Z1UnpITFVyTUZjTjVZWEozTnpMYWRRdEVPSmFnUFZYVVBxOXNCNU5tTGV5dWRnUGNjYWhQd3c4bnE2aw?oc=5
+- **"Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users - شبكة تواصل الإخبارية** (priority 76, neutral)
+  - A development in Apple's space: ""Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users - شبكة تواصل الإخبارية". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRGd0SDdTX1VWUGdsT1NvZ1JJMDZGM19faUgwMXRES1oxeUJtcVdfTl80cEFKZm0yVExiRnJQZjB0dkFUTF92LUVmMlpCNGRQdjJv?oc=5
+- **Apple probably won’t replace your cracked iPhone Duo anymore - Macworld** (priority 76, neutral)
+  - A development in Apple's space: "Apple probably won’t replace your cracked iPhone Duo anymore - Macworld". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnllTXFfUHFvRktqQWxOdzI0QTRaTklWbi1TQ2tsSHJTLUNqaHp4bGRwNm8zcjN3YmNaSW90ck42UjRNbndlX0lkdnRNQ2ZDbHZwdEhmRk1HaG1GdGE0b19lWHFUcC12c25ReGM4WkoxbGM0Z1M0d1lTNEh2Z2xSaGNoX0dTQjVtQWo3anlHbFd4dGxqNnR6SnduVUNBbXBJbEZBaFFRNmk?oc=5
+- **Apple's more affordable iPhones could make buyers wait longer, as production reportedly slips again - HT Tech** (priority 76, neutral)
+  - A development in Apple's space: "Apple's more affordable iPhones could make buyers wait longer, as production reportedly slips again - HT Tech". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlZLUFFYZEtKSnk4TlU1WWp5dE9hT1k0U2o0ZmpONG9uWDNuNWZ5VlZFYkhaNHJGWFptTDR5M0s5WndCM3QzRzJUNUNwejhnNURUUWtDV01Zb2ZlNFVnYjVCWncxanV6OWVITDVKRlZLcEdMSUFGeHJZX1lCNW5PbnFkYjVJQVdGTHpmMkp5bk91eFAwY2QxVlZhcWFMT2wybzEwTDNOTS1JS2xmYmFuUWNSUzJZVTRGaW1ET1drajVkQng0LWlwX3FNYXRZSk5ZLXBLSmxOeENfMDdBc0NFaW5IVHVGTjdqRmtrMHhOdE8?oc=5
+- **Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3 - MacRumors** (priority 76, neutral)
+  - A development in Apple's space: "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3 - MacRumors". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMid0FVX3lxTE94SlJKVjBkSEYwTlRvSjRtMnBvM2RhQ2hwNTEzYS1uNDhsR3lhNUw0SGtqeE9PeEY1QUN3YWJrN2wwMkxoSC1zc1hjT2ZySmNDYTFJY2RpeE83Qkk3QzlDR2lHTU10RWphZ01BaEszYWQyRGNtbGw0?oc=5
+- **Apple Music Replay 2026 is here: What's new and how to see your stats - Mashable** (priority 76, neutral)
+  - A development in Apple's space: "Apple Music Replay 2026 is here: What's new and how to see your stats - Mashable". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMickFVX3lxTFBCSDl4LW9FaUJrcjdWRzRlbUxNaWRjWEstLXV3WUFaZ0YxTGJvTHVLQUtlZ1dfWmpNVXliNXBnZDlrem5zUE0wekNWMDRVZ3FQZmhpaktpN3hMc0RiaTFnZUNhYjhCak1TWmNWWUNiSWtWdw?oc=5
+- **Apple Music Replay for 2026 Redesigned, but Not Optimized for iPhone Duo - CNET** (priority 76, neutral)
+  - A development in Apple's space: "Apple Music Replay for 2026 Redesigned, but Not Optimized for iPhone Duo - CNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUWI0a1Iwb3A3SVBRYjJNV0dsa0p0Q2lPZmlfcDhHQjhhd0dFRWdoWDNGWXRmWmxab1ZrU1NxTGJ2eDQ2T3JfQkEwbi1mZ2g4bGxyYXpLYUowbWtIMjRfWjNzWUVvUHUyOWVYOVBB?oc=5
+- **iPhone Duo New Setback: Unavoidable Growing Pain for Apple in the Foldable Era? - eu.36kr.com** (priority 76, neutral)
+  - A development in Apple's space: "iPhone Duo New Setback: Unavoidable Growing Pain for Apple in the Foldable Era? - eu.36kr.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xODExdS1kZlNzU3VRLUFtT0t5VE5jWHNKRkNwcHJVdW9CQ21HYks3Nk9HTUxfd2JuR0JNSEY1X1VxTVAwc2dINmpPRnVISzE4d25R?oc=5
+- **Apple iPhone Air 2 Set to Fix Battery and Camera Flaws, Except the Speaker System - Gadget Pilipinas** (priority 76, neutral)
+  - A development in Apple's space: "Apple iPhone Air 2 Set to Fix Battery and Camera Flaws, Except the Speaker System - Gadget Pilipinas". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidEFVX3lxTE0xX2ZtV3NQYWtIZG5kVXRBdHBVR0c2akRQQnhMbVdnVkVPTFpub2NnbG5TMlpGN1dlbm9xVmlFSi1yYkgyVkZVVEdmSVpNcHNjamE1Um5rUDlyYXU0NmphVTVjLXJvMTB3S2lqOFRtRC1ETV9R?oc=5
+- **Apple new (RED) lineup includes AirPods, HomePod and AirTag - but the iPhone misses out - ZDNET** (priority 76, neutral)
+  - A development in Apple's space: "Apple new (RED) lineup includes AirPods, HomePod and AirTag - but the iPhone misses out - ZDNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1ZFSWRGLTJXT0xTUkRaWm5yNE5hRUk0WmswR2VBSUdQREhHVG9EdTRZcTVKUTRCQkxLekZUVDdEdVNNZWc0TzRGS0tsUkZjNXFDdDJ1YkZwY3hzVTJuUXhtekhoMWt6R09kSmtad0ZOaXBJTS04VnVRcjNmSjJrQThvMzdEakZmbHRJa2xodk0taVE?oc=5
+- **Apple releases iOS 27.3 beta 3 for iPhone - 9to5Mac** (priority 76, neutral)
+  - A development in Apple's space: "Apple releases iOS 27.3 beta 3 for iPhone - 9to5Mac". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnRxRGU5SG9jTkU4RV9UMmV4UElVNGc5cENCRFp4RXRHTzI4c01QWUw0MzFtNF9DTXRxTXlvNWV2Njc3a2trdXJkdENqWkhwSUxsQWM3XzhYYXEzNlRsSF8wU3pIWWk1N2VrdWVXVEEtWkZFUHBJMzBsc0R4UQ?oc=5
+- **Apple iPhone Air 2 said to fall short of entry-level smartphones in more than just battery - Notebookcheck** (priority 76, neutral)
+  - A development in Apple's space: "Apple iPhone Air 2 said to fall short of entry-level smartphones in more than just battery - Notebookcheck". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc0VSUzlYVGdybGpVVDcwUXRBdl9DcVRqRVhBUTJaMmZ0TmFUODZUVHRhRGY1Wm15cFN3dmh4bE1XY3FKZ3JyTXZVdVg1RkpzLXN0bmlzNWtsMTVuV1pTc3BwWGlLZGlXb2ZDb2dfb285bE5HSEFxaUU1VHhsd0pXQzV1ejI1SHIyYzR3UkNRWWdkLTJMTGtCejdLUW42Vk1zNkppdW5VLVhfZUNZZklneHlUMTlwWmd2cGFOVTRzRmMxSFZBWXNkZWRfclpyQ0ZU?oc=5
+- **5 One UI Features Apple Needs To Bring To The iPhone Duo - BGR** (priority 76, neutral)
+  - A development in Apple's space: "5 One UI Features Apple Needs To Bring To The iPhone Duo - BGR". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1cyNEJFakpMaDlyVUVwWXdoRUl3TU5JWmNrU2VRdDBuTW10OWxnVm0tVTdYeFhGMXRaSm5NamliVlVNS05yRm9MSUhDZU4tRlZyMVd5WGRtTlhXWFIxWHdlclA5a0tMckF0cVNpQ015aDlYaEUwNlBkT1pSOExTc0xLYw?oc=5
+- **Apple's Ecosystem Lock-In: Why iPhone Users Rarely Switch and What the iPhone Duo Reveals About It - BigGo Finance** (priority 76, neutral)
+  - A development in Apple's space: "Apple's Ecosystem Lock-In: Why iPhone Users Rarely Switch and What the iPhone Duo Reveals About It - BigGo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTE52WUNzRURRX1J5YlRmZGdneFZUMTJqU1ZGUDNNVW9vQ0hDM1Z2SjU1Qm1XVnp2c2puVW5UVzdaVTNvNEFhTDgxZ1ljUURhaVlkeFpQcmJwY2ZtUTBfZTVGZFZoV3Bzd2xCLUV3SkFyUzNMQjk5M2c?oc=5
+- **Apple's 32% Rally Crushes the Magnificent Seven as Services and iPhone Share Hit Records - BigGo Finance** (priority 76, neutral)
+  - A development in Apple's space: "Apple's 32% Rally Crushes the Magnificent Seven as Services and iPhone Share Hit Records - BigGo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eblk4T1pTNWZiajVxMDdxTVR0eWtnV052SFhlSkU0SEM4Rk1ScjlERDVISDY2TGV5SENXcW5aZ05ReEtYUWJhWm5NVnc2dEtpZ2NZa3dlWDd0MFZqb0gtbjI3VW1HZTNtWElid0hVZFJ0OGVDd2c?oc=5
+- **Cyber Monday iPhone Case Deals: Apple MagSafe Cases From $35 - CNET** (priority 76, neutral)
+  - A development in Apple's space: "Cyber Monday iPhone Case Deals: Apple MagSafe Cases From $35 - CNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSzBoQVpRX21NeS1NTHg4Z1IxMnFpRWE3WlRCSWlYZzVOV0ZqWGtDYmhLTUtzWjNJT1JNV0VPV1FpQTEzZnFQWUpMdG1Sa2ZBX2JTa3pmWjMwOEFHOEpuR0FLdGVSMGM2c1RCSS1tT3c?oc=5
+- **iPhone 18e dummy unit reveals surprising display upgrade and a farewell to a classic Apple design - PhoneArena** (priority 76, neutral)
+  - A development in Apple's space: "iPhone 18e dummy unit reveals surprising display upgrade and a farewell to a classic Apple design - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0pFMHpSeHU5TmhuUGJlM3l5dGxsTnRpczFONjFQOUVPUTJvMXJkR3VFYkppQmQxaGFCNnB0NVo1OFMxNlh1SDlTVEFlcGxNMnJNM3lkQzhpUWFoVENJdEhSTjl1bm9FekRmVGgwa2xmdDNpZDV0cm1feW1rRTZXcTdOeFNZM2pZaG1vcmNqeFBJRWUyRXIwZ25ReGJtM0piaEx3YTdfWmpoYkVrX1pTeUtHQ2xMNVlVWnFKTFVEc3JZZ1lHS29qandNZDNNQmVfR2c?oc=5
+- **WhatsApp ends support for these Apple iPhones: Check if your device is affected - Moneycontrol.com** (priority 76, neutral)
+  - A development in Apple's space: "WhatsApp ends support for these Apple iPhones: Check if your device is affected - Moneycontrol.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMHpFWllWODRMZE1rUDYxUDFGMkZsUjhLb3RNMm5TX3BXb3I3WFBNSVIzMjZReGVQdDJDTDlEOXdfQWVtTnYtNHpZV0l2MXIzYU04MXViUUZST2ozbTRJS29HcHREOFd6RURMMjhaRF91Q3EydzZ3YkRaYVRGeUdhaFlzcGVjZUVqVVBaWi1OTEl4d3JJaE01a3dXRUtHMm1kaklYTmFRa0NpRjRrMWExZXg3eVpIRXM2OHVHTTBieVNKcGU3ZkUxR3J6bDBhV2JHdDU2S1VtWdIB3AFBVV95cUxONFJyd0tEU1VqSDRISXpsUUtWaXJNWG5pWDBIMzNtVV9qV0Z4V2hUaU1XWVA3U2M2VzQ3Y00zRnh4R2hFbmhzN0RlX0ZPTGxyWXkyQ2VUX1gyUG8tUkJYWUpzMGRzY3B1eU5fZGptbU5VN3ZtNFZNaHlDQUU4LUdEdTNnRXFTYXhqaW9hT1RJNFVWUVZjZ2hfd0ttenBxaVc2N2pleWRXYUhSZG9GYlBpMmt3LXkzZy1Xd3JUTWNHNXA0ckE3Tm93X1JYWl8tU3B3YTA2SUpQTUV1NFRz?oc=5
+- **Got an iPhone Duo With a Cracked Screen? Apple Is Reportedly Changing Its Repair Policy - CNET** (priority 76, neutral)
+  - A development in Apple's space: "Got an iPhone Duo With a Cracked Screen? Apple Is Reportedly Changing Its Repair Policy - CNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXRNeFRJejQ0dFRLZWR0SDZ3RlRZUkVjQWFyMGROOEpHNmsxQ1ZuMDhqOUhpb1FmXzMyRE5fbWJLcTdTTlc5RjJNN1lpc0NMRmlvdGpIaEE3VnFVLU1rYTJTRHJIWnBrOHBZSklfTlBBUkFKaEU3MFlCYTRsb21BaXZMRmFsdUVTdEEzc0ZPNA?oc=5
+- **Apple's iPhone Air 2 to Keep Single Speaker as Rivals Offer Stereo Audio - BigGo Finance** (priority 76, neutral)
+  - A development in Apple's space: "Apple's iPhone Air 2 to Keep Single Speaker as Rivals Offer Stereo Audio - BigGo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTFBrb2dUQThiVkd6MHplUTJodklud1d1bXRRVEx0Um1hSGNET2RsYnA5M04wM3FKSjVxNkpiYTc4X3BaUlh5ZmlPNHRlejRlQ3lzSUhiS0dncFJDdlA4SHdXQmR6dkc2bjkyVDRQbXpZUVNVN0dLa0E?oc=5
+- **Apple changes repair policy for cracked iPhone Duo screens - NewsNation** (priority 76, neutral)
+  - A development in Apple's space: "Apple changes repair policy for cracked iPhone Duo screens - NewsNation". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMingFBVV95cUxOZi0teGVUcFFDYWdyLVNWN0t1cHpSQlgzd2pNd3VfeXBSMkQtYmJ1YWZCUTVsanFITW1wenpGSmZreloyZ0k4U0kwUFF2UDJkd0pzRTBSTU1aNk1qZUZXdEt1TkkxSU9lMnh5MUxZN0UtVGxwcFJ4eUFwQXdZVUw1MThkM3ptVXlYYWJKVmdMS05rcXRCRnFXcEpXUmJhZ9IBowFBVV95cUxQQTBIYTRzN2hTNjlOaFVVN0pRY3M2c2VLTE80RVZvOWtHZDhaRThZbzVzcjRqNF8tMkhSMTV5ZjhsOEdLV21GR1dvanUyR2RQeXBYLXh3aUhuRDJKNGJhM1JCQVRhekh3OEVhNU1meEtFNHhjNDloT243ZFhTaXU3WWFmNWRMN3FZdk80dGxJUmtuR2w0ajlSeXFxT2hpMGd6ODJJ?oc=5
+- **Apple seems to be paying for the iPhone Duo screen fiasco - PhoneArena** (priority 76, neutral)
+  - A development in Apple's space: "Apple seems to be paying for the iPhone Duo screen fiasco - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiggFBVV95cUxNT29TOTliRTFMaVZaLWttbmYyOVhiQ2MyX2dUWlF5aEJjM2lROWxlVVljLUZIWktEZ0VVLWVHQ2d5TE5YWEVFVnJEMWZzSUd5Zml0OFVwbFgxT1VNRUxBQjlZdF9oOFlJSEwwbHVtQTZ3VTJBSUNmYkhGZzFxSVBNY3hR?oc=5
+- **Apple CEO John Ternus really needs to nail the iPhone 20 Pro because I doubt the iPhone Duo has done him any favors - PhoneArena** (priority 76, neutral)
+  - A development in Apple's space: "Apple CEO John Ternus really needs to nail the iPhone 20 Pro because I doubt the iPhone Duo has done him any favors - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEtQMjNvQ3pOMzlJRDFHbXhjREFqZ1gwelpfcW5nWS1mMlJvWG9vTGx3MnFyQ0FreXgtckVac0t5X1Z4Zmo3b1BKUjFwV21IaHphcUJsUDZiOXNfSHYyRnlvcHFJdElGbzNxVzY5bG8tS2UyOEVQcFJCeWZCYnlWUzNtM1p5SDZWRGkwa3dIQ2NkM1MzRURBZGtTbmswSGw1N2VpWjZRd2QyR29SODVFd2kwR1pkSzQ?oc=5
+- **Apple Just Broke Some Websites on Your iPhone. Here’s Why - Inc.com** (priority 76, neutral)
+  - A development in Apple's space: "Apple Just Broke Some Websites on Your iPhone. Here’s Why - Inc.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFOU1FmRm10UkNkT0NFZ3l0MHBjSUJzYkRHbUV5al9fV2F5NkRsMi15ZElQdUhGeGZyYWVRbU1vWVNKalpEamJadUVwVjBXS3RyRk5kbDFKSDJ6OXJhVUZBZmtsa1d5WkpENmJmRFQ3dWxpem00cTFQTnlsczZhZEoyQldDTDhxbzEzMDVTR19TS3lhYXg3WlNIYw?oc=5
+- **Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule - Forbes** (priority 76, neutral)
+  - A development in Apple's space: "Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule - Forbes". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOS1nSTZZTm1SZksyOHpHUWdETTdqWFQ2ZlNQSVhMaDVnRGNpVTFkQzYxRkVsb3A5dnpzOGVLQ0ZkVm5KWnd0bW9UMkMzd1BvbThPR3VLVTdGT1FKeHYzRFlJRmprcGZxODFIaDFpemFjamNHWWptV2djblJsdVBUTzl3NDNEV05yNU1wdU4xQ3pMT0xHTlFKdjVubFZZMjRsLThOSTlNXzExVWdsZDlOTTJiSURyRnk2YkhSUXE2MUdnR1k?oc=5
+- **"Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users - NDTV** (priority 76, neutral)
+  - A development in Apple's space: ""Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users - NDTV". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkluT3p0TWJVUnpMenE4ZE1keFlaRG1fUlBBSGQ1MU4wUk5IV1B2Y1ZrRlJqS2JrMFVkOGdpVFllRzctY2ZDelJqZmtZUTlqdHdHa0h5a2NaSDR6eEFOd3BGMTlYc05fWVJHdGJPQkxJbmI1M2lBblFpT2VRNWVGSDlnSndUTUljZEEtem01a05qY3k4QWN5NUxWSlNxemVjejJxMkFVVmtfZ9IBsgFBVV95cUxOMWpEbTVPQ3JsVDBScFJhR3VRTjQydVhmUWRZZmc4NERaN0pVR25WZ0RsdGU1QUJMR1V1eEJjWXcwaFhnWFVzcjRIenBhOWxfY09VQ3VVZzAyTnJuTTFWcjNOVkpISkNTWlkwd0ZnOU1TNUxxRzI3aDRURjM2UTJIQUxCNjZXZE43SlFDMTJFS21YREJDSXRFQkdNWkdPbFQtaF9jakQwMU5oRWhVU0V6d1Nn?oc=5
+- **How To Back Up Your iPhone Or iPad Files To A USB Flash Drive - Engadget** (priority 74, neutral)
+  - A development in Apple's space: "How To Back Up Your iPhone Or iPad Files To A USB Flash Drive - Engadget". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmg4SG1SY01LaWJXVUdKUkUzakdjM05ZWmlnM0RfMFd3UGhwX1dELTJiMjhNY3JLanoySUZzV3BwTVl2bGF2VUZjNGJXWXVjZmgxd3dCaVlGd3BuUTlOOTV1SDNjUDZLTXA3Z0MyTzc4SjRYSURiamt1QW1OcGprcnFDczZ6ZFpiMkE?oc=5
+- **OpenScreens: a remote desktop for Mac, iPhone and iPad - Adafruit** (priority 74, neutral)
+  - A development in Apple's space: "OpenScreens: a remote desktop for Mac, iPhone and iPad - Adafruit". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiuAJBVV95cUxNMFdoUVp3b0VCQ2V6aWJnNG02d291Sl9DdlhGX1Zxd2hZa3pZMG5ucW5Gc1M1cWw5LUNFek52eTJKVmt1ZVN1R016d1lfbXJmMG9zeVZLbk00TVo2ZV9aZUM1Sl9MSi1JckoyUXpqTHlOenhmNGxrdVFJYkdsRlVMN29jVkt2MURhUTctbE81ZmNubU9TcVp5cS1hMTR5ZnZBb2VPYm5pNE5xX1BoUktHb2dEX3VkamNKcXVCMmdmLWlmc2FzTGw0OERfVXV6MVNJQ0hwb0NIZUF2UWNJa05Icm9oNklkZS04SW9sMnRPS2lPSGR1bDF0aVAxeTFaM21ScGczT3drbjN4NzR2b0dNUjFaaDlMZ0YxRWZWWUVOWTA4MDhIeDh2bmNuejVXa0xfT1dEbktVSVE?oc=5
+- **WhatsApp drops support for older iOS and iPadOS versions starting today - 9to5Mac** (priority 74, neutral)
+  - A development in Apple's space: "WhatsApp drops support for older iOS and iPadOS versions starting today - 9to5Mac". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1N5RHkwVHZoVGFvUjdXWlBIUThHb0R4R09mV2x5Y3Q1Q1d0cXcyMHMyM3E0cEMzWDVDbTNSVG5FdnBocGVIYUZrckdkaDdRT0RCVjRzRDk3NThGdFVlY3B3WUszTGFCaUZCVWFPV0lOcnZpS21jTDRTVU9MVFBLOXZCUGJwVFpLTGJPekl5UjdFMlA2SXlZSTUyalIwNXhIVEVkVUVn?oc=5
+- **iPhone Duo display cracks on camera as Apple shifts fix to repairs - Notebookcheck** (priority 73, neutral)
+  - A development in Apple's space: "iPhone Duo display cracks on camera as Apple shifts fix to repairs - Notebookcheck". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnFZbHE3Y1ZIQms2YUJXRVN0UGxvOXRZVzRrYXhqM0ctWldIRlg2V1JOZW5JQWVKVDBMdVhLUU1URjZDOWQ0SElfRFZ5UjItc1RKVTM3RTViMWJjTzg1ZGNzbDZ3bWx2UldJdFp2M2pwVVJMUzFjYmNxbVIxdkE5MjNneUJTalpMZWFyS2lrQmIwUl8yRFFNeEpTS1NiamdRQlBhLUlIMDZkUzhYV0Y1ZQ?oc=5
+- **Cyber Monday brings record-low phone prices and cell plans up to 50% off - Business Insider** (priority 73, neutral)
+  - A development in Apple's space: "Cyber Monday brings record-low phone prices and cell plans up to 50% off - Business Insider". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHhiYTdBUXJ1NTBJSEFyYzhZaFZxSDNnNjdwX25GSFBvV2xCYnlyZkJVTXNLajR4NHRjTUo1dTRlT2ZjUGk0XzZIUWNrTHhEMWVuOG1JUnJTNEdQTFRQOW4xNThNdUtMSWhNNDRSRGhYblRkT0NGdjFhbV9YWU5IdjdiT1dDbHVuV0lsd0xB?oc=5
+- **If Apple killed the iPhone tomorrow, Google might be the first to celebrate - PhoneArena** (priority 73, neutral)
+  - A development in Apple's space: "If Apple killed the iPhone tomorrow, Google might be the first to celebrate - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMigAFBVV95cUxPNndESks4bWwtRnZubUdrNnVLT3R5am9TbGZ1YVNiWXpLTTNFUUZMTU1YalBtaEpQNWRJY1hjM1RBT2pMN3BMOFg0aEJyWUZiQXB2bldVSnRQa2k2TkY1QUwzaFFreFNEMFRKU1dBdTRQbWdtX215SEptTG1ldzZmSQ?oc=5
+- **iPhone 20 Pro video gives us our best look at Apple’s bezel-free flagship - PhoneArena** (priority 73, neutral)
+  - A development in Apple's space: "iPhone 20 Pro video gives us our best look at Apple’s bezel-free flagship - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVB6RTJpZW1sZFFZOEhCRDZheEdSMVNVdEkyVUZaRWlDeWVTN2F3aEs1TjVJOXdMUTIwbFluWmVOYnBUQl9YdklqU3MwR0k2RDdfbkVSaE95SEdsamd3Y1pWeGZDaVhFSVd3clRoRFB6cDNxbzZzMFRkc3NEdGtVTXBsOUpSQU1hdFIwdHFsR1V3QklQUEtXa2p2cWlkTGV6Wmc?oc=5
+- **Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition - PhoneArena** (priority 73, neutral)
+  - A development in Apple's space: "Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiygFBVV95cUxOemNrS3dEbHZXQ1FLN2VhSWdsSFVHUkVkMHdudThqUDBlSU9jVVhlb1dyX2pVRWhGbnBsT1lzUWVHNTNfdW1SanJZaFV0THcycWUxc193MzA1dmg5NlRiUmlIT2JUcHpQRUZCNTR0Wk41bFEwUk5Hb0xlemkyUHZEWmdPV3VNa0VfdVBnelJhSzJkdjYxOVFxVVJKcXBfVWE0UzA1T2c2MnVBTVJscjVScFU2RlcxQi1PcUZtS19wdTFIN2ZXdllXWmtB?oc=5
+- **My Galaxy S24 Ultra's S Pen does 6 things the iPhone Duo's Apple Pencil can't even touch - Android Police** (priority 73, neutral)
+  - A development in Apple's space: "My Galaxy S24 Ultra's S Pen does 6 things the iPhone Duo's Apple Pencil can't even touch - Android Police". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiigFBVV95cUxQZzhlbEYwUjI2RE4xS2xLRHVFUHVjSERNelEwNTR3YmptbTM1WS00Y09vUlNhaFVJVy13YlBUUG1hNFRTMk5Gb21CM0pzczZXOU9oa0tTcTlfalB2dGREQUhWTmY3Sjh5cGk2dnFvUHpBd2hYMUowN3hxaWdlMmdCOE1rOEhnU1UtV1E?oc=5
+- **Apple Shifts iPhone Duo Crack Policy From Full Replacement to Component Repairs - BigGo Finance** (priority 73, neutral)
+  - A development in Apple's space: "Apple Shifts iPhone Duo Crack Policy From Full Replacement to Component Repairs - BigGo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTE5LN1NyLXBiUEQ0TzV0aU5seXdES1VlY2Q3c2Jtdm0wYk93WDFMRmZ0RElfTWVmSDluRVRTa0FfMjlRZ1cxYW45QVdHaEFuQXg2ZGdxNVcwOVBRYU0wc2c0SFF0elZzdk9Qci15bG5NdFN4dWVSVEE?oc=5
+- **Apple reportedly changing how it will treat broken iPhone Duo units moving forward - PhoneArena** (priority 73, neutral)
+  - A development in Apple's space: "Apple reportedly changing how it will treat broken iPhone Duo units moving forward - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMingFBVV95cUxOTDA4S1FEOUFNVTFxcVhGRDFzQVFSLVpxMm5qUklRaXJPZldGdG5rR0VlbTRabkxoemJSWjJDMmVlY1ZzTUJzb0pnbjN2RTg4d3RNSi1DSXFLMjRBUmNRZWxzMGQweDZNdHZISGotZGpsRDg1YjQwWTAtcFdONlZHbk9zMF9OUzc2emR3Sk5qZGYwREFKUWFHdDFsSWt0UQ?oc=5
+- **Apple chose the wrong upgrade for the iPhone 18 Pro - PhoneArena** (priority 73, neutral)
+  - A development in Apple's space: "Apple chose the wrong upgrade for the iPhone 18 Pro - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDRHSWFzRk9kalYyWUVtR00wbEotVWpEOG5TN2dQRW1QMGo0T3I1Smg2Y0pWWWR0TnZMWXZjb2MzX1p4NUp5OUtnNi10b01uWHQtT0VTY1NBQ0h3UGZSWHdaTTlCemVoWmw3ajlTUnIyUzJUZ3FUQnhUTWRobmd1RWlKbGlvNFF4bDRVOWJSNm02bG9VMXlR?oc=5
+- **Report: Apple to offer the iPhone 20 Pro in a special ceramic version - GSMArena.com news - GSMArena.com** (priority 73, neutral)
+  - A development in Apple's space: "Report: Apple to offer the iPhone 20 Pro in a special ceramic version - GSMArena.com news - GSMArena.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirAFBVV95cUxQblVKODdfbHhTTGUwYkFqVURLU1dNU3phY3g4dFREbTFBaXFUYVBvX251MGhCTmUxZ1A5SEhJZW1TbDNxRkNzLXBxMVRNbzFKZExOOS1iTTFINFJrYzlNcFNsaU5hVmR1YjNFTTVzY3J5bzh4QjRpTzFYcjFyZmJobW9EaEhJXzk5TTdCRDRqNmVONE5yOU5xT1BaUGJ4Z3l2UHA0aU1TZGQ5elo20gGoAUFVX3lxTE04VHlyalJLVWhNS3lMdGRrZ2FkUUFmS3NhSGU3U2xHNnRMMzhXZ0x6aElydmtTTjg1d25Fd3RzRlFOdkZUWmVDRzVDZlhQa1praXRTcFRibXlkWUxXcXIzT0o0amN0YUxTR3NwaEUzaDJOOTNDZm1FSV93bF9ZYmJqZl9WSW9qeW9KSWVBREZQRUpvNnVYOVJlZDdpcU04UDhrSFUwQjhlaw?oc=5
+- **T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free - Mashable** (priority 73, neutral)
+  - A development in Apple's space: "T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free - Mashable". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiekFVX3lxTE9fLVB6MmtIS29Ed09hQ1ZXQ1JMZjlBUXFpbVlZdjlPQlNuYTdJUEhra2NCWUtLUnc4eXRfTk5HTHBOTmdSTERGc244bUphWkpaWUR3c3AzTjNCN1ZraXNmenN0YUJSYnVfcW01N2JZcm5TT2RDZzd5Rm9B?oc=5
+- **Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL - GSMArena.com** (priority 73, neutral)
+  - A development in Apple's space: "Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL - GSMArena.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNU1ZbDNzSFpwQ21KNXA0Zy1TLVR1UG15cXRUbllXOFVEa3hEQUY1VDFQbDJfRGZWWXZVSXNqYnNZczZhNERqZFAzT3Q0bndNUmExUjdmdHhsUFlkY1ljTFNPcUg1MFVQbW44VlZ1WHU0WmdYUkdtY0QzS1BUR3VwQnFMVm9IM1N5Y2pHVFdjTlFTUTZuRnlBTGw4OUM0TktkdWZSWWVaZTkzdw?oc=5
+- **Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens - MacRumors** (priority 73, neutral)
+  - A development in Apple's space: "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens - MacRumors". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWRacDhzZlBGT0g0dE1yVnVWcHhCZFM5UXctbkxCWnNlaVhBM0JySlVJOFd3MEZLelNqNVB5bVNralNHdjlDT29KaU1hUmw4ajQyNW1Nc3FMalNqdi11djdLMFF0dFN2ZDUtQjA3ckMtcTlQSnAwbWZSRkdNQzk4RW5wVThLUUFN?oc=5
+- **Apple Plans Daily Limits for AI Features in iOS 27.3 - Tempo.co English** (priority 72, neutral)
+  - A development in Apple's space: "Apple Plans Daily Limits for AI Features in iOS 27.3 - Tempo.co English". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXFPSEhUc0FOS1RHTkxBSXM2MzB2SHV2aFFuN1JGeHZNWlZzTkRxWGNwTmFCN3JBYzhrUUprUGFWM3ROMkphT1hrdXd6ZlcybWxyWnR1bjNiaXVEYm01N3FNY1ZGQUNncEVYRGg5NUUtX29ncVNsQ01XSktHQ21OS1pMZEVaVVNkRkJ4Q3RB?oc=5
+- **Apple just brought back (RED), months after it vanished from the Apple Store - Notebookcheck** (priority 72, neutral)
+  - A development in Apple's space: "Apple just brought back (RED), months after it vanished from the Apple Store - Notebookcheck". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWZZZm1lN09qNTlESGdEbVF1WUxKeGFDZ3JiN21JaG92eXZNM2R6N3hoZV9wOU9qcW9HWW5yaVdSTkVVVFFhUVR5TmdQY2hka2Z3b3BXZ3c4ZWt4eklrR3dTTlFqaXJ1OEhDYmlFbmRoWGFMSF9fMlNta0t5SWprM29rWlV6VlQ3VUhLaDRwenRwNlotcDd2UHRUZTZSTWZQRG02RGUzLWNDUHNYbnIzOGJhYV9taGV2Q2c?oc=5
+- **Apple Calendar Users Are Getting Two New Features With iOS 27.3 - Engadget** (priority 72, opportunity)
+  - Signals a positive development relevant to Apple: "Apple Calendar Users Are Getting Two New Features With iOS 27.3 - Engadget". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMiekFVX3lxTE5uZnVXaWs4eWxtblN5c1VGcE1wUVRqZE1sdkl1cWtySEU3WGoycTFhVEtDdFJhSDdsdnNKamRZNHBvM2JVR3R4RlFWX2JXN0pQSVN4WExoUTN4YnRZdGFCc1VlUVlITHFBMmxGMWxJZkNaRkQ1QVVaOFh3?oc=5
+- **Official Apple Support** (priority 72, neutral)
+  - A development in Apple's space: "Official Apple Support". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://support.apple.com/
+- **WhatsApp will stop working on older iPhones and iPads from today, check full list here - India Today** (priority 71, neutral)
+  - A development in Apple's space: "WhatsApp will stop working on older iPhones and iPads from today, check full list here - India Today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNczVXWXFmWGFKOEx0bTBRbllCbEhqWE9zcXZySERFRkxoYW84TEtqOGMzckt5dWJyN3RfTkFFT2RkMHRfWFFNcktJT1RqbEZqbTluSWFXdmZoQnplNFJ3VGM1UUxSRFVxcFBtWHdITHVXTjJMTGhrYVg1Y0xfaDJZTDNmeU1SSmIzSXZWR2NCaVFZQ0FqZkxyTmxySjJDX0NkbkhNYWxucVJiYWtMMGEtN3N4bm5VZXBpbTZVc1lsQnVPSTctc1hZZlVGaDd6ejBEUTVOV2NNR2NrcXlqc3RaQTNsc2pvTm_SAewBQVVfeXFMUHg2R01VS25nZ0psQ2JiZ29OMXhTLXhFdmtQSTBUWXM4Z1Z2eU95VEhpMnVfUkhMNVd6WFpITWNGbjRYamVydWtzU1lZcHg1QWhINGpVd3BVVXdwNktPbFpmWUZpUTh0Z3lfbDhtTEl2N2N2ZEtlZ3RQMU9DRDRNWW8tZVdCNmFWb09DaDV6ZXhvcldGWmpjM0J2Q19sbGx3ODFzYTl6LUE3bEdfX1YydVYzNHRMVFl1TFRpX0Vnc09zLTQzRUNOTmxLcHVnb2IwcVBrdF9TUVo3MGtzbk9LYWZ0WUxEZXp4VThYVlk?oc=5
+- **Ahmedabad customer receives Motorola phone instead of iPhone 16e ordered on Amazon; consumer commission h - The Times of India** (priority 70, neutral)
+  - A development in Apple's space: "Ahmedabad customer receives Motorola phone instead of iPhone 16e ordered on Amazon; consumer commission h - The Times of India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivwNBVV95cUxQWTdHekp1dWNtRWZvM1o1UHpnbWVtSWEwWTlpUFZNZ3phc1JnSE9ZRG4xMlJDem94aVYyVlBWNm1HSXB0N1hhS3oxeFV5M2VadUJqOHdwM1NCMFZWZjdFR29fNFlIYnVCclM4aDVOWGhVbHN6Mm52bk9yb0VCYjg0bmU0TDN4cUEzQl9wdVFUOXo2Tm1xWHhLZFFTRGxmSlNMREc0VHRBSFRreDltWWZ2ckltS0tkaWlITnhqcVVNOEtRWXcyRW1sb3FmZjZSUV8ta1JIaUZqSmdyeHhUd3FQSTNaaEx6U0JBcFBGRzNGY28zT2J2aFNxVWx0cWd3Uk94RFBFUWZzeVZYUFVFVjVfajRwek00Ymk4M1J5dFo5N0RQQTdaTjZGNEs1b3hjWDIyY1BLLVFVc1d1dnR6ZUVBQ04wUDBldWZVUWRSMEdjN0JFQjFQbGw0T2Ezd2FDVEVtWF9FakNPT2RWYnJQNmZ0ak5RTmdNZWg4YUZIVjJiSUY0WURPTXZVQVBCb0RpVEQtZFoyaWtpSTFDUkFkWWwxcV80Z05GdXlpWnFSUVhJaFV0T2hXQWN3UEpoUWJXc0nSAcQDQVVfeXFMUHhzbk9GNHBqaEttcVBGektGOXp5TjRtRGxiQXRIRTNrczVxSWNFUFFvLVJCS0RJdFpMdkV2QjVod3JyZDRDRWQ1YUY0RW5nUmtRNG5WdmwyOEQyNnhRakZZT0hfSFM2aGRYSEZqenVFbkxUenBnUkFjYVBPdW85M1lYM2tFREpjbGRYd1FNWmphUU95RUQ1ejJaSVRYeWF5d0dGamVEU2lSUWtBcDZQYmlGZ3JnaXZXTi1xWmRYbkRKdlU4bElja1JVeUlaQzU1WDhlVV9IUEJIR0RZb2xjLUJsZlhwU0MxX0xjRG5XckY4Z2lqamxONlliVm1XZHZhdVI4cnBqa2VLWm5TS2tYUURhT0pISGtqdmxsOUthbnBfb3FFUHBiQS1GN0gwanFYYXJhQVBtOXhjT01wMS1sLS1oUW9CeWdfWDVxQnQyRlJSZFdlN1lMYXppcUN4MjVvS0p6NEdRN0NCYlkycGVrajM4NDdmVWdiQzgxSkE3MHNtaGd3VFEwVmh2UDk0NVlQSHlmOGtISkVyVU5RYUZEUHNXejFscDVFeXMxdXFvN3ZjekF4S011ZjVCanRpZzg3aUh2LWw?oc=5
+- **Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare - WIRED** (priority 69, neutral)
+  - A development in Apple's space: "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare - WIRED". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiekFVX3lxTE1qLXQtS2liSlFKMW51WkN5enJwLWs4aVQ5NC1TblphT3RxRmdWWEw5ZHZKVlpvZFh6cTR3Sm5TZF9teXZqeUxIaUhJWWkwOW5vLUN1OU5jRnh1Mjd4VzlqT2UybDFXb3ZRLWhwcEU1R3ZRSVdlaEczUnp3?oc=5
+- **19 T-Mobile Cyber Monday Deals Worth Switching for, Including a Free iPhone 18 Pro and Galaxy Z Fold 8 - CNET** (priority 68, neutral)
+  - A development in Apple's space: "19 T-Mobile Cyber Monday Deals Worth Switching for, Including a Free iPhone 18 Pro and Galaxy Z Fold 8 - CNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiZkFVX3lxTE02N2tERl95TEVEald1S0tfLThQNTU4TFBpblJsYko4TFZ5RXRRTDc1dmFzWFpQcEVBSnRrX21mc0ZYVGphNV9neVJqM2tfWTUycWpkS1ktT3hNNzRyWkVTNGFRNE82QQ?oc=5
+- **Best Cyber Monday iPhone deals live now — free iPhone 18 Pro Max with no trade-in, $300 off iPhone Air and more - Tom's Guide** (priority 68, neutral)
+  - A development in Apple's space: "Best Cyber Monday iPhone deals live now — free iPhone 18 Pro Max with no trade-in, $300 off iPhone Air and more - Tom's Guide". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWNLbVZQb0VsN2pHR0IxSjlqbHFqdGNSUElZUE0tN0lySzBJdmNQU0pPNl9DSlhLRmViNFg4Ymh2ejVhQ3RJd29zYzVHZ0lRZVVlRDc0Mkx3cm9GUmE4Q1o2WUJ1NW1ycEdFdXhsNXFhd3hIdVVGbklYN3I4WW1hTHUtcTAyQ3ZnYlJWN2lCcVUwT2tOTndhTWlTcE1USW9YVnZyc0VvUVBKcVg4dmFReVhSeW9IOHJHRmVVQW1PQW9lc1RjZGFIQ2FqRHdOZnkwX0hiZU1aRlRXM3NFZm9MNUl6VUdTdw?oc=5
+- **A Spyware App Was Reportedly On The App Store For Six Months - Engadget** (priority 68, neutral)
+  - A development in Apple's space: "A Spyware App Was Reportedly On The App Store For Six Months - Engadget". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3RhU1JpRDJSdC14MVlORko3UWVBSE1SVU9oNUNjRkktM1Q3M0dtVW4tWjNlNUJrLUtWeHZvNFEwNXpQdWVuOVVWbnFKUWlzTTNtWmdvNzBienpoM0U3ODZPVkYyYlJNWXdnLVk3d195WjBXUlFqTFlndU1VVUpUeHphMUV6bzB6d0VDMmZ0UnBuU29vWmt6cGVXb3pHSUNrR0NRYmZCMHA?oc=5
+- **Verizon's Cyber Monday deal offers a free smartwatch and tablet when you buy an iPhone 18 Pro or Galaxy S26 Ultra - Business Insider** (priority 68, neutral)
+  - A development in Apple's space: "Verizon's Cyber Monday deal offers a free smartwatch and tablet when you buy an iPhone 18 Pro or Galaxy S26 Ultra - Business Insider". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFFrbi1RaHpTcWprTDJqM2dqYWpSYzBhcS15MlEzMThTcHBybEx4bWJrMWlVMHJGUmRNaTBiS1JtVU9QQUk4SEtES2RDeldrck5nTnBDaHVES3N2Y24wNWh5dEVJY2hyM2RqeFBOTmM2U2ZUSW9SMGlTOUFvRXcyUXdtemhjMXdlN2JkU2htbmJVWWNQS0VINQ?oc=5
+- **Make Your Old Phone Feel New Again for Less, Thanks to These Cyber Monday iPhone Case Deals - Popular Mechanics** (priority 68, neutral)
+  - A development in Apple's space: "Make Your Old Phone Feel New Again for Less, Thanks to These Cyber Monday iPhone Case Deals - Popular Mechanics". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilAFBVV95cUxQemp4SzMyNHpJdnVibTBVdm1rZnFGSjlEYXMyNElncUlJUkRDcTB0ck5oVGhaMHppMVhZSlJTNy1FSnpTdHZQUkNQdXl0Ym5VRDJXTDdwTllIczlDOXptTjZFZWVQd0Y5cGZKMTNhNWNKMzlXdjh0QjBib2V5V0ZIZ2lOR0FTSjVRTTdCT0FBc284SVlH?oc=5
+- **4 Ways To Customize Your iPhone To Make It Look New Again - BGR** (priority 68, neutral)
+  - A development in Apple's space: "4 Ways To Customize Your iPhone To Make It Look New Again - BGR". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMickFVX3lxTE1lcmZoN0IxbGNPYUNOQ2pKMC1ja01tYk8zUlJ0MG1WV3VWN2wydkx6X0ZjQVpBeGU3aW5vUjJQUEhoU1JvUkpFVUd5blVMTDliVHVaZnhYZF9VbEpJWGd6OUlkSjEtTGdBT2J2YlRCRGZEZw?oc=5
+- **WhatsApp Stops Working on iPhones Running iOS 15.4 and Older from Today – Here's How to Fix It - Beebom Gadgets** (priority 68, neutral)
+  - A development in Apple's space: "WhatsApp Stops Working on iPhones Running iOS 15.4 and Older from Today – Here's How to Fix It - Beebom Gadgets". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZwdXg2V25HM29FT2dqRC1ydjVXSGxHOFdKX0FDMGs4ZEJCQW9iTG1FbXlQa0xFdDQzNkRNVzVyYUZTYjdrWjk1NEdGTVlOYnZMVzktVUhwQVI0Q1pLVnYxQlVEc05JYU5yVXQ4YnhzZ09BZUM5a2gwY2ZPa0dYUnIxQUdqb05QdTNHSkVB?oc=5
+- **PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts - Android Authority** (priority 68, neutral)
+  - A development in Apple's space: "PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts - Android Authority". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGViOWdzdEpBSjdJbk9vOThRNV94SXdhR2ZFRENCQS1LMk5FVmdITUVtT05BWEQ3Y3NYYTM5T2J2c3dIdFkyTzJQSGFEZkVLNHFRc09GNktmMTlEU2ZXSVhOS0k0Tm9NLVYxT3RjUk1KNHRMOEVzN2lmSUNWa3hsSQ?oc=5
+- **Is someone spying on your iPhone? The 4 built-in settings you should check right now - Tom's Guide** (priority 68, neutral)
+  - A development in Apple's space: "Is someone spying on your iPhone? The 4 built-in settings you should check right now - Tom's Guide". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWZZOFBFRXVfdV9ONWgyc1c4Tjg3U1hzSnZoVWNJbm1IX3R0b0JKb1p0WDB3NjN2SG9jLTFQaWNYWDdqTWhyOFB6ZVMzRl9ZWEdJdEtldWx5VFB3Y2pYMzEwMHMzZGRiVktjWjVveER6X19raE9XOXpGWHBQeFRDbENtbFRSUDRLeDhoVVhFc090d1RPSTAyOFBjeUtMSU8wd0JsNlJHb0JUYVlYNE9DMjlkUGZNaGVyVjl0Z2FVcGI1Zw?oc=5
+- **WhatsApp drops support for older iPhones: Check if your device will still run the app - HT Tech** (priority 68, neutral)
+  - A development in Apple's space: "WhatsApp drops support for older iPhones: Check if your device will still run the app - HT Tech". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzF4ak5uQUNpdlJPLWdGcDN6ZXFoS0tfODBwNUFDc2U0dC1uZ21XYXRoTGIxTVJZV0taNXJWeXdXTXd6TmlueWwzYjJZYTNKb1MzemU3NThrcWxwSklOUmQzRS1pZ3FrT1c4TTNrbDBRUHk0WkI2NmtqS0lJRkNZVGN1ZDJ0am9sVE91QWJDVWlUektxdjFTNGZZRUhvN21VN1NMa2xWaDAtemtXNXRwNjdDVVh3SFpWbGhTakVNLWJoSFRhLWhxeE9ZdEUwYUowYXBMOXNTNE03VXRKQVp3?oc=5
+- **Leaked iPhone 18e Dummy Unit - Andro-News** (priority 68, neutral)
+  - A development in Apple's space: "Leaked iPhone 18e Dummy Unit - Andro-News". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jSDY4NWt2cVVHVjNZMG5NckJmRGRKanhYZDZYSnJEd1JtNUVqbFRqSDFrMlVrWU1CX2hxcG5fZFhORVdyZGtxWi1VZE9YaUN6dzd3eGt3a1lFS2pMYlJpdFhpams2QQ?oc=5
+- **Is Google Authenticator not working on iPhone? Version 5.2.2 crashes on iOS 27, so don't update yet - Nacionale** (priority 68, neutral)
+  - A development in Apple's space: "Is Google Authenticator not working on iPhone? Version 5.2.2 crashes on iOS 27, so don't update yet - Nacionale". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0t5YlhBLVFnUWtDaGJNSDBIcDJOYklKQktCWlpJSFBkMV9YcllLYlZnVXBhQUNXLUFISmhLNzVRaktCdXBhOVhrelljNmZPdlFsYmM5NnltbEFZR05Fc0dUQnVBWlJ0Q2hnVDU4LWN4TWozN1BSRE1iNmFad3lWR1l1WUdmTm84eEwwRkVzd0UyU0piYjFNTGR5NUxJUThSMVF0M2hVaHpYc3JGaDU2bWlwQk9ySVEw?oc=5
+- **iPhone Air 2 to get a second camera and a larger battery - mobidevices.com** (priority 68, neutral)
+  - A development in Apple's space: "iPhone Air 2 to get a second camera and a larger battery - mobidevices.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVEc2xqclpQNk1NYWZtcW1JUzBWNml0dnJrbXBwRllRT3FIcWtEVzNnX2l6NlRuSXZ4RmhCYlBIZ2Fsa3NCS2I5bHhxZ0lhUXNORTFEVC00cUYyVXh3V3NDazdnT19aRG84Zm1ZcEFtRjE5eklQaHp6emxMSEpQdXR3?oc=5
+- **WhatsApp warns iPhone users: Visiting a malicious website could put your apps at risk - CNBC TV18 - LinkedIn** (priority 68, neutral)
+  - A development in Apple's space: "WhatsApp warns iPhone users: Visiting a malicious website could put your apps at risk - CNBC TV18 - LinkedIn". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkpIZlpscTItbndXWHZnczFUUDQtc3hiOWhqbWNwZXJIX00ya2FkQTZEX0ttakRUSDRrOWMwd21iWF9rTWhuUjdsQ2RJbV8yeGZ5YWhWQlRDQVVwUExOOXlfZzdVbllqZHpLSDRWaHB4MXVhTC1aYjRESnJWMUYwM1NpVF9xT24yUmRQdm8zb2M3cEE1Z1h2MHZyLVcyeVZuOWVscEc2RjJqUGNfT3poallmekFPNTE0UlhiNHJObWM?oc=5
+- **WhatsApp Needs iOS 15.5 Now, Which iPhones Still Work - Meteora Web** (priority 68, neutral)
+  - A development in Apple's space: "WhatsApp Needs iOS 15.5 Now, Which iPhones Still Work - Meteora Web". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimgFBVV95cUxNNy1zZHp1Y1BzbXZUMzVjZHJmeWFtNFZrZFpvbnpxMDg5MElwTEpPR3NKSDFSTGlCRkx5eUhWX2J1T194UGs4d1BGLVFCT1NSRV9TLWlodFZ1SlpUS2F2Q2haTk8wclFySUFYbG5IMlVTUGVrcmNYWUxEa21NVGxIMHgwQmJReVNXMmgtczZWNXpCdGo0QWt0VENR?oc=5
+- **10 iPhone deals to shop this Cyber Monday, from the iPhone 18 to the Pro Max - The Independent** (priority 68, neutral)
+  - A development in Apple's space: "10 iPhone deals to shop this Cyber Monday, from the iPhone 18 to the Pro Max - The Independent". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3VOVEFCTzh2Z2pyeTRRTVRyTl9LenJLNm5NSWZFYlhYTHVYT0VrdE9rMThkcXVHUzE5Vkh3Z0UxcHZCTjJrLTlGWmZQdEczSzRBTTVLMHI3MUhnRHRtOS0tU3dWYzRHMmIxdnpXM0VBemxmUzR1dTBWQkRuUTZHOEY3MzNYV2pzelN0ZFdzczhUOTFSNzdvcU9mN2Q1MDkxSWI2bXJsVUs3UHBY?oc=5
+- **iPhone 20 Pro Without Dynamic Island? Concept Video Offers Sneak Peek - Esquire India** (priority 68, neutral)
+  - A development in Apple's space: "iPhone 20 Pro Without Dynamic Island? Concept Video Offers Sneak Peek - Esquire India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTdpMFpCSEJBOVVDaHZZNWlxNUhTeE5SSWxwNklMbTA3UnN2dXlNTEVEbGVLT1ZJMVJhLWMtNWc2djNnUWJic2RmUUJaRmlxOE4tZk1VdzJWckxxN0NJSWx3N3RvZmFtR3hDYk1tRFZxUUFQT3Y5YkUzX0lsZXhQeUFKQ1pBdjdEWUdKa1IxVDhZc1NnYmxvUXBoUTVyR3lnX250dWxra05MRHlzN05BREhEYlozcHY2Mnh6dTFB0gHLAUFVX3lxTE1EZjRFVjRvMVA2R0hDM3paRHNaQnp0SEQ5RUxMTHpWYW5kRnZCWjJLanYydjJWajUwWWE5X29WdlI1My1MZXROZG9YRkR4Nm9pencyY1JUMGNJODRRLWgyRUZnTExhOXNBX0xtQTVrVGFpbzBSV2poRHJUN05DU3V1X0Z2YXlLT2prdmhabF92eEZTYzNoQ3FXWU9IYV9veDRjaFNNVThhQUN0U28yOXV1bHY5RXJYWWV0TUdzVTY1RFV3ZkVRUVV0N3Rn?oc=5
+- **How To Make Your iPhone Easier To Use With One Hand - BGR** (priority 68, neutral)
+  - A development in Apple's space: "How To Make Your iPhone Easier To Use With One Hand - BGR". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMickFVX3lxTFBveUJSejlVaFNlbFloWTh6YVRHc0dHQVNzWjRhUGNxMVJrUUhRSFc0OFE2WVlhVkJ1ZnZnSVJmdndlckFhZHZZVUJfM2NNUnJ6Ym5CT3RaUXpXa2g5dWhJV3BwcWMwejdvdjF3YmhWb2NfUQ?oc=5
+- **WhatsApp warns iPhone users: Visiting a malicious website could put your apps at risk - CNBC TV18** (priority 68, neutral)
+  - A development in Apple's space: "WhatsApp warns iPhone users: Visiting a malicious website could put your apps at risk - CNBC TV18". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUwtZkFRZTJGTnRVanhTYWlDek9scHpxcWFtTVpsaHpfckpRWEJmX1NMUy15SmdnV3B5VkljUzZCc2JPQUdTajJTNl8wRDdwU3pFRUlBQmdoRHVYYi1nTmp5czVrdTBibGR6Qm9YWUY4bXhxeTFXb19Yc1RibFF3b0doVURqUlJiS2lhcXo2NU9OZnpwU3U0SVdvRG9kRXhwci11NDBrWkR2clRpaWRXeGRPQ0FUNW9GWnRyb19XNHNzRi1JUlRQcGlYb0Exd9IB0wFBVV95cUxON3RKeUZmTng2c3lxaFdUNE5DblE2c1BGOVRmNDFxZ2I5aWRiMVR5alhleHZfcnNOc19qQ3N0VHI4MUdXd29rNnRndjB1WjJvMlFvMVFGNHZSLVlHTzZmY2R2MVgxM3h3T3I2cHZkelFkTnJQT0oxeVdQVmVrc2E4ekJtQUsyV0ozdlJDLTZBQmltYi11blBzNFJNalZwZkktMXQydDNyVWhZaWxvb0dSLTExcFRCOERScTdsQmM0anJVZkozVzMwU1BQcnlIODd2al9Z?oc=5
+- **iPhone 18 and iPhone 18e may share more of their build than expected - GSMArena.com news - GSMArena.com** (priority 68, neutral)
+  - A development in Apple's space: "iPhone 18 and iPhone 18e may share more of their build than expected - GSMArena.com news - GSMArena.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSlpnNzBmbEhzMFBROWc0cExIaTlVeEZiUlZwTDFNTmZMQlpPdXVfcmoxYVE2VThFUVFBVTZ4ZFl5SmF6UmJkd0kteFZKV2lYY0RVVWJOWFpmMnNmZQ?oc=5
+- **36 best Black Friday phone deals: iPhone Air, Google Pixel 11 Pro, and more - Mashable** (priority 68, neutral)
+  - A development in Apple's space: "36 best Black Friday phone deals: iPhone Air, Google Pixel 11 Pro, and more - Mashable". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRDJodV9sNDF1Qm42Uk14MkhiX25ZX2hUb01BTzQ0UHdNelBoR0dWX3VXaUxobW5VOG5tZVYzUzdCQ2VwRUlGWmZvUnNIMmUyNmlHYTFrUmVFTnE1U2FWRTJOU0psXzVVTlQxOUxtdDQwVThQRUJLeg?oc=5
+- **Can One Website Hack Your iPhone? WhatsApp Security Warning Raises Alarm - Howl.Link** (priority 68, threat)
+  - Signals a risk relevant to Apple: "Can One Website Hack Your iPhone? WhatsApp Security Warning Raises Alarm - Howl.Link". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zSkFPZl9veDVSeHJsTkJDRV9RbjBvcWJ5SkJ5dlQwcnQ0MHEwc2NqTmlLYjJHUE5nR29r?oc=5
+- **Kunal Shah warns iPhone users of major security risk, urges them to update iOS immediately - IndulgExpress** (priority 68, neutral)
+  - A development in Apple's space: "Kunal Shah warns iPhone users of major security risk, urges them to update iOS immediately - IndulgExpress". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnp5OUljc0trb2EtN2J1SDIxVy1GUnNkbUpkbEc4ekRYZU5RWWxHcEFOdDNzbDZ1Z3FFTDBBNUtTaV9wbHJlenpwcHJHUnJPS0pCRDNZRkZvY3Q5Y1MybHZmbmJjb3VuSUd1N09qVlJfcmlKT2JEQS1qcW1WbUozQUVHTERfZDJ6NDAzUlVVbUxFdXc5dG5qa0hrQ0Y5TThfckcteGcwWUlsOU8xdkQ5TkFNR1RYaU5vcVI4QmxsbWd3NHVpQzM5Mkw5MzlQaFlsUUx6bjFPQdIB5AFBVV95cUxQc0RNQUVPUUVaTWN3SW04NUM2N1BsSGFub3dkcWE1c0JtUnlkc2pvb1ZfSmNnT0dYT0RCT1pES056Q3BUeVd0WWVYbTMyM0ZJX0pvRGZfQWFoamZIQVV6Wi1DS25UNjE2Q2NBY2FEYmdhUEw3N1VDX1c1aG94ckZJaUxIUmJvckYyVHVQWDRMYkpoMUdQODhGbk9qc01aanNFMUhYY256RDdSMDFkZERDQ2Z2LTBObDR6Wlc3ci1ITWJ0bjhrdHcyVHM4OUFzckRfbUJGR0N0d2ZJOElVUWstcnpab2s?oc=5
+- **Cyber Monday iPhone Deals Still Available: Up to $1,200 Off the iPhone Duo and iPhone 18 Pro Max - CNET** (priority 68, neutral)
+  - A development in Apple's space: "Cyber Monday iPhone Deals Still Available: Up to $1,200 Off the iPhone Duo and iPhone 18 Pro Max - CNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNDl4UVRHQWd4b3FxRS1zdF85NVVnWks0bnk4OExaSlVwTEpraExfZ1FHWWVLYnVWUEtsM3hLUGdOM0pkYU56WVRTbFdxMno4OGpFTDJIQUNCUWQ3cXd6eW1SNHREX2FnWlE?oc=5
+- **Best Cyber Monday phone deals 2026: Up to 33% off iPhones, Pixels and more - ZDNET** (priority 68, neutral)
+  - A development in Apple's space: "Best Cyber Monday phone deals 2026: Up to 33% off iPhones, Pixels and more - ZDNET". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROWdJTW43Z0VCcWl3OTVVUmU2dXJUVERkMUpyeFgyOGtaY0ZlZHJWX2pfTFdWRHN2Qkp0RlZJT2NhZjVBbmJCd0FWV1FHaUUydDFwSzAwXzEwNXlJbDNRQWFFMkNWTE5mdkZIcWJTOA?oc=5
+- **Cyber Monday Deals: Your Last Shot At A Cheaper iPhone 18 Pro, iPhone 17 Pro Max, iPhone 17 And iPhone 16 - Esquire India** (priority 65, neutral)
+  - A development in Apple's space: "Cyber Monday Deals: Your Last Shot At A Cheaper iPhone 18 Pro, iPhone 17 Pro Max, iPhone 17 And iPhone 16 - Esquire India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2dPN2ZyNnFDLWJEM09tbkRPQTlvYmJhWnM3UnNOVG53dWR3c0VLZVZtMld4TFd2Rll2VGZwemEtUy1UZURXaFJaOGVNWWhpeTAxQ1VzR3otUWZsbmNjRXlDeGJRSmI2bE41WlVFTkxRbzFfVmlvdmhkT3dXQ2EtUDVELVdrR3dBX2dLbEdlV2RVcVo5Z0ROa1FyN1d5Ym0zZVJfbndrM1NYNXptaTJmeUk1TWhDSWwzSDAwS0JZY2l2MFhwcjZzUHhFWFlVZU3SAdwBQVVfeXFMTm1XUUNGR0pxQVVqeENmVVJvZExGQ01Ja2NmenduUDZvQkV0Q08tY2lxLV81b0pZQ25QNFlxUTVmZnZ0YmlINjBHYzlOVWxDaGhFdlkwcnJQbTd2Y2NVbUZuZ2cySm5UZXp3SDFpVnNCd3RfRGxJejAyRDRRSllkanVCRkJXNjZLaTNORllLWnAxZzNJallFX21qTGNNLXFBMUdVTHdBaHAyYno0U1FkeWM4cEtZbmNVcXZqaEVwRWRQd1Vnd0prZnBPVkVrbFBxdzlyTktHZ2VJa1pnWQ?oc=5
+- **Remember the iPod nano? It can now run iOS and work like a mini iPhone - India Today** (priority 65, neutral)
+  - A development in Apple's space: "Remember the iPod nano? It can now run iOS and work like a mini iPhone - India Today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnpfTWNUWEktSHdGVHBjWFVrTGtXMkZSMEJ2aWFFcUFieVpOamp1VVd6V0pwTzVXRk1kbnQzWExQbWR5VWpnVXNYWF9ES2RJZ2dFYm9wblk1LWhFaWhQNG9NLUVZOWxFMVpXbE1kWEEwZl9DZjNlYl9qVU5kODlfXzZxQWdsbXhyMFBjQ3E4bDNGQXVQbXZtLTlhT0UzWkgtNzlCMDRkQkFaRjBmdHRwdGVWUjNFLVRRQzVTbEJDdUhlUlpsNVZoeHVvLTU3TXBpNkHSAdcBQVVfeXFMT0wxQWtTWDFPVzJpb2d2S3pKVTBVWkZRTzRMQk96U05FdlJQd2lsTDVWZlhSblQwbGJCWDV0U1UxblR4d0JKdnUxZllzMlI4Um1Sd2tRazNiNi1nUm1LYm9ySnY3ZVJLcGVqZ3N4UmJnT19nTm1Vd2ZKd1Y5TDliYzR4Rl9xcEk1bmVLQmwwazdzVVFKZTJxQ0pRdkVibXpKNnBreE1VTUl5blo3UjhKUXRnUDdVbURHTGRDUzJ0X1Z6TUxfLU5YYnFXX3hjUkZmYVdrZG9JSWs?oc=5
+- **As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro - Android Authority** (priority 65, neutral)
+  - A development in Apple's space: "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro - Android Authority". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWhad3BxUVk2Q19yRENqMHQ0TDBHaU9EUmc5YjVudlRfNnBZakpGRm1YUlBFVXIteXE5WTRrSm95MWpieHZEd1dPVFdVU1NWYWVfN1dLUXA5RHd2QnVzaFA1MUJ2X2RQRWNpbVQtVUdEaDNCRlNvU3ZNRE5MM2w4aks2U2R2MmJfSXc?oc=5
+- **CEO, founder of social media platform, warns iPhone users that they are getting massively hacked - PhoneArena** (priority 65, neutral)
+  - A development in Apple's space: "CEO, founder of social media platform, warns iPhone users that they are getting massively hacked - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzREa0ZTY1RYblZpelhjSS1wLXpJM0xrazNoZGtGaXhubGs1ZWdCMThfRC1Kb1dZZ3lHdVM2akFvQXByanpoa3Byc0NVcXRDakxmQ1NwYjNTRG44SGlwc0NLa3M1RVFLNkZmMzlRdkRVMm1DM2ZQX3RTSW1xeXU4M2dMNVRXUlUwaURtZGFrcE5hSU1BTVBxOER3?oc=5
+- **T-Mobile is giving away the iPhone 18 Pro for free over Black Friday — how to qualify this weekend - Mashable** (priority 65, neutral)
+  - A development in Apple's space: "T-Mobile is giving away the iPhone 18 Pro for free over Black Friday — how to qualify this weekend - Mashable". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMid0FVX3lxTE9PdE5qUHBiRlp1dTdJcHJUQzdTZUplbFJXdFY1aVBsRy1vSmkyZzM2b1hlaFBfUE1xQldFaFBPbEQwZmJkU05yMVRGcFI2dXUtRFRiNUpFQ3dkWDBsS1ZzR2Ruc1owX05vRlJWRTg1SHBKX05NS2Fv?oc=5
+- **iPhone Duo buyer gets a nasty out-of-box surprise - PhoneArena** (priority 65, neutral)
+  - A development in Apple's space: "iPhone Duo buyer gets a nasty out-of-box surprise - PhoneArena". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGNSNUIweWRsU2NYUGxOREk2dXAxZzZpdmIyLUZFb3RqMnNXWDUtcy1ydFNJN3pKbXNnMkFVLXZ1ckRpWmV5NTlKQ3gtODdPZTJndnNKSU1ReVNVSmZZQkF5WFhPaTNVNjhGMDhOdVNqaHM4N1VyWVRSSzgteTZPWVl5UQ?oc=5
+- **iPhone 18 and iPhone 18e production reportedly delayed again - GSMArena.com news - GSMArena.com** (priority 65, neutral)
+  - A development in Apple's space: "iPhone 18 and iPhone 18e production reportedly delayed again - GSMArena.com news - GSMArena.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtsS1YwcDgtVVVXazRBODJkcW5aZWNDTWRLYTA1YTI4VDhPLWVoYnFZX1BManJaRjFKMGRDZjM3WFBtZUZBTGUwYXhQR3M5UE1TVWtYRVRBbW0xckNDemsyV1hmejI1MnIzNjRYcUNiNGFscVl0ZUdnVnltVFpZWVBwQ2pBaFdGUWxIQ0paaDZJOXRNV2NCWmU3YjNRajU0WmfSAZ4BQVVfeXFMUENGeUgyalJVYXhJU0h2b3RmNndjQ1pkWERtTl9ueEpFTVV6Y0c2WGpBMzR5eDl4UXlCOHZqWklTZFBIWUxHWTFVUGFtQ3JZb1hSdkNKckpMSXlDUV9ZUW0wdnp4aEFqX2RyV0tRN2tqNDgtdEVkTDVVTXUtTWUyY2tMamR2cnprbDctOG4zSTZpMVhEMTd4NW03VndjWkE?oc=5
+- **New Google Authenticator update locks iOS 27 users out of accounts - BleepingComputer** (priority 62, neutral)
+  - A development in Apple's space: "New Google Authenticator update locks iOS 27 users out of accounts - BleepingComputer". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkFYS2ZGaHprY3Zfd1QwcW9ZMjByM3cweHlkd0piQk5kbzFVc1gzc3FOTU5hR2JzbmFiaGthOFdqYTl0dzhfejdKWjFNZ1d2NS1PbHJ2bnBqNXhWLVMwTmFQX0hkd2tTYklWeU4zREw0Y2ZNSl9mdGhwZk5NVjljb24zbTd1MmpsdU53S3A4Uk5mRWFNYXJ5WVpiTE5YU1pIY1FhcC1pMWY3WFJ4RnY4NTVmckE?oc=5
+- **Are my Google Authenticator codes lost? Not if they synced, and here is how to get them on another phone - Nacionale** (priority 62, neutral)
+  - A development in Apple's space: "Are my Google Authenticator codes lost? Not if they synced, and here is how to get them on another phone - Nacionale". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMitwFBVV95cUxQMExkZk0zaVZjTEVqc3BxSnNvSTJ1QU5tVVM0YVNpWmtudm54cGtqSzRxVmYweE91c1g2Q1VWRGZ6ZUNKUVR6cGJOdHFhQlBjSDBXUjNCQ3RlelpyX0dBX0laTmNYUzJhUG03LXMxd2FsZDZ3MVRuRlVYTGNiTHRIVjluMW1xY1BlNWtCOGQ5cUE2YVVsb0h5bEs3NHVpRmV4aGxvWk55ZjYyM3NmRFdMTnJUMWx3VVU?oc=5
+- **Android 18 needs to steal these 4 features from iOS 27 - MakeUseOf** (priority 62, neutral)
+  - A development in Apple's space: "Android 18 needs to steal these 4 features from iOS 27 - MakeUseOf". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMia0FVX3lxTFB6d1dTY3ZVYm1hdjdySkZBMXF5S0VJOHNqdjRHajV1dVNiUGhHb2pwMDlKbHN0UFNZbHhDcFRFQ3ZGTTZSQ29tOUpoSGhGeTZ0dkYtNEVUYVpScmw4aDZBajYyX3pYa0dHc19n?oc=5
+- **WhatsApp Discontinues Support for iOS 15.4 and Older Devices - India News Network** (priority 62, neutral)
+  - A development in Apple's space: "WhatsApp Discontinues Support for iOS 15.4 and Older Devices - India News Network". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMingFBVV95cUxNOU9mOTR2dU4zUlFRcGdqXzNoeF9yYy1HakdmSWhJcDNJVnVoaFBWYVNmVjc2Vmp4WnlfMko4ckVJbDEyY2pjb0RydkNfUktaeWxEYmtoTjB1MC1fT3ZxSE1md1NrRlp3dzBUTHZoVmZHM2xaQkdpR1l2S3F1N1FiLWNSMXVLRDZ1VFE4dzNlaHV4cnZJdGRwMFFiZVlSUQ?oc=5
+- **Android phones just can’t stop copying iOS as Motorola is the latest to succumb - 9to5Google** (priority 59, neutral)
+  - A development in Apple's space: "Android phones just can’t stop copying iOS as Motorola is the latest to succumb - 9to5Google". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMibEFVX3lxTE5nMmRfNTV5cERrMFZZSkN1eVNXYy0xQmdwbTktRW54LUJILVpfRUJPZGJIaG9teEtobElGWkNSR2l6MFdNTHpTOE9kRGFxTm1jTFl5SVcwSkQwVzNDX211S1dGS1ZhNmEzLUtJXw?oc=5
+
+## 3. Competitor Intelligence
+
+- **Explore the Google Pixel 11 Phones Family** (priority 54, neutral)
+  - A development in Apple's space: "Explore the Google Pixel 11 Phones Family". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://store.google.com/category/phones
+- **Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online** (priority 50, neutral)
+  - A development in Apple's space: "Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.spotify.com/
+- **Xiaomi United States | Xiaomi Official Website** (priority 50, neutral)
+  - A development in Apple's space: "Xiaomi United States | Xiaomi Official Website". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.mi.com/
+- **Samsung India | Mobile | Tablets | TV | Home Appliances** (priority 50, neutral)
+  - A development in Apple's space: "Samsung India | Mobile | Tablets | TV | Home Appliances". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.samsung.com/in
+
+## 4. Market Intelligence
+
+- **** (priority 88, opportunity)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids
+- **** (priority 88, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-podcasts-replay-shows-which-podcasts-you-played-most-in-2026
+- **Apple probably won’t replace your cracked iPhone Duo anymore** (priority 88, opportunity)
+  - Signals a positive development relevant to Apple: "Apple probably won’t replace your cracked iPhone Duo anymore". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3301750/apple-probably-wont-replace-your-cracked-iphone-duo-anymore.html
+- **Apple unveils stunning (RED) HomePod mini, AirPods Max, and more** (priority 88, opportunity)
+  - Signals a positive development relevant to Apple: "Apple unveils stunning (RED) HomePod mini, AirPods Max, and more". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3301839/apple-unveils-stunning-red-homepod-mini-airpods-max-and-more.html
+- **Apple Podcasts Now Has Its Own Year-End Replay** (priority 88, opportunity)
+  - Signals a positive development relevant to Apple: "Apple Podcasts Now Has Its Own Year-End Replay". Worth evaluating for a fast response.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-podcasts-replay
+- **Apple Podcasts launches Replay 2026, its first-ever listening recap** (priority 88, opportunity)
+  - Signals a positive development relevant to Apple: "Apple Podcasts launches Replay 2026, its first-ever listening recap". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap
+- **Best Apple Black Friday deals 2026: Top deals for Cyber Monday** (priority 87, neutral)
+  - A development in Apple's space: "Best Apple Black Friday deals 2026: Top deals for Cyber Monday". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/1375970/best-apple-black-friday-deals-2026-cyber-monday.html
+- **Today’s your last chance to grab the Apple Watch SE 3 for $179** (priority 87, neutral)
+  - A development in Apple's space: "Today’s your last chance to grab the Apple Watch SE 3 for $179". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/3302048/todays-your-last-chance-to-grab-the-apple-watch-se-3-for-179.html
+- **M4 iPad Air Drops to Best Ever Post-Hike Prices for Cyber Monday** (priority 87, neutral)
+  - A development in Apple's space: "M4 iPad Air Drops to Best Ever Post-Hike Prices for Cyber Monday". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/m4-ipad-air-drops-cyber-monday
+- **Apple Watch Ultra 4 Cyber Monday Deal Takes &#36;150 Off Select Models** (priority 87, neutral)
+  - A development in Apple's space: "Apple Watch Ultra 4 Cyber Monday Deal Takes &#36;150 Off Select Models". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-watch-ultra-4-cyber-monday
+- **Last Chance Holiday Streaming Deals: Apple TV and Disney+/Hulu Offers End Today** (priority 87, neutral)
+  - A development in Apple's space: "Last Chance Holiday Streaming Deals: Apple TV and Disney+/Hulu Offers End Today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/last-chance-streaming-deals
+- **Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more** (priority 87, threat)
+  - Signals a risk relevant to Apple: "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals
+- **Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more** (priority 87, threat)
+  - Signals a risk relevant to Apple: "Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more
+- **Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more** (priority 87, neutral)
+  - A development in Apple's space: "Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods
+- **Our 10+ favorite Cyber Monday deals that might not be this low again** (priority 87, neutral)
+  - A development in Apple's space: "Our 10+ favorite Cyber Monday deals that might not be this low again". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/our-10-favorite-cyber-monday-deals-that-might-not-be-this-low-again
+- **HomePod Mini 2 Supports Siri AI With Latest Betas** (priority 86, neutral)
+  - A development in Apple's space: "HomePod Mini 2 Supports Siri AI With Latest Betas". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai
+- **If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]** (priority 86, opportunity)
+  - Signals a positive development relevant to Apple: "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update
+- **** (priority 85, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/black-friday-streaming-deals-deliver-disney-plus-hulu-for-499mo
+- **Apple&#039;s New (RED) Products Available for Pickup a Day Early** (priority 85, threat)
+  - Signals a risk relevant to Apple: "Apple&#039;s New (RED) Products Available for Pickup a Day Early". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macrumors.com/2026/11/30/red-products-available-for-pickup-early
+- **Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]** (priority 85, opportunity)
+  - Signals a positive development relevant to Apple: "Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/best-apple-black-friday-thanksgiving-deals
+- **Apple launches Black Friday Shopping Event: Here&#8217;s how much you can save** (priority 85, opportunity)
+  - Signals a positive development relevant to Apple: "Apple launches Black Friday Shopping Event: Here&#8217;s how much you can save". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-black-friday-shopping-event-deals
+- **iOS 27.2 has two CarPlay improvements, here’s what’s new** (priority 85, opportunity)
+  - Signals a positive development relevant to Apple: "iOS 27.2 has two CarPlay improvements, here’s what’s new". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/ios-27-2-has-two-carplay-improvements-heres-whats-new
+- **Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for** (priority 85, opportunity)
+  - Signals a positive development relevant to Apple: "Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/apples-new-homeview-is-exactly-the-home-product-ive-been-waiting-for
+- **Apple TV unveils major new sci-fi series that&#8217;s coming soon** (priority 85, neutral)
+  - A development in Apple's space: "Apple TV unveils major new sci-fi series that&#8217;s coming soon". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-tv-unveils-major-new-sci-fi-series-thats-coming-soon
+- **** (priority 84, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/best-black-friday-apple-deals-deliver-up-to-800-off-macs-ipads-airpods-watch
+- **** (priority 84, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/28/amazon-extends-its-best-black-friday-apple-deals-into-cyber-monday
+- **Best Mac Black Friday deals: $400 off MacBook Air, Neo $100 off, $220 off M6, PROLED, more** (priority 84, threat)
+  - Signals a risk relevant to Apple: "Best Mac Black Friday deals: $400 off MacBook Air, Neo $100 off, $220 off M6, PROLED, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/26/best-mac-black-friday-deals
+- **Thanksgiving deals: M5 MacBook Air $400 off, MacBook Neo $100 off, Apple Watch Ultra 4 $150 off, more** (priority 84, threat)
+  - Signals a risk relevant to Apple: "Thanksgiving deals: M5 MacBook Air $400 off, MacBook Neo $100 off, Apple Watch Ultra 4 $150 off, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/26/deals-macbook-air-neo-apple-watch-ultra-4
+- **PSA: AirPods Pro 3 are in stock, still $149 ($100 off)** (priority 84, neutral)
+  - A development in Apple's space: "PSA: AirPods Pro 3 are in stock, still $149 ($100 off)". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/airpods-pro-3-best-black-friday-price
+- **Amazon main event Black Friday sale now live! Apple, Google, Anker, LEGO, TVs, more** (priority 84, neutral)
+  - A development in Apple's space: "Amazon main event Black Friday sale now live! Apple, Google, Anker, LEGO, TVs, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5toys.com/2026/11/27/amazon-official-black-friday-sale-live-2026
+- **Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more** (priority 84, neutral)
+  - A development in Apple's space: "Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-black-friday-deals-airpods-macbook-watch
+- **Here are the best Apple Watch deals for Black Friday** (priority 84, neutral)
+  - A development in Apple's space: "Here are the best Apple Watch deals for Black Friday". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/here-are-the-best-apple-watch-deals-for-black-friday
+- **Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more** (priority 84, threat)
+  - Signals a risk relevant to Apple: "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/28/best-homekit-black-friday-deals-home-key-locks-adaptive-temperature-more
+- **At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]** (priority 84, opportunity)
+  - Signals a positive development relevant to Apple: "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/30/999-macbook-air-best-value-mac-versus-neo
+- **** (priority 83, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/cyber-monday-deals-drop-apples-m5-macbook-air-to-999-save-up-to-400
+- **** (priority 83, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-watch-ultra-4-hits-record-low-649-with-cyber-monday-deal
+- **** (priority 83, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apples-1tb-m5-13-inch-macbook-air-is-400-off-for-cyber-monday-now-1199
+- **** (priority 83, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2
+- **The M5 MacBook Air fell under $1,000 for the first time in forever** (priority 83, opportunity)
+  - Signals a positive development relevant to Apple: "The M5 MacBook Air fell under $1,000 for the first time in forever". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3300447/the-m5-macbook-air-fell-under-1000-for-the-first-time-in-forever.html
+- **Apple partners with news organizations to boost Siri AI** (priority 83, opportunity)
+  - Signals a positive development relevant to Apple: "Apple partners with news organizations to boost Siri AI". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3302387/apple-partners-with-news-organizations-to-boost-siri-ai.html
+- **Best Cyber Monday Accessory Discounts From Amazon, Anker, Sonos, and More** (priority 83, neutral)
+  - A development in Apple's space: "Best Cyber Monday Accessory Discounts From Amazon, Anker, Sonos, and More". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/best-cyber-monday-accessory-deals
+- **PSA: Apple&#8217;s Black Friday Shopping Event ends tonight** (priority 83, neutral)
+  - A development in Apple's space: "PSA: Apple&#8217;s Black Friday Shopping Event ends tonight". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/psa-apples-black-friday-shopping-event-ends-tonight
+- **** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/articles/26/11/27/m6-mac-mini-black-friday-deals-offer-up-to-170-in-online-savings
+- **** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/articles/26/11/27/black-friday-iphone-deals-go-beyond-1200-off-with-free-apple-gear
+- **** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/articles/26/11/28/productred-homepod-mini-leaks-onto-store-shelves-early
+- **Apple Pay Supporting the Fight Against AIDS This Week** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "Apple Pay Supporting the Fight Against AIDS This Week". Worth evaluating for a fast response.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-pay-global-fund-donations
+- **iPhone Duo Diary: Pros &#038; cons in early real-life use** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "iPhone Duo Diary: Pros &#038; cons in early real-life use". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use
+- **Three new iPhones will launch early next year, here’s what’s coming** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "Three new iPhones will launch early next year, here’s what’s coming". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming
+- **Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]** (priority 81, opportunity)
+  - Signals a positive development relevant to Apple: "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement
+- **Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more** (priority 81, threat)
+  - Signals a risk relevant to Apple: "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more
+- **Apple’s Growth Machine Is Slowing. High Prices Might Not Save It. - WSJ** (priority 80, opportunity)
+  - Signals a positive development relevant to Apple: "Apple’s Growth Machine Is Slowing. High Prices Might Not Save It. - WSJ". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXg1T0wzZEdfLVgtQjFMTXdtM3ctMGZDM3kta2tabVczRUZkNU5KMUdJTTk4SkliaGhnSzllNllMaWt5ZG0xUC01WjdyTmR2UEFlNkg2QVlTNXlEalI0YmV5dVFycUtnbGdNcDh4RzNNSkg3VmdESlM4MmVrQkNmR0JSa2lfblk3MGlQenktcUtvSnVhTlB3TGxLNElBcnZ5V1E?oc=5
+- **Apple shrugs off the tech sell-off – but can earnings justify the share price? - www.ig.com** (priority 80, neutral)
+  - A development in Apple's space: "Apple shrugs off the tech sell-off – but can earnings justify the share price? - www.ig.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirgFBVV95cUxPTnBpeXQtUHQ5UzN4T1Q5VDQ1X2d5NmExVms2WUJ1dHd2UWFiYjF4Q09aV3Y0TkxWZ2lxVlBkNHhTR01jYnZ5S3NXWERPS0ZRTHU5d2t6ZENqLUJrT01EWDdnM1FfZUNDZGF6dXAzRDJ4TUZHOUtxSjlRYlR1X2FlenlqNWQ4LW53dzl3Zy1fYTZ3a2VvaGFYaEN4MFBVcWlqY2VjN2FvS19fdG9EM0E?oc=5
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/black-friday-deal-zone-slashes-15-inch-m5-macbook-air-24gb-ram-to-1399
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/get-1200-off-iphone-duo-or-iphone-18-pro-during-t-mobile-black-friday-sale
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/best-airpods-black-friday-deals-deliver-149-airpods-pro-3
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/best-black-friday-macbook-pro-deals-start-at-1749-with-up-to-500-off
+- **** (priority 80, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/best-black-friday-apple-watch-deals-start-at-179-with-up-to-250-off
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/29/cyber-monday-macbook-pro-deals-start-at-1749-save-up-to-800
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/29/airpods-max-2-plunge-to-best-399-price-with-150-cyber-monday-discount
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/cyber-monday-apple-watch-deals-start-at-just-179
+- **** (priority 80, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday
+- **iOS 27.3 beta 3 is out now as the wide release grows near** (priority 80, opportunity)
+  - Signals a positive development relevant to Apple: "iOS 27.3 beta 3 is out now as the wide release grows near". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3270011/ios-27-3-beta-is-out-now-heres-what-could-be-coming-to-your-iphone-soon.html
+- **PSA: Don&#039;t Update Google Authenticator on iOS 27 Right Now** (priority 80, threat)
+  - Signals a risk relevant to Apple: "PSA: Don&#039;t Update Google Authenticator on iOS 27 Right Now". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27
+- **AirPods Pro 3 one year later: Still the best, and getting even better** (priority 80, neutral)
+  - A development in Apple's space: "AirPods Pro 3 one year later: Still the best, and getting even better". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later
+- **Apple TV comedy from Ted Lasso creator hailed as &#8216;TV&#8217;s funniest show&#8217; in return** (priority 80, neutral)
+  - A development in Apple's space: "Apple TV comedy from Ted Lasso creator hailed as &#8216;TV&#8217;s funniest show&#8217; in return". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return
+- **Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving** (priority 79, threat)
+  - Signals a risk relevant to Apple: "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving
+- **UK may ban smart glasses as worldwide backlash continues ahead of Apple&#8217;s launch** (priority 78, threat)
+  - Signals a risk relevant to Apple: "UK may ban smart glasses as worldwide backlash continues ahead of Apple&#8217;s launch". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch
+- **iOS 27.3&#8217;s powerful recap feature is getting more upgrades soon, per leak** (priority 78, neutral)
+  - A development in Apple's space: "iOS 27.3&#8217;s powerful recap feature is getting more upgrades soon, per leak". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak
+- **iOS 27.3 adds two-factor authentication redesign, here&#8217;s what&#8217;s new** (priority 78, opportunity)
+  - Signals a positive development relevant to Apple: "iOS 27.3 adds two-factor authentication redesign, here&#8217;s what&#8217;s new". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new
+- **** (priority 77, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft
+- **** (priority 77, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/owc-thunderbolt-go-dock-for-14888-beats-amazons-cyber-monday-deal
+- **iOS 28 to &#8216;revamp&#8217; iPhone notifications, per report** (priority 77, neutral)
+  - A development in Apple's space: "iOS 28 to &#8216;revamp&#8217; iPhone notifications, per report". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/ios-28-to-revamp-iphone-notifications-per-report
+- **iPhone Duo vs Samsung Galaxy Z Fold 8: Here&#8217;s what each phone does better** (priority 77, opportunity)
+  - Signals a positive development relevant to Apple: "iPhone Duo vs Samsung Galaxy Z Fold 8: Here&#8217;s what each phone does better". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better
+- **2026 tech gift guide for Apple users [Cyber Monday prices]** (priority 77, neutral)
+  - A development in Apple's space: "2026 tech gift guide for Apple users [Cyber Monday prices]". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended
+- **US Stock Futures Rise Ahead of Apple Earnings as Binance Hack, Oil Prices and Midterm Elections Take Focus: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance** (priority 76, neutral)
+  - A development in Apple's space: "US Stock Futures Rise Ahead of Apple Earnings as Binance Hack, Oil Prices and Midterm Elections Take Focus: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFkbzFjTC16VjBnNUo3N2YxRU41dWtzRU56THg5dkFmWkxxaHpjb0hOWmdZWmdSODIzU2hiTjFLVXVsVXR4VUlPR3ZnUEdKRkpiRTJnV09ROEswVEJ6RDhpQ3VKNU9IRjZyT3NkZjMyM0w2UkpUemlSVmpyalRFa0dUczV6a2JBMmdreXE3QWM0T296alIw?oc=5
+- **Nasdaq 100 Forecast: NDX rebounds as oil prices fall and ahead of Apple earnings - FOREX.com** (priority 76, neutral)
+  - A development in Apple's space: "Nasdaq 100 Forecast: NDX rebounds as oil prices fall and ahead of Apple earnings - FOREX.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzgwTmxDcm9nN3V1cTZDa3BneDU5QVlPaEpCMURaUVFIUXZvcmVPRzJfRXhROUo0N1JLdnhaamNuclVwWllBOHRVekQ4cDc3S3poeVJzZnpCOEtIMy1VS1RQVkI5dW5NVVQtS2kwblNmUDc1VkFzWkV4Nl9EVUZ5cGdhMmRwTEpQYWNEYWRMbGQ2aEFUajUyMUU5VTYyYV9reHVYSjFEYnN0YWFZY2RvclJ6SFU1a3M1VXF1WGM3cXd0VzF1?oc=5
+- **Apple’s Profit Grows 12% Despite Component Price Worries - The New York Times** (priority 76, opportunity)
+  - Signals a positive development relevant to Apple: "Apple’s Profit Grows 12% Despite Component Price Worries - The New York Times". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMTBmNE4zMjRjRWdvcmNRRGVHeFBNUVZzVFhRTmFYb2psc29rUkk0THh5S2w5X3RsVHFleFNEVG02TWpXVS1zSVNyXzRreFhQRV85eWxTZ25MSFp1elFDaThLdEk5X1BQWm44c3Fsc3pCQWs?oc=5
+- **** (priority 76, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/siri-ai-will-answer-news-queries-after-apple-strikes-deal-with-bbc-cnn-and-more
+- **** (priority 76, opportunity)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/inside/apple-music/tips/how-to-get-apples-revamped-2026-apple-music-replay
+- **** (priority 76, opportunity)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence: https://appleinsider.com/articles/26/11/30/siri-ai-now-in-beta-on-homepod-mini-2-apple-clarifies-iphone-duo-face-unlocks
+- **Best AirPlay speakers for iPhones and Apple Music** (priority 76, neutral)
+  - A development in Apple's space: "Best AirPlay speakers for iPhones and Apple Music". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/668858/best-airplay-speakers.html
+- **Best over-ear headphones 2026: AirPods Max 2 and alternatives** (priority 76, neutral)
+  - A development in Apple's space: "Best over-ear headphones 2026: AirPods Max 2 and alternatives". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/201379/best-over-ear-headphones-airpods-max-vs-the-competition.html
+- **Best Apple Watch Black Friday & Cyber Monday deals: Savings on Series 12, 11, SE, and Ultra** (priority 76, neutral)
+  - A development in Apple's space: "Best Apple Watch Black Friday & Cyber Monday deals: Savings on Series 12, 11, SE, and Ultra". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/1376743/best-apple-watch-black-friday-deals-2026-cyber-monday.html
+- **Want the new (RED) gear? Be sure to take advantage of Apple’s Cyber Monday deal** (priority 76, neutral)
+  - A development in Apple's space: "Want the new (RED) gear? Be sure to take advantage of Apple’s Cyber Monday deal". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/3302052/want-the-new-red-gear-be-sure-to-take-advantage-of-apples-cyber-monday-deal.html
+- **Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more** (priority 76, neutral)
+  - A development in Apple's space: "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more
+- **Apple TV is $6.99/month (50% off) for today only, offer ends tonight** (priority 76, neutral)
+  - A development in Apple's space: "Apple TV is $6.99/month (50% off) for today only, offer ends tonight". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-tv-is-6-99-month-for-today-only-offer-ends-tonight
+- **9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay** (priority 76, neutral)
+  - A development in Apple's space: "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/daily-november-30-2026
+- **Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion** (priority 76, neutral)
+  - A development in Apple's space: "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion
+- **OpenAI’s dots are everything Siri AI should (and could) be** (priority 76, neutral)
+  - A development in Apple's space: "OpenAI’s dots are everything Siri AI should (and could) be". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be
+- **Best AirPods Black Friday deals 2026: Our picks for Pro, standard AirPods and Max** (priority 75, neutral)
+  - A development in Apple's space: "Best AirPods Black Friday deals 2026: Our picks for Pro, standard AirPods and Max". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/1377158/best-airpods-black-friday-deals-2026-nov-cyber-monday.html
+- **The iPad mini is down to $479 in this Cyber Monday blowout sale** (priority 75, neutral)
+  - A development in Apple's space: "The iPad mini is down to $479 in this Cyber Monday blowout sale". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/3302000/the-ipad-mini-is-down-to-479-in-this-cyber-monday-blowout-sale.html
+- **Apple Announces News Publisher Deals to Improve Siri AI Answers** (priority 75, opportunity)
+  - Signals a positive development relevant to Apple: "Apple Announces News Publisher Deals to Improve Siri AI Answers". Worth evaluating for a fast response.
+  - Evidence: https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai
+- **Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend** (priority 75, opportunity)
+  - Signals a positive development relevant to Apple: "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend
+- **These US states recently said ‘no’ to Apple Wallet driver’s licenses** (priority 75, opportunity)
+  - Signals a positive development relevant to Apple: "These US states recently said ‘no’ to Apple Wallet driver’s licenses". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses
+- **Apple's new CEO John Ternus faces first earnings call with memory costs at record highs - Telegraph India** (priority 74, threat)
+  - Signals a risk relevant to Apple: "Apple's new CEO John Ternus faces first earnings call with memory costs at record highs - Telegraph India". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMizgFBVV95cUxPbzEwZExOaEk2cTJUc2IxUXZuTEYwWEJDNFlPeFgtYmEtdlV0OEY3UnJvTlphcmtYc3RxRmhiRmY2NjVPUVRsRnpDYldjRHlEdVladU9VdlFMX2NQMXFDMlUxWVBaNTJZR0k1aGhuam45RkhENU9kTDAtdXByTDlWR3VXMm4wSkZUOGNUOHVjMU5FLTBDOTNBT1Z2WFh0THVUUWREOU5kYVU2OGwzSDE4NjVNRkRYYTcwYmg3cmZMcDU0ekJTLVkzb3VPWkxUQdIB0wFBVV95cUxNOGJ5cTFCaW5aNTM1V2FjQXlwcUxmY1M2Nld2dnozNXNfY1FBQUNwS2VLZ0dNSmxPTmpWTDdTVVZkTUZ6UWFRMDk1RFpybGFHVTZNcDVKLWMySlBGd0V3NUxpVkJrTkhzTkdnYUpyUVNTbzdsbkJHMUw5cEwzc3NNcmotYWRlUTRXMTZ4QjhreTJLa0RUa2hUdnJxVzN6TzFtNUpFREpBV3gyaDl4c0tyZHRaWHhEdHQtel84bkxuVUpSb25jNWdOT093SGpaUy1ENDM4?oc=5
+- **** (priority 74, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/uks-tap-to-pay-plan-would-give-banks-a-free-ride-says-apple
+- **Apple Music&#039;s Most Popular Song in 2026 Revealed** (priority 74, neutral)
+  - A development in Apple's space: "Apple Music&#039;s Most Popular Song in 2026 Revealed". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026
+- **Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3** (priority 74, neutral)
+  - A development in Apple's space: "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3
+- **The Character․AI mess underlines the importance of Apple&#8217;s approach to AI privacy** (priority 74, threat)
+  - Signals a risk relevant to Apple: "The Character․AI mess underlines the importance of Apple&#8217;s approach to AI privacy". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy
+- **Should revamped iPhone notifications allow us to block promos? [Poll]** (priority 74, threat)
+  - Signals a risk relevant to Apple: "Should revamped iPhone notifications allow us to block promos? [Poll]". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll
+- **Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more** (priority 74, neutral)
+  - A development in Apple's space: "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more
+- **Apple releases iOS 27.3 beta 3 for iPhone** (priority 74, opportunity)
+  - Signals a positive development relevant to Apple: "Apple releases iOS 27.3 beta 3 for iPhone". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone
+- **Apple earnings: where the options market puts the price of the report - Saxo** (priority 73, neutral)
+  - A development in Apple's space: "Apple earnings: where the options market puts the price of the report - Saxo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiygFBVV95cUxNamt4bmlMaUpmOWFvLVFhTG9LNkd4R2dpU0dNNnRRaG5udTBZZ3g2RjFmVFYzYjRSUjJWbS1sUHdiV2VCOXVoeTlXQnk1enNDaHhWZF9vZFBtbTdGZVBfTDQ5MVBrVWhIcElqdnAydGVCTEY5WGdpdmRzdnAwZ0ZxSzhGUU9uNUhuT3ZNQzROWlN1Y0RRX0VGMTRzOU8ycGdBWXRtRXZaV0VjczRTSnktNHhmRjlfbG5INks4alMyV2hDcGZnNEtuakx3?oc=5
+- **Apple shrugs off the tech sell-off – but can earnings justify the share price? - IG** (priority 73, neutral)
+  - A development in Apple's space: "Apple shrugs off the tech sell-off – but can earnings justify the share price? - IG". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0lGbzBnbGNVdUs4V2o3RWZweHV6SEdxZi1BWnZra09udVVzM19EVHo0RGFSRkpYbHpfTFBtbnFZTEdoRHVxdDVwMWJYZTJVNnNGUXNib1F3YTBCR1ZZNTJhanJGelZMWElaZU92ay1YZHkzelhnaHkyYnZuODI5YTNBSEN5MXZLaXJneXYxVVIzSUFLalpyal9WaEhqNi1fQUdrdVhVdlNKLUlDVUViSWN5bEZ0WW55Q3JhLXk4Sy1LSGc?oc=5
+- **Small move, big night: how the options market prices Apple earnings - Saxo** (priority 73, neutral)
+  - A development in Apple's space: "Small move, big night: how the options market prices Apple earnings - Saxo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVVwbkVLRnJITWhrWERZYUpoRlJHU2NNTndyaVYwRUQxc1c2WW1sYmdDOEMxWGs5X3UzNThZN3dQZkZhMUxuanlfbHlwZ25iY3lwdndRb05uX2doUGcwT2w4amE3dW1VLU80TnZyd2RNaDFONFpFbUFLX3FwUVZkRE9iQWJWUk54dm55dVRwOENmd3dFZTFLWGpnZVRJQ19PWUljeFZLWXJKMmJkaHhrdTJ6VkZHOGR4ZlVLOVBn?oc=5
+- **Apple earnings: where the options market puts the price of the report - Saxo** (priority 73, neutral)
+  - A development in Apple's space: "Apple earnings: where the options market puts the price of the report - Saxo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPalp3c1BrMHUtZ19zY1FFTURzTFhPbV9pdmxjS3RMOWc0YTZwY3ZWNF83UEdaTlFESzBTVTliVlZxcDRQSlNoYk16UHp3MmNCb1dfMUdmSHhDZ19UaUF1ZVY5WVVPTEtLd2p5aFFRQ08wUUNFempNNFFBRjZwN1ZudC1QeU1rVEt1T0ExMWZKQ0Nmb3BGZzlMamg0QU5fczhkZ2EtOHFPOGRjdXBLVHZfcEpLS0Y0dzdYTkZrenF5aVA0Zw?oc=5
+- **★ MacBook Pro Pricing and Configurations for M6, M5 Pro, and M5 Max** (priority 73, neutral)
+  - A development in Apple's space: "★ MacBook Pro Pricing and Configurations for M6, M5 Pro, and M5 Max". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max
+- **Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau** (priority 73, neutral)
+  - A development in Apple's space: "Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau
+- **** (priority 73, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/put-an-ipad-mini-7-in-your-bag-while-its-120-off-and-just-479-for-cyber-monday
+- **Apple TV just won prestigious award for hit drama series** (priority 73, opportunity)
+  - Signals a positive development relevant to Apple: "Apple TV just won prestigious award for hit drama series". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/25/apple-tv-just-won-prestigious-award-for-hit-drama-series
+- **9to5Mac Daily: November 25, 2026 – CarPlay Ultra update, iPad rumors** (priority 73, neutral)
+  - A development in Apple's space: "9to5Mac Daily: November 25, 2026 – CarPlay Ultra update, iPad rumors". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/daily-november-25-2026
+- **Check out this beautiful wallpaper to celebrate the opening of the latest Apple Store** (priority 73, neutral)
+  - A development in Apple's space: "Check out this beautiful wallpaper to celebrate the opening of the latest Apple Store". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/check-out-this-beautiful-wallpaper-to-celebrate-the-opening-of-the-latest-apple-store
+- **9to5Mac Daily: November 26, 2026 – Tech we’re thankful for** (priority 73, neutral)
+  - A development in Apple's space: "9to5Mac Daily: November 26, 2026 – Tech we’re thankful for". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/daily-november-26-2026
+- **9to5Mac Overtime 092: The obvious answer is AirPods Pro 3** (priority 73, neutral)
+  - A development in Apple's space: "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3
+- **9to5Mac Daily: November 27, 2026 – MacBook Air overhaul rumors, more** (priority 73, neutral)
+  - A development in Apple's space: "9to5Mac Daily: November 27, 2026 – MacBook Air overhaul rumors, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/daily-november-27-2026
+- **Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more** (priority 73, neutral)
+  - A development in Apple's space: "Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-3-macbook
+- **Entertainment - Services - Apple** (priority 72, opportunity)
+  - Signals a positive development relevant to Apple: "Entertainment - Services - Apple". Worth evaluating for a fast response.
+  - Evidence: https://www.apple.com/services
+- **Apple export earnings more than double in Nepal's Humla district - FreshPlaza** (priority 72, neutral)
+  - A development in Apple's space: "Apple export earnings more than double in Nepal's Humla district - FreshPlaza". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0VlTmd5Zml6ZVRRQXZlVFdULWU5T1ZiNnFOWnlDZGZ1S2tqVjNMZ0tRNTN5aVRmdUdjV2J5eFVTbnROQ2FHeGg2UUV6eW5rMV9SZy1GbDRKYTdKWnBTTjk2S3pGUGhTQVIwa3FHWXhtWmt5NXZGQ183eDNEWExjb21UU2c0MXp2Z0N3ZHBGdnVidXBTZzBYeWVycGx6X1B1bVg0eG9UZmdjRFZwNVpGS0FLRzItaURCU3gzMlJfOA?oc=5
+- **What Has Apple Stopped Talking About? - Trefis** (priority 72, neutral)
+  - A development in Apple's space: "What Has Apple Stopped Talking About? - Trefis". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMingFBVV95cUxQem5wRlJZQlRpUFhJSmZTYjJhUGh3VDNLUTFlMjRoV2tObVdQNm16TUxfVlZMNE1pOXRCZGZLbjVndTg4c2Y4eURGR0FPWGFTd2ZzeEZOMHFsTXFZd19BbjBVY3Z1S2pBRm5JckxlZnZuR0pXR2RNVUJoY0ZobzkxSmR1cHNuaEdwZUc1WGRoTVZZd1BIY1QyUFNfTmZVQQ?oc=5
+- **Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next? - Yahoo Finance** (priority 72, neutral)
+  - A development in Apple's space: "Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next? - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5
+- **** (priority 72, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/apple-faces-another-app-store-antitrust-fight-this-time-in-chile
+- **** (priority 72, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/wines-native-runtime-update-leaves-rosetta-2-behind
+- **** (priority 72, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security
+- **M6 iMac Cyber Monday sale knocks up to $100 off at Amazon** (priority 72, opportunity)
+  - Signals a positive development relevant to Apple: "M6 iMac Cyber Monday sale knocks up to $100 off at Amazon". Worth evaluating for a fast response.
+  - Evidence: https://www.macworld.com/article/3291279/m6-imac-cyber-monday-sale-knocks-up-to-100-off-at-amazon.html
+- **The black M6 MacBook Pro with a bonus 96W charger is a whopping $420 off today** (priority 72, neutral)
+  - A development in Apple's space: "The black M6 MacBook Pro with a bonus 96W charger is a whopping $420 off today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/3301984/the-black-m6-macbook-pro-with-a-bonus-96w-charger-is-a-whopping-420-off-today.html
+- **Latest macOS beta: What’s new and should you install it?** (priority 72, neutral)
+  - A development in Apple's space: "Latest macOS beta: What’s new and should you install it?". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/671123/should-i-install-macos-beta-latest-version.html
+- **Apple Music Replay 2026 Now Fully Available** (priority 72, neutral)
+  - A development in Apple's space: "Apple Music Replay 2026 Now Fully Available". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available
+- **Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas** (priority 72, neutral)
+  - A development in Apple's space: "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3
+- **Judge orders Apple to produce 3,200 documents in Epic Games dispute** (priority 72, neutral)
+  - A development in Apple's space: "Judge orders Apple to produce 3,200 documents in Epic Games dispute". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute
+- **These are the best Mac Black Friday deals** (priority 72, threat)
+  - Signals a risk relevant to Apple: "These are the best Mac Black Friday deals". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/mac-black-friday-deals-roundup
+- **Here are the best Black Friday iPad deals** (priority 72, threat)
+  - Signals a risk relevant to Apple: "Here are the best Black Friday iPad deals". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/here-are-the-best-black-friday-ipad-deals
+- **Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only** (priority 72, threat)
+  - Signals a risk relevant to Apple: "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live
+- **Apple Music Replay 2026 now available: Highlight Reel, new data, more** (priority 72, neutral)
+  - A development in Apple's space: "Apple Music Replay 2026 now available: Highlight Reel, new data, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel
+- **Apple reportedly moves away from unit replacements for cracked iPhone Duo displays** (priority 72, neutral)
+  - A development in Apple's space: "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays
+- **Report: Researchers uncover spyware disguised as a diagnostics app on the App Store** (priority 72, neutral)
+  - A development in Apple's space: "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store
+- **Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out** (priority 72, neutral)
+  - A development in Apple's space: "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out
+- **macOS 27.3 beta 3 now available, here’s what&#8217;s coming** (priority 72, neutral)
+  - A development in Apple's space: "macOS 27.3 beta 3 now available, here’s what&#8217;s coming". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming
+- **Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3** (priority 72, neutral)
+  - A development in Apple's space: "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3
+- **MacBook Neo vs MacBook Air: Which should you buy right now?** (priority 72, neutral)
+  - A development in Apple's space: "MacBook Neo vs MacBook Air: Which should you buy right now?". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/macbook-air-vs-macbook-neo-buying-guide
+- **** (priority 71, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/2027-product-launches-and-beyond-on-the-appleinsider-podcast
+- **macOS 27.3 adds three new Mac features, here&#8217;s what&#8217;s coming** (priority 71, opportunity)
+  - Signals a positive development relevant to Apple: "macOS 27.3 adds three new Mac features, here&#8217;s what&#8217;s coming". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming
+- **Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]** (priority 71, threat)
+  - Signals a risk relevant to Apple: "Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile
+- **Apple FY26 Q4 Earnings Preview: iPhone 18, Margins and What to Watch - CoinDCX** (priority 70, neutral)
+  - A development in Apple's space: "Apple FY26 Q4 Earnings Preview: iPhone 18, Margins and What to Watch - CoinDCX". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMickFVX3lxTE1CMDJqanlTaG9CM3lfY0MtZGhkUUt1RFd5WFBUWWxNSnFkMFBKTk55OF9xY044TE9qNDUtZDQ0cGdQVUIyai1JWmJETk5mbU5CeXFseWFBbWpSR1JMcnVkenpmeks4UFVvX3FkX1ZfTXN5Zw?oc=5
+- **** (priority 70, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/28/apples-15-inch-macbook-air-m5-is-still-discounted-to-1199-for-cyber-monday
+- **** (priority 70, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/12/01/narwal-flow-2-review-cleaning-your-apple-home-with-matter
+- **OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers** (priority 70, neutral)
+  - A development in Apple's space: "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/openai-apple-counterclaim
+- **Apple Reports 4Q 2026 Results: $30.7B Profit on $114.5B Revenue - MacRumors** (priority 69, neutral)
+  - A development in Apple's space: "Apple Reports 4Q 2026 Results: $30.7B Profit on $114.5B Revenue - MacRumors". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMibEFVX3lxTE10ak1yUjJUbzBNUnMwYm9fWDFxWkZFb0JhN3pjQWJXak05cndJNVFQN3JtNHlPRjR3NGFVMWtaX1ZpNVk4WldNWXJ0UHV3dER6WDctdmt2anB4cVBzSl9HS240emlYWFV0aHFiQw?oc=5
+- **Apple Earnings Preview: Can $113B Revenue Offset a Margin Squeeze? - EBC Financial Group** (priority 69, neutral)
+  - A development in Apple's space: "Apple Earnings Preview: Can $113B Revenue Offset a Margin Squeeze? - EBC Financial Group". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMifEFVX3lxTFAxWWptMU9NWjl5TjFteTFtdzVocFdsTy14eGljZEVrYnE2UXNJRElCVi12eDgzR0JIZGY5OW9aRDZUWGpIbkxjbk1yMTZlWFpCRXlEYjBKT0g1TWFwSEtoM0lXSk1tbWVVaTR0aHRpOVRnWm5BLUx2VlNrV3c?oc=5
+- **Apple earnings: iPhone sales lead revenue upward - Yahoo Finance** (priority 69, neutral)
+  - A development in Apple's space: "Apple earnings: iPhone sales lead revenue upward - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMingFBVV95cUxOQlBnNkN3QXJwWDBfLTB4ZFZPZEZGUEZNTWxYU09vMjhWSkNpbG9JQVRaWnk0MUl4Z1RwcDNCYU5Bc01Sbi10ZnJNZ3pJTTlMdUQzQngtMlhWdllnRU1GZHpaanpKUHg2azVPTWdJVk9ILUtHN3ZtM2dvZGpEcnIzVm9fN0ItVzVIVFNVOXFkc2tDOWlueS0wZzNOX2o4dw?oc=5
+- **John Ternus’ first earnings as Apple CEO: iPhone sales are up, Mac has its best year ever, but ever-so ex - The Times of India** (priority 69, neutral)
+  - A development in Apple's space: "John Ternus’ first earnings as Apple CEO: iPhone sales are up, Mac has its best year ever, but ever-so ex - The Times of India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi1wJBVV95cUxPSHhtNUo1ZzgtbzB4N0JSa1dRTVk1cThzd3BxMXVxTlpRMUVfWGtWQUxYbFVqMjlOZm9KUUY1NkxQOFdOVm01c1JSV3gwRTFlOTRZLS1hMW1ER3lWdU1ncVJoZmVXSE9KUVVSMVRMMUw3dmNPOUs1SWRwTlBQTTdqWWRsZTFBM2NNZUEtamN6eGN5NDltSnkyS0JvQTQ1OWk3WE43bERRQTY3Qjg5d204a0w5TVBIcHBRdkdpRkdLS2NjRmZTYnFpV0w1ZmJ4UFlXSkRYX1dMa0hJUGdxQ1R1OVhwUTMxY1dUOHZac2NKLTJKVG9tY3duZmhwYnBoNmlFOFFDeVF5YUp5NnV1Z0thMFZyMWlOdUtKeEVCTjcwcWNOVTNRZVQ3MzNWWjMyOVp1STM3OHlQYUxiWkoxQnRaS29UcHNhSU5LNWFJWE8zQ0RMeW5Zckw40gHcAkFVX3lxTFA4YnpFVnBCbi0zUXVXRldJWkRObzBLN2dhTVItd19aUVpUS0pwcks0T3I3S1QxQTVQMHdYSGFzX3RTVG9hTUhkLXJ3R25WUVVlY2RmeDczZXJZclVidFJGczZaVjlBcDg2MmFTZkI1MVBoakRqRDBBQzgwaGRGUmF1eUQ5WE4wdDRqMjB6VmVKa3VGZ01tWEV4a1NNa19qbmtncUw4MUx3QXVoZFNqY1NMOWd0QUlxRktHQl9GaGoybmxtYmpaWlZEOGM0dmxwM2NVTWdKcE8xa3JteHJaemVSSGYyVDB5M1BGZTdpUGJwWjl2VkNBaVFEajk4UmdWaTR0b2RSV0UwZFFXempsUndGTUxfb002ZURDWF9qalRKcnhxVXp1LUMyT2NXaEU4d05ISTZrTUUzWkdPU2VBRTVpSFFZNnFxSWRBeUhsYjFQUk54Uy1ES1RQVlAzSg?oc=5
+- **Qualcomm Earnings Preview: Can AI Data Centers Offset the Apple Cliff? - tastylive** (priority 69, neutral)
+  - A development in Apple's space: "Qualcomm Earnings Preview: Can AI Data Centers Offset the Apple Cliff? - tastylive". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirgFBVV95cUxPTi1Ob0h6SUsyeTBtTVU5R0xYaHV0d2RfSXBFTlJUaF84eDBKUVBSVG1VTHlPUU9wa3VucHlSX09HczFFSWtPY2pBT09tQWVIV01DSHk0bC05Tk0wN05xb2d4Q29GeUFtZG9tU3h2Z0ZpM0lKV0tpcC1FSkJ1dTVBM3NjVXA3b0l5WWFLejVCRzhGOG1JNjNYRGhGbmZLdGhnb2xLRlUwc3l0M0ZqSmc?oc=5
+- **Apple Posts $57.6 Billion In iPhone Revenue, Beating Wall Street Estimates - Forbes** (priority 69, neutral)
+  - A development in Apple's space: "Apple Posts $57.6 Billion In iPhone Revenue, Beating Wall Street Estimates - Forbes". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGh4ME9hOVV0anYwUGVxUF9MMTRfdWJjeXNJc0J3QzN4R3ZtUi1LTzNhcll6NHdOLS1qYzU2OXRfVkJySExaS3NPZkRqUk9PRDlKaS0tS215aURlei1zbFJ5RlVpRW5TdjdXbnExY3otMjZFWTB0UFc4ak1BVlpNRW9LVDVJSUhpaER3SEJ2N1VVNUlKWjBoalJ3azFTbXhXajIwc3VVZ01hRUNqQ191SkpJeUhZSkE5cGJHUHRCYUU?oc=5
+- **Why Can’t Pricier iPhones Protect Apple’s Profit Machine? - Open Magazine** (priority 69, neutral)
+  - A development in Apple's space: "Why Can’t Pricier iPhones Protect Apple’s Profit Machine? - Open Magazine". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilgFBVV95cUxNaE1lcFpaNTFDN3VkODZkQjJNNjFlZ2UwaDZ5ZUNVQy04MmtDV3E5dTdZUGdmSFY3eG5hR3hhcVRicTNvLWp1ektyVUZ4WlBGc0RTTWwzenJmY2NrWEdPME5zLTd5d25JNEQtQ2l6bUwxUHhueGJXeFVmb05UMEdSX2NCY214WVhhOWNKQnpnbklsUERENVE?oc=5
+- **Apple Posts Fiscal Q4 Beat On Strong iPhone, Services Sales - Investor's Business Daily** (priority 69, neutral)
+  - A development in Apple's space: "Apple Posts Fiscal Q4 Beat On Strong iPhone, Services Sales - Investor's Business Daily". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVFkV01YZnRtcVJERHpnS1piZVFreC1kRmNmQV85UWxTekN6UVRtT1hMT3hDRmJiTC0yajF6VUJRaFVibmhTamowNlBqa1R6a0hSTm8wRjdFb3FZdUZvMlhrenF0YmcyUnJIOGc1YTNVNzdMNkVSQkw2LVAtWmp3Y2h0dzVRMmlSX1pB?oc=5
+- **Apple Earnings: iPhone Revenue Rises 18%, but Shares Look Expensive - Morningstar** (priority 69, neutral)
+  - A development in Apple's space: "Apple Earnings: iPhone Revenue Rises 18%, but Shares Look Expensive - Morningstar". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDZQazdUOGVMUGlRMzRaMHFzY2pKcFk4Um5kYkYzWmhSRG9jUHlVVmZOeFcyY0h4QnN2SzdCSW9vV2FFLVBlNnNuU3Z2dHBLZUhUR0xVMEZUY2x6WHh5X2FDYUxMbVZ3QllOclNXSllPd3BQYmFHajAzY3oyMWRKc3J4X3dITl8tUjJDSDhGQzY3QV9MTklkd1dLYw?oc=5
+- **Watch Apple (AAPL) Earnings On Deck After $1 Trillion Rally: Preview - Bloomberg** (priority 69, neutral)
+  - A development in Apple's space: "Watch Apple (AAPL) Earnings On Deck After $1 Trillion Rally: Preview - Bloomberg". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirAFBVV95cUxOTURnQk5TM1JLR2wxdzdoZFZqcUc0NHFIUGEzYlVDU0NwRFluOGs1dVNKWHVsa1Y3V1FKb01EWGJTS1J6b3p4ekhRUTktaVMzaE96Sk9YcGFvYnVWNmtTaUxfZHZ6WktZR1FhUWtkdkE0Zk9rU3hrbk9iMjBVaENDaWg0RkNvOEQwV3I3ZHVaNmlRX28yVDgzWE5HZTlXNDFCd2xUaUVfWWRvdjFX?oc=5
+- **Apple's earnings grow 20% in 2026 with modest s... - Pluang** (priority 69, neutral)
+  - A development in Apple's space: "Apple's earnings grow 20% in 2026 with modest s... - Pluang". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1ZzT2FuZDVZcFJLblVhV0NCSVNXMTVMSTJ3dlhjeTVYMUN2dmtNaXVCS1ZocGlnNXd6YzQtTEtKeE9MZDJRNXAxc0dXdEh2Ymh3TC0xQ3NmWmE3VXdSWExaOUZLaFkxSGc5R2RiblpHLUlqNUVwZjVpQ3JwaXpTX1NhRG1XUUNBWGVRTm1iTC04WEF2MlE?oc=5
+- **Apple Earnings Review: Revenue Beats Estimates as Memory Crunch Threatens Margins - Morningstar** (priority 69, neutral)
+  - A development in Apple's space: "Apple Earnings Review: Revenue Beats Estimates as Memory Crunch Threatens Margins - Morningstar". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVF4eXZaLS1EbzQ5N2x5QXVXeTV0YTluazBQLVFnbDJpWklYZjlSNEF0UnBzM2Rkd25yU2lDWU5iV1czd2JuX2lITFlVSXRVMEM3dzI3Y1BSQlhOeW5aVWd2c2hOcXhTaFJFODBXNGdEMXVpQktNMTZmYlVjcnZDeWk3ZV9zYmpZcHZ3ODRadl9LU01oSC0wU2FTaUpwTnRYUzU2MVgtMlB0TEpHbjk4dU1B?oc=5
+- **Will Rising AI Capex Alter the Free Cash Flow Outlook for Apple Stock? - Yahoo Finance** (priority 69, neutral)
+  - A development in Apple's space: "Will Rising AI Capex Alter the Free Cash Flow Outlook for Apple Stock? - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGpYSlZnQmQ3ckVHZ3BOckxIRnRGUVo4dEhLdDA0TXBzMHJsa29CeVRuWlE1ZTg0Zmd3al9BcXR1b19FWXNheXhtbVg4UkZTM191U3RrZXRreVlJX2pxRG9jNnBTMUpxTlQ0OFozaWlpdFIxYXJJTFh1WG0ycUpFZWtXRERPejFwY09NdHM4RVVuemJ0?oc=5
+- **OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers - Yahoo Finance** (priority 69, threat)
+  - Signals a risk relevant to Apple: "OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers - Yahoo Finance". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG1mT1lPYzVxQVFRVVdmNWRtQnlqUVZxc3BoU3hDeDB6TkFrcE1LUFVaTVBSSFVvcERsSlBNdFNDdHJzVTZrQmdoVTFUU0drVjNoLUxBNTM0RFkzd1lPZGswMWRjaGVpWmNRZWdyZFA3ZklBdnNULV9Od2F4M19RekpGNE1hckRUWDZqMWNFWG80ZVVMdkJtbWxra2UzbXpmaWFSSk9xMnpBN3M?oc=5
+- **Apple (AAPL) Earnings Dates, Reports & Conference Call - Moomoo** (priority 69, neutral)
+  - A development in Apple's space: "Apple (AAPL) Earnings Dates, Reports & Conference Call - Moomoo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivgNBVV95cUxNMzlnV0wtNXlfT2QzVzU1Rjh4QUNZdzIzM25xR0pfTnZNRE9ZZGtULXFDN1hBdnc3Skw1cmRoT2t2Tkh1Q2hrYXNKMlBKZFNwdFVIeWJtVi1XOExabHlLNGk4ejFHdEJiaTNFX1MzUF9mdVNuMkFCRExpNUhmWWQ1elRnQWFLS0IzR2dxSjlFX2xCdlRFWTRibGtsNXFpZXN6VlNpaGgyMElTM3lGRWVqWGtLM0pZNTh1ZHpidmRtQWtqRHFUbm12TGRhbXExdG5nc0UyTVp1VFN6b09OYmp0LWphVzdBS0tsSGd3cDhLSl8zMFNVNGlscTA1ell3VE9LTXY5V2IxTS03SGk5cWRkNnVJS3BxZjdBMjlLMTNqV0J6X01UT0NCa25PWExVNEp2Wk9aZ2NDcDcyNXM2ZmVDTWw1dENfN0VCdi1kVnltakdCNTJzWjhsRXFERVFpMHN6bmxKWTRsWEljN01qUzFWNlNlRHhyd05PaU1DRlJpY1ZvRWdlajdUNDVpZlhXNTB1dDhRekJlZHk0b2ZGYVlGSC1GMC1sUWM0b1ZMdGloYUI2WG9qc0hhTEZyMTVHQQ?oc=5
+- **Apple to report Q4 earnings Monday, with iPhone 18 sales in the spotlight - Yahoo Finance** (priority 69, neutral)
+  - A development in Apple's space: "Apple to report Q4 earnings Monday, with iPhone 18 sales in the spotlight - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0xOOWdDN2pXdGpnZnlHTzliX1ZST05ITXdYZXZ5WVN2WFI1eGYxYlcwVnZvWGFkMWNhcklYaXJYQkN1dlR2OHA4RzZSNDRQNjd2ejd2N0k5UW1QeGk1dVdQbHpjVmZaMWhoamc0Ml83bkZWRTBPc1B6aUVLRUUwVTJpM0JxYWpLYnhkc3Q1SXpwdnZpSkFuWEJrWVlyNzZjOXNOZG5CdHgwaEhReWM3SE9Dd09tT2h4SzFzQk0zTFcxR1BNT2oyRF9NMjU?oc=5
+- **New CEO John Ternus delivers an Apple earnings beat — but China and iPad sales miss - Business Insider** (priority 69, neutral)
+  - A development in Apple's space: "New CEO John Ternus delivers an Apple earnings beat — but China and iPad sales miss - Business Insider". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXR1cDdJZ1dyc1dhZGhOd3ZHVXA5MkJTbWFuUXlRRkZuQmxtQjl6dW9leGh5X1JXeXg0QUpiVWt5ekJ1M3htZmEwLTRMa0M5anQ1YnA0anpGdUdnR1BlRDdsQXVUMVliUmw2ekRjQXNWTFdMVXVPTWV6cUVXUUR6TUk2cGNxZw?oc=5
+- **Developers Continue to Optimize iPhone Apps for the Duo** (priority 69, neutral)
+  - A development in Apple's space: "Developers Continue to Optimize iPhone Apps for the Duo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://x.com/gregjoz/status/2122393925080252469
+- **★ Jon McCormack Retires From Apple** (priority 69, neutral)
+  - A development in Apple's space: "★ Jon McCormack Retires From Apple". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/2026/11/mccormack_retires_from_apple
+- **** (priority 69, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/28/last-call-for-amazons-599-macbook-neo-black-friday-deal
+- **** (priority 69, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/iphone-18-production-will-start-months-behind-schedule-for-spring-2027-launch
+- **** (priority 69, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/29/crime-blotter-ipad-school-thefts-in-ontario-and-florida
+- **Cyber Monday isn’t over for Microsoft Office 2024 —still on sale for $39.97** (priority 69, neutral)
+  - A development in Apple's space: "Cyber Monday isn’t over for Microsoft Office 2024 —still on sale for $39.97". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/3302253/cyber-monday-isnt-over-for-microsoft-office-2024-still-on-sale-for-39-97.html
+- **Apple touts &#8216;longest battery life ever in an iPhone&#8217; in playful new 18 Pro Max ad** (priority 69, neutral)
+  - A development in Apple's space: "Apple touts &#8216;longest battery life ever in an iPhone&#8217; in playful new 18 Pro Max ad". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/apple-touts-longest-battery-life-ever-in-an-iphone-in-playful-new-18-pro-max-ad
+- **Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns** (priority 69, neutral)
+  - A development in Apple's space: "Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns
+- **Sketchy suggestion of ceramic iPhone 20 Pro** (priority 69, neutral)
+  - A development in Apple's space: "Sketchy suggestion of ceramic iPhone 20 Pro". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/sketchy-suggestion-of-ceramic-iphone-20-pro
+- **South Korea proceeds with case over allegedly misleading Apple Intelligence ads [U]** (priority 69, neutral)
+  - A development in Apple's space: "South Korea proceeds with case over allegedly misleading Apple Intelligence ads [U]". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/south-korea-proceeds-with-case-over-allegedly-misleading-apple-intelligence-ads
+- **OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds** (priority 69, threat)
+  - Signals a risk relevant to Apple: "OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats
+- **BMW explains why it&#8217;s skipping CarPlay Ultra** (priority 69, neutral)
+  - A development in Apple's space: "BMW explains why it&#8217;s skipping CarPlay Ultra". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support
+- **** (priority 68, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/government-malware-app-was-on-app-store-for-six-months
+- **** (priority 68, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/third-developer-betas-of-ios-273-macos-273-are-out-now
+- **Spyware Disguised as Network Test App Hid in App Store for Months** (priority 68, neutral)
+  - A development in Apple's space: "Spyware Disguised as Network Test App Hid in App Store for Months". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/app-store-spyware-issue
+- **WhatsApp drops support for older iOS and iPadOS versions starting today** (priority 68, neutral)
+  - A development in Apple's space: "WhatsApp drops support for older iOS and iPadOS versions starting today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today
+- **Ternus’s First Apple Earnings: 47.9% Margin Company-Wide [2026] - shattered.io** (priority 67, neutral)
+  - A development in Apple's space: "Ternus’s First Apple Earnings: 47.9% Margin Company-Wide [2026] - shattered.io". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMigwFBVV95cUxPdEcwMHdEaWY5RzVFZ0piRkt0eUF3TW51eG5yZ0FxTmZfSUdCVWlCRjJHMWJodnZTZmlRcDdiZEJrTk1YVjkyUHUtNXNHOE9IMEgteUxfbVVMdVFSTVB0OUVjTnNEbmlKOTY5clBDZ3pOZHVSeTlqLUF3RXE4aXhHbllRZw?oc=5
+- **Apple joins a parade of technology hiccups in recent days - Japan Today** (priority 67, neutral)
+  - A development in Apple's space: "Apple joins a parade of technology hiccups in recent days - Japan Today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU9wQTJZSWZCVGk0UjZuVTZtSVhaVG1HTUQzMHRoemR4eDJ6T2pyenVXei1HVW9BYnFwMV93d2x2Y3l1SlFHRXdiWE9zMVBIQmE3cGFaWWRJOGdTeGNwNV93VTNDNXhXaW81TUR4RE1qLTItaFFfSHprdW9BZkR1a3l1WUgwMTNwT1RnOHo3aV9OX1JyMnlKazhn?oc=5
+- **Apple Documents Extra Apple Intelligence Usage Limits Per iCloud+ Paid Tier** (priority 67, neutral)
+  - A development in Apple's space: "Apple Documents Extra Apple Intelligence Usage Limits Per iCloud+ Paid Tier". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://support.apple.com/en-us/127901
+- **OpenAI Countersues Apple for Stealing Trade Secrets** (priority 67, threat)
+  - Signals a risk relevant to Apple: "OpenAI Countersues Apple for Stealing Trade Secrets". Exposure should be assessed before it spreads.
+  - Evidence: https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1
+- **Vocal Remover for Mac: How to Remove or Isolate Vocals From a Song** (priority 67, threat)
+  - Signals a risk relevant to Apple: "Vocal Remover for Mac: How to Remove or Isolate Vocals From a Song". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macworld.com/article/3286848/vocal-remover-for-mac-how-to-remove-or-isolate-vocals-from-a-song.html
+- **Apple Earnings: Supply and Memory Costs Cloud Immense iPhone Demand Picture - Morningstar** (priority 66, neutral)
+  - A development in Apple's space: "Apple Earnings: Supply and Memory Costs Cloud Immense iPhone Demand Picture - Morningstar". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTZtLVJzT0xzSnBkdi13QW4yZ0ItbTVSdGJSeDczaVBmeGlWZVZlU1VJV3pjb0t5aHIybHUtSXpfT3F4eTRiM0h0c0U1RlkwbmtkR0pvSFJia1FwSXdkNFlzb21FOVJaTTh0ZHZYSnhiQlhnR3V4bllSYUs2ZE9RU2xlbmFJUTRiOEhsVXpJSnpZZFlGS2pzeGF2cm13dkpS?oc=5
+- **Apple Earnings Preview: Tim Cook's Last Report as CEO Meets a Near-Record Stock - tastylive** (priority 66, neutral)
+  - A development in Apple's space: "Apple Earnings Preview: Tim Cook's Last Report as CEO Meets a Near-Record Stock - tastylive". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiugFBVV95cUxNblE5aDd0WkM1TmladEtOM1dqb1IzMWl2M3hPTWx5dnZieUpBQjIzdTZsQ2wyU3Mwa00zYW1jWV9PcGdSbUZXQzdCalhBMFExRExFbGlrTlR4OWhibTI5TzFyZ3hFVllodW1kdFVTUk1UZkFwNTV5Vi0wcm05TktEcVRzQl91aWNYYmZxZ28taGJyZ051dDdKLWhXUGVYSk9lVUIxWDMzOWU2ZUxZeDdpV3kwdVZIQmZnanc?oc=5
+- **Apple revenue forecast lags Wall Street targets as iPhone maker struggles with supply chain - The Hindu** (priority 66, neutral)
+  - A development in Apple's space: "Apple revenue forecast lags Wall Street targets as iPhone maker struggles with supply chain - The Hindu". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZTJtcVdJR2RvdzZPRE9vYXR6enRVTUhIWXlRY09yUGNJVzhDOU9BcGdQVFUtYWZFOUJDRjlMNTVncU1za3RnU1VUQ1RWXzI2SkwzYjN2ZHFacE4zMksyOWdxcTFHWGxpWHlyenI1QURyeE5jNDc0TFVYMmZSdEhqUENnQzBHZWNTWVBWX1dkbXluY0w0bHo2cnZkWDhaOFNTeDNCNFowOFd1U01VeDZjZWpnY0dSZjNFbldTbm1sNHQ1d3VYN28zMHBYMjU0VEE1c3drWjRVTmZ5b2I4Y2NEUnN4VHVqLXI0RkIyMdIB8wFBVV95cUxOVTl2a1BYZ2ZPVFE2R2h4MWliTk85Vzh0N05XbnpTQ05kVUdRd3NwWER3cVlrV2F4dV9Wd3lCcXdyX0trcDNMM2t1VXNYZzBwQ1dJZlZqY0lXRG83UmFqQ0Y5SEF4d2NCSVdlNTU1VkNhX0g1eEJINFFHQ0NKbDNGRmJyUkdLZHpPN1ZvVE4xMmg2VnhGcTVwV2lnajJtT3NMYnI0aWpxSUZRZE9TdXJrOG90Vy1TaVJ3bzRlQXd0ZFMtMkZPQ3A5cTNnT2Y2aGdlWHlpbzVmdzE0RmNxZ2FFLXBQczdONHJTTUpTeVo1Zm9CSjQ?oc=5
+- **Apple Q3 2026 earnings preview - IG** (priority 66, neutral)
+  - A development in Apple's space: "Apple Q3 2026 earnings preview - IG". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmVEZFJiT0RvclRjZkFEZ2t2a0lsbmpsR1JvZkVWZFA2ZFFRdWhvbHNmUEZNS3lKTGNQenlINkxYcjQ5c1ZmYzFLNUY2cUMzbGZycDUwb0lXSkluOEhwb0hrNGFZenY4Q2VHQjI1bUJVUkdxZlZORlhFLUdjaHR0aUN6U3NhT3M?oc=5
+- **Apple earnings preview: Q4 2026 - S&P Global** (priority 66, neutral)
+  - A development in Apple's space: "Apple earnings preview: Q4 2026 - S&P Global". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmRlNV9UMjZBbU5LYzdBaGE3M1F0ME5qb1hWUm4wMHZCeUY3ZDZ3ZVgwUjg3QmU0NG5DNlVsTzJBWU8yQjV3OXZSbWRVTnBvYmstTDE4dU1uVDVWYWQ0SDVDU0ROelRUN2xxczFseU5WaVg4NS1xdXhLcTJzaE5aSTBkZWliT2lRZlhrbDdUT0dwZHYyUW9QSjZyR20zZDNielJGaEppREY3X2dCZnc?oc=5
+- **** (priority 66, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/black-friday-nab-this-13-inch-macbook-air-with-m5-for-just-999
+- **** (priority 66, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/27/the-redesigned-ipad-mini-8-is-already-100-off-for-black-friday
+- **** (priority 66, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/28/amazons-149-airpods-pro-3-deal-has-been-extended-to-cyber-monday
+- **** (priority 66, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/smarter-holiday-decor-our-2026-smart-home-gift-guide-on-smart-home-insider
+- **** (priority 66, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/cyber-monday-apple-deals-are-selling-out-fast-save-1000-before-time-runs-out
+- **** (priority 66, threat)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing
+- **These are the best AirPods deals for Black Friday** (priority 66, neutral)
+  - A development in Apple's space: "These are the best AirPods deals for Black Friday". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces
+- **Apple announces Siri AI upgrade to integrate news from many publishers** (priority 66, neutral)
+  - A development in Apple's space: "Apple announces Siri AI upgrade to integrate news from many publishers". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers
+- **Apple's new CEO faces earnings test as rising chip costs cloud outlook - Yahoo Finance UK** (priority 65, neutral)
+  - A development in Apple's space: "Apple's new CEO faces earnings test as rising chip costs cloud outlook - Yahoo Finance UK". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnhYeTQ1c0MzSVhFUUtMc1hrcm5WX3lidkJGanF1eHU1YmNSZGFISHpVNUg3UllvMUZ0T3FfQ0pnZVFWRG9xRTgycHlxV2lfeE81MV9wa0FYd0JqVi0xY09nTFhsVnQxVXpHaE5HcGEwNk5hamdFdjZHR3pEbVJUT0hVZ01JZw?oc=5
+- **Apple outpaces sales expectations as it continues to battle surging memory chip costs - Fortune** (priority 65, neutral)
+  - A development in Apple's space: "Apple outpaces sales expectations as it continues to battle surging memory chip costs - Fortune". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUTN1YVBFT2lLTEhCXzJLZ2tpWkRBcExXSHlIdS04Y1pySjZCX2NQVi1GaFF0enJkMWZkTExNTWpnNmNzNk5uRXJzUElGM1dmaFh6ZUh6ajZxemhFOFJ5S1gzRFFUWlgxQXoxOHlUZ2JzM0dLVV9QSUFXblVWSlprRk1TSDhIYnNZUHlWaC1hZUJnN1BCcFYzYkNtbUV1cU14N21TejBLYkxWOTVCeXgzLUdfLVFnSmo3?oc=5
+- **Apple earnings analysis: questions answered and next catalysts - Investing.com** (priority 65, neutral)
+  - A development in Apple's space: "Apple earnings analysis: questions answered and next catalysts - Investing.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnpEalBZZU5kdE55NEo1UDhxZGctdVdITm4wNGx3bU5LS1I5dkhyRDRhd1hmMC1pT1BlWEJfM1Fzc2hmUXFBLXlBWldzNXgwMlhUb01JeFR1QVVxY19kbUxmbWszN3dDdzlmVmVhLTN5U1BzUWYzTS1FRFpDVWxfajZlc1FtM0FmeE96dk5jMnhvdE9ST1o4U2VIaldGNUZ6QzJwQmpjNmx4djluT2Zpc3F3NkpsSzV5VUtBcV9JTkk?oc=5
+- **Apple Sales Rise 12%; Tariff Refunds Pad EPS: Rapid Earnings Reaction - The Motley Fool** (priority 65, neutral)
+  - A development in Apple's space: "Apple Sales Rise 12%; Tariff Refunds Pad EPS: Rapid Earnings Reaction - The Motley Fool". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1lZbUxTVF80MkdSR1NYbmh5THZva0ExREZobUhXOExRYnFMN1RNUzhpckdnMFA1N21tWmNjZXpnQlhmMUR2QU0xSlhFeFlHM2ozbzRxaXEwbkZmZUcyd0NOdGJ6VklIb2xFNHU3bFdLd1h4WVR2aF9rRGI1LWpWaWFIUVNvWHZUdUNpU1pORGVfb3B5ZnNqM0J3V1RNdkZsQVVKSHR5ZmFxS0ZNUkE?oc=5
+- **Live Take | Apple Beats Earnings, but Margin Guidance Raises a Bigger Question - Moomoo** (priority 65, opportunity)
+  - Signals a positive development relevant to Apple: "Live Take | Apple Beats Earnings, but Margin Guidance Raises a Bigger Question - Moomoo". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXZuNEFxUHk2RS04cGtHb1Iwb2RFR1JreG1TSnE2dXNwRjFVQ2pOODYwQnFPLXgxeEthLXZ1NXRES0pmRnpnYmozeThnVnp4dFBsT3JkbW40Q09jaTdlMktXN0E1UDhTSmk4ZFA5V2p3VDlzN3VtVF9aZngwdHBVbTBoR0RmTGY3b25yYTZzNDZDQlJKWXdGM0FxRzBObHQyYk9hZGVxVW16ZWQ2OHUw?oc=5
+- **Apple Q4 earnings on deck: What to expect - Yahoo Finance** (priority 65, neutral)
+  - A development in Apple's space: "Apple Q4 earnings on deck: What to expect - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimgFBVV95cUxNby1Yb1U2a0ExVk1VZWIzVUVHUnRHVDVyalB0b3c0bGxXbkJOOU03MkJud1VqQzVuYk1qQWhqVEN5dVg0bWpSWWhXMldmYnR0Y1pxLS1tdDdLVmFsNkpZdWdkOU5kZXVaMjU3bmhZQndMdnkyZjdoWEs2U0c5UGY3YXpVdmQ4TkRsM3VaWW9mOGY5QWZHcDZIZ2Zn?oc=5
+- **Earnings Results Wrap with Apple After the Close - Yahoo Finance** (priority 65, neutral)
+  - A development in Apple's space: "Earnings Results Wrap with Apple After the Close - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMinwFBVV95cUxPYzZ0QjQ4WENXVlh1N3p4X2JOMHIwZFUtMEtTQ0hBcHZZb0tDSDN4bDN0VDkzbVhFU0o0ak5wVGdWMHgzZVljMTdHdTZSdldObEFDVWRrc1dmQ1BOamFKVjl6aWtwS0pMaS0tU0M1SGdtMy11MFhqT2tkSmp2QnF0UU9GdndldlUzejRlRkRRbExYYURfckM1c0F1bzF4Tzg?oc=5
+- **Week Ahead: Midterms, NFP, the RBA rate decision and Apple earnings set the agenda - tmgm.com** (priority 65, neutral)
+  - A development in Apple's space: "Week Ahead: Midterms, NFP, the RBA rate decision and Apple earnings set the agenda - tmgm.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmx3V0tGdXhLZjFnT3pBakhMUXUxT1dxeUdrYU10NnlIQzN6d0Fkc2dtT1NWM1Bsb0U0Z0tGYnZ4eW5odnI1TjMzbVdvdVpfOW93SlFvNndyMW1JdHhJOThLc1ZSVXZrUUZHSHJ2T2VlLUVWTUdjaTVWY3RUY1poMklMa195bVFRVlpvMWdQb1ZIZGR1MFVHVE0xU1E?oc=5
+- **Apple Beats Q4 Earnings Forecasts but Warns Rising Memory Costs Will Pressure Holiday Margins - Yahoo Finance** (priority 65, neutral)
+  - A development in Apple's space: "Apple Beats Q4 Earnings Forecasts but Warns Rising Memory Costs Will Pressure Holiday Margins - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXIwa1FPcmJ2UjZtRHVNU1d5eXh4Y1BxeDhIZW50STJlQ3FVSFRGb2s3TGExVi1scWhTLWV2NV8wQkJVR05Oa0VnWmdKTExMSmNxMExQb25GZDE5VlNHUXZ0MDBvM0Q5YXBaTURiekFJX3lTUFlVLVBVbmRMSHJKcFZjTnFpamFiNzVyMzlqdEJ2UEJzOHhhR2xZWTdHdDg?oc=5
+- **LG Innotek's Apple Revenue Tops 14 Trillion Won... 80.4% of Total, 'Deepening Dependence' - BigGo Finance** (priority 65, neutral)
+  - A development in Apple's space: "LG Innotek's Apple Revenue Tops 14 Trillion Won... 80.4% of Total, 'Deepening Dependence' - BigGo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTFB0SkxZMUdrOXBwX09fTlV0enExejB6YWNiRUlqSXFqcFBDbHk3Z213ZDlEXzUwUU45M3BEc05kZTFKV0NOeUgyREFodWlZOUJLZ1Bvci0wWVk5V01qOTF2WnVNVXJ0OEVxSUlRaENFRE5qOEh2OWc?oc=5
+- **Apple Just Had a Record Quarter While Everyone Else Is on an AI Spending Spree - Inc.com** (priority 65, neutral)
+  - A development in Apple's space: "Apple Just Had a Record Quarter While Everyone Else Is on an AI Spending Spree - Inc.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTlHYkVHTWNwajR4SkNyZEprYVQ4Wmdvc3paSmJ5UVQzWFVYc21mRHZUQlg0Q3ZyaVR1VFc2cmNVWlFVaUpBeDU0a25NZFpEMjRScG5PcEhPNU9uSkxyREdwMVdPbUgzRFpaT3R3cVRJR3FQMGdhVzV2TXNUd2c1Tzd4VmVjOEhUQ0l5eEhvbFJyZWQ5el9TM1VCQWZZWjg0V2ZqNkE1SjFFNldRNGVIZjg2aGhrYVpGalE?oc=5
+- **What Monday's Futures Rebound Means as Midterms and Apple Earnings Near - Around Prague** (priority 65, neutral)
+  - A development in Apple's space: "What Monday's Futures Rebound Means as Midterms and Apple Earnings Near - Around Prague". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckV1b1FYcElmZE90ZDg4dUlfTzJRUlFUM1VQbzdCOTlBSzVpdWtUSmVGUUt6ZUlaeWhQWkVuUmZXYThod1Mxa25wSjVZWmpSMU9CRmN0dGdUazJqMkM1aG9YcjUxaVllUmdrblB0aUVUYkwtTk9WWk5aeEp0bkZhX0pGQXVHNmYtaGFGa3IwdlVVYXk4WFJPVzdETjJSdEFhWUgzWHJkV0pQQQ?oc=5
+- **Apple's earnings beat expectations, but can its cash flow strength sustain this rally? - Moomoo** (priority 65, neutral)
+  - A development in Apple's space: "Apple's earnings beat expectations, but can its cash flow strength sustain this rally? - Moomoo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0VKT1lMby00WUNVQkR1Z01EM09aWlktTDVwSXVxZ2dVM1p3OG9rWTRMRlVELTJNc3lhdW5CeXJxTVNvNFFXZGtKcUZ3YnNDdHEzRXAtWFQ3a0dNOWhhRk5UZnJ4d2tjeXJDdmRRMzBkTUF1eXhqeHRzYTNLZHBDVlZ1bk5UcXF4RHFlMTBPNU1TelJaVWZlQXhIVFRDQ0dDbVhpOWJjd0lhQjh6VDBUTw?oc=5
+- **Apple Stock Falls After Q4 2026 Earnings Beat: Why Margins and Memory Costs Worry Investors - KuCoin** (priority 65, threat)
+  - Signals a risk relevant to Apple: "Apple Stock Falls After Q4 2026 Earnings Beat: Why Margins and Memory Costs Worry Investors - KuCoin". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMieEFVX3lxTFBaMjNiWklWM3dNYjl5ZS1FWFFfbjhjVndOUFdzRi11VVFhcnlVUktKRE41bnhLd2ktc2lYckVXQ2JsMjM3clhnVktaM0JkZ0paV0ZsNG54azRUdWlSU3ZMNXZmeXprWnZoMVVIelRGM2tscWhNTHVsNg?oc=5
+- **Apple earnings beat expectations, but rising chip costs worry investors - Yahoo Finance Australia** (priority 65, neutral)
+  - A development in Apple's space: "Apple earnings beat expectations, but rising chip costs worry investors - Yahoo Finance Australia". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1FhdWJ0dmVhSk84ZGNEMmk4cXdxdlpkMTB4SHE2a2ZaN0tJcUhJdFV6VDlrRjFYT2lwS2lETFZZZ2JIUWxrTHNlbnJsbURlaFIydFhnQ0h2aWN2VGlMeVU3b3pOYzBqSWV3RlRxMTRfZ3VUM3RmRDZiQkRRbk50WFVYcHl3VUd5TjhURlBkVGNDcWs?oc=5
+- **Apple Earnings, Valuation and Micron Opportunities: 5 Key Stories This Week - Apple (NASDAQ:AAPL) - Benzinga** (priority 65, neutral)
+  - A development in Apple's space: "Apple Earnings, Valuation and Micron Opportunities: 5 Key Stories This Week - Apple (NASDAQ:AAPL) - Benzinga". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjRSUC1IRVkzZlJLVU5CYktVdnUwNzBGeHZMc1V0bElyclZubFplaS00VGphY05ybVp2M0F2QlNrd3RSVEJUcVR3NDlFTHc1d1VxUFl3ZmxoWVNxUWo2WUJpQlZsSkduMWtXOFlXR09hNEE3QlNHdmtIYXRVTHRMaHRPdmtlV2pveXdVaHVoZDJaeXQyYnRTTlNwcEJBSFdPdzJGcG9R?oc=5
+- **What Does Apple's Q4 Earnings Reveal About the Future of XR? - UC Today** (priority 65, neutral)
+  - A development in Apple's space: "What Does Apple's Q4 Earnings Reveal About the Future of XR? - UC Today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnF6cmp5b0JoZS04S21udEJob0dQTzJKNEo0WnhNYzR4MzI5ZDU1N0VfcVFpTVdFd29mMm9YQWpzdUhCRW9wcElxeU4ycjUzZ3R6S2drMU03RTdrVGxQV2tDSE00TW9DUXUxUnJWSV81b052eWZxRVJvSDd1YTJqNUh4TkE?oc=5
+- **Apple earnings beat by $0.11, revenue topped estimates - Investing.com India** (priority 65, neutral)
+  - A development in Apple's space: "Apple earnings beat by $0.11, revenue topped estimates - Investing.com India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0NqbkRiMFlkRTNLd25xWGlBejB6YlI4S0o1ejR0TWEtRWhVNV9kT2lxa2k4ZEJfaERmbFJwR2hEUV9CNk5LenB6TG1ia3JZR2pTa3A5amtRSzBZTzVSQ0VyM2l0MVJPUDlTRjgweFE4ZTBwblA2LVFtaGRoRVhwbGpSV0FZQzVPNW1PVFRKNHllLTN1R2c3V1JVcVplYnc?oc=5
+- **Apple earnings outlook: guidance, not the beat, is the key variable By Investing.com - Investing.com India** (priority 65, neutral)
+  - A development in Apple's space: "Apple earnings outlook: guidance, not the beat, is the key variable By Investing.com - Investing.com India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9aekhMT1NvTl91anEtVDRZcTRJUjMxWldyQ3pmN2N5UHVWbTlsS3hLdVNyNl9UMWVPZDFXT3pCUEJaQVVQRlA1TDNRdUdnbm4tTVhROE56ay1wVURZNFpYeWdWaUllZkVka0pYWGRxeDlRQU9BRjBNamR3OEppNVFBY0Z2aGRkVTZYTXRWa1BvMEszamRSNnpWOGJ5MDdPR0c5cGh2MDlPMDhtNXhvM1VoQWozRG9BQ2VnRVFrenlGNkU?oc=5
+- **Apple Earnings Put New CEO John Ternus in Focus - TradingView** (priority 65, neutral)
+  - A development in Apple's space: "Apple Earnings Put New CEO John Ternus in Focus - TradingView". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTl5T3lSTk56cENjRkptM1V5dFpDNE00dnBDLUExdTIwVlZBWGpvSURTN0FPODdwbEUzdUp3akhLYzZTODU5aTVHWFV4SS14YlVPbDh5d0pHYjhrWWkxdU5wbW11WHBNOHpnVEhJS2E0dkN4ZG9qQnEyaFdxblIwUktCQm9reUttR1Zka0RNQ1k1YmNEYm1EWHdWWmhnV0hEWDQtQTc4UmxVaVk?oc=5
+- **Video. Apple beats earnings forecasts but chip costs cloud outlook - Euronews** (priority 65, neutral)
+  - A development in Apple's space: "Video. Apple beats earnings forecasts but chip costs cloud outlook - Euronews". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMisgFBVV95cUxORHZIMVBNOEVST0NBZVRhV3I0aG5WWXlKM0RaOTV6VlJTd3RxMDlXcWhFazgxWkVTaUI0V2Q3NmtJeG45bW1LVGxHZXpFbGtKcWowMDhWUkVvU0VqYllFMkVUWE5wc0xQYjNFUEtZRWxGcDNtcGlOeDVzaWRDa3VQTTl3SklZaDJ3bk9MVm9tZmtZcXd4YnFPMVpnMXVSaVVkMUlMMlZmUm5YZExlMktMakNB?oc=5
+- **Apple saves $2.7bn in taxes by booking profits in Singapore - Financial Times** (priority 65, neutral)
+  - A development in Apple's space: "Apple saves $2.7bn in taxes by booking profits in Singapore - Financial Times". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMihAFBVV95cUxNMk0wbklCbUxlTjQzaDd2S1I0ZnhRbkpXUE5veG85TE5BNk5PVS16cmhZNm5oR0hocXV4RVNLTDdNUUxHZWNhMm9qNDRmbklIUVg2eGtmUGJveTRES3FiQm5FNkljSlNVMUtJNmh3WU5hckxtLUR1V2pWcVJhRVhxaTk2a0U?oc=5
+- **IXIC: Nasdaq Futures Rebound with Apple Earnings, US Midterm Elections Ahead - TradingView** (priority 65, neutral)
+  - A development in Apple's space: "IXIC: Nasdaq Futures Rebound with Apple Earnings, US Midterm Elections Ahead - TradingView". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVQ4WklneEhpM3VyQUNmMDF1eVpWWlZIYXJ3OWU2NlU3bnpuTG1jVnNGODJfeVVjUUhaRlN5b0p6Q3FfdTlienR0VTJiTUZ5MlJwc1ZtUVlJdmZYTHVhOW5LLUNualhicUlJQWJHTV94S3VOUUt5cGhpczZta1FpT0JQTV96SmJWYTNTZ1ViLTBMcTB4aG9EMzJUVTZmV2tmWnpyakF1dWlKVW5rZVg2YXh5WVN3aEw5QndJMXF2VDk0UDhIYWtwa1k0amlNXzREYmc?oc=5
+- **Apple upbeat despite chip churn, projects record festive revenue amid cost pressures - Telegraph India** (priority 65, neutral)
+  - A development in Apple's space: "Apple upbeat despite chip churn, projects record festive revenue amid cost pressures - Telegraph India". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0hZMDNEVUtIUTdjVjMtRmdlcktkbmhsVl96WHNmSTJZNThmNU9TTkxMUnpMNHJCLUdjRmh4SGxnWGxidFN2RGdTOVNzMEVOSjhuU1JJOHZSX3ZNVm1pSXhGV00wbC1vbEpvOWhOQkVNMWtOMjRyUlZzQktnVk1iUHkxeG9TLXhELWVtckpUUnZYOXNySHhnc0ZyRE81RW5JaFdGbG5VQ0psYlQ2WG0zaVQ3elNQcGFKbUdFb252VUdlemVtOWFtTEg4U2MxTThzRTRtQUE0Q0lBaHfSAeABQVVfeXFMTTc0ZG13UGh0TEpHbmdJSy1IcV9CUXBMN3lFQXZFSkVRaWlSUmN2V0ZTalJJUS1XVTl0OEFzTU9veWxIemN0WEYydjhlV3EyNmJCNTZsTDhvV2FnSjFSeGNUN1c4dG1FbGFoajBCUjZnbUVDRloyenVEdGxLV2t3Qlo1SzY0U09xckZtWWdFUGlQMGtsTGxYWk5rcnpwTjdKRHhNWFVCOV9XNFptVHlSb3M4R0NZcE9DZVI5X0tQaE5OdFlkZ1FPUlpCN1RBWElHZzRrSkRtZmctdUsyeEpBUWI?oc=5
+- **John Ternus enthuses about Apple's future on his first earnings call - AppleInsider** (priority 65, neutral)
+  - A development in Apple's space: "John Ternus enthuses about Apple's future on his first earnings call - AppleInsider". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGMtOURmWXFnaFpEZHhKVHpISTQ0Nm0wOGhPM1JiLW9USkJrYzZKU0ZNUzJMc1FCdmdkRXBoMzJCTlIzNkZ4VmQ2WHZnMGpSM3dHc2hOSlZxNlNWcVBCSUgyeFc0OWRfb2VHeXpqbk9CaWp2dXF0UVVsS0g1N1JBcmFKTHd2bUQ4b3pKa3FjTGZ3X0p5MzNtVV9vUWx3SDIxNHBlaUd2YlE3SmRoRHgw?oc=5
+- **What to watch in Apple's earnings results as new CEO John Ternus faces first Wall Street test - CNBC** (priority 65, neutral)
+  - A development in Apple's space: "What to watch in Apple's earnings results as new CEO John Ternus faces first Wall Street test - CNBC". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmNqQnBPRXdwaG1SZlkwRFd5bDlrUGNSUFlfVTRscjJLeGV2LXp6ZHVWN1cyMF9ZcGRSTXlhbk1YaXU1ZV9weDFDRnV0cTZGWGZoNF9RQjltcEUxNUVGYUNQcjA5VGZyaFhhM2tiSnY4UmN2MEp6czl3bmFTMS1KTDNmV1ZBQTVZUkNxaExHSVA1UWxBNXdrMUxxY2VRaF9sZDJhelB5RFdWTjF0RzN0SE9iUHMzRXJvMzBjbDB5ZXlOWm5RbUpJMF9VQ0xRUUJI?oc=5
+- **Here’s How Much Traders Expect Apple Stock to Move After Earnings - Yahoo Finance** (priority 65, neutral)
+  - A development in Apple's space: "Here’s How Much Traders Expect Apple Stock to Move After Earnings - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMinAFBVV95cUxNanVpek01ZGphUjh2TnM4dEtxZUVkVVFLYkxrcHRZbXZoWkkySTdGSXZ0aVB5T0d2S3hlQU1VVl9RLS1ncmhkUGc1NmFHX0VXTjhfZFlhTE85YmpfVFRKS0FWTnUtTm9uc1NrdE9FQU45MDI3d0RxaFRydnVPZjk4b3h5cl92eWN2cnNCa1c2eHNvVGo1eFdKQzJTSUU?oc=5
+- **Watch Michigan Midterms, Apple Earnings & the Tech Selloff - Bloomberg.com** (priority 65, neutral)
+  - A development in Apple's space: "Watch Michigan Midterms, Apple Earnings & the Tech Selloff - Bloomberg.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMif0FVX3lxTE1LWGl3clVtV0wyV1Bmd1NMTDZtY2x2YWNRdGxPaTUwWUp2WEhadXhnOXRZLThxSUdaMWlNMldvOEx4LUpiZWVVZHh5TXUzTHpVVVVILU9rYmRRU3hjWE5XWVY0d042Qy1GbmN1d09oNm9KX1VZSUJ3bmp2b2d6YXM?oc=5
+- **Apple beats earnings forecasts but chip costs cloud outlook - Euronews.com** (priority 65, neutral)
+  - A development in Apple's space: "Apple beats earnings forecasts but chip costs cloud outlook - Euronews.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXdPQTBuT2V3b0YxRnNBWXpaTHowbkFZQWhxenNkTHVCNHVpNDA1c1dOaUc3RFZTODRSdTZxbzEzTFNQVWhuc0hOU2ExaEwwMVFqbXJEem56Z3hsNl95RjFiRDFrTEJ2UEFLXzBXMFZVTnUyT0o0cGZ3Zm9oSUVnLWFBNGgzSlFoNG9sc0Z0eEUzOF90SFhleG1fbS1oQ3BaWXNGQ3F6X1RsQQ?oc=5
+- **S&P 500 ends down; Apple dips ahead of quarterly report - Reuters** (priority 65, neutral)
+  - A development in Apple's space: "S&P 500 ends down; Apple dips ahead of quarterly report - Reuters". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnVDQzd0LTF3Vi1BMnJDLWpGaHNIMlJVTDNnVmplMzZnVjRxRTZUUTRsQkVvZ21EN3lXMzA4ZDJnOTQwc01ld2tqT1pGZVN6VmpuVWpzLVVMUU1qcDdnRFdEQUZoM0l6Ym9NYnhfWDctWkZnSC1fLUk0RGxtUmd3WU9zLXdhcTdGTkJvcUxaazZKZEliVjl3bVBfZldDajJMOXZtVkx0NVI4YWlwMkVFbXpMR0ZGQW9wOWxEcTM3QThSdk1fb2c?oc=5
+- **Apple’s (NASDAQ:AAPL) Q3 CY2026 sales beat estimates - Yahoo Finance** (priority 65, neutral)
+  - A development in Apple's space: "Apple’s (NASDAQ:AAPL) Q3 CY2026 sales beat estimates - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxQSE5CdzZJSUNib0pJNnlFaWpqQjJfUkIxME9lNGdYZmZMWk5aTFotTldPY09Db2lNNEFKSzZqZl93YThIM0VZZjV0aFJaN2lPTDY5UEUyLVNPTlNyeGF6cGFEd05XZkVCRm9zYTNwSEEyazBYOW5veHhHWm9BOGllNkw2XzhPRk5WWEJaS3ZBclJoLXVaLTVV?oc=5
+- **3 Assets to Watch (Nov 2-6): Apple, GBPUSD+, and SP500 - Bybit** (priority 65, neutral)
+  - A development in Apple's space: "3 Assets to Watch (Nov 2-6): Apple, GBPUSD+, and SP500 - Bybit". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VrS0w4eWxCVmUzc3N1RnJMNWwzSDM2cnhnVmtFaC1KOXVtRnVxbUtwQlJaYnBmNVRGX2FvT1ZIcDlkYkp2MU9kYkFJcllfTDJiZ1paZGY5NER4Ri1GN0lMT2JhWnd3NHdEYWtvYnc5S1VpN1hydElhZVBoS0pKWUNlZk1wbHVzbW5pSlJzemQ2Umg4cjhLaUhZbVRKaGJfSDBEU3JOdXJjX0p1MzlsX1VYTE9BMWc?oc=5
+- **Watch Siri AI's Biggest Upgrade Yet + John Ternus's First Apple Earnings Call - Bloomberg.com** (priority 65, neutral)
+  - A development in Apple's space: "Watch Siri AI's Biggest Upgrade Yet + John Ternus's First Apple Earnings Call - Bloomberg.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHFWd0JHaWRTY0tPSHExX2R2cWVWeTVKNGpxRkM3Q05fY2I4bEZ0bGw5NWFFUTRrRC1RLWFyYTM5c2VuYk81VmVxOWpMYlBSZUpyQkVDdGRLZHdGQkNON0hZdV9RWDc3MDZXbG91SWMwSml6bHd2RG9WUEFXekllU0lITjlHOWR1b2hqeExRTzFtcDFKUjdvd1FpZWt3MDVUckUxeA?oc=5
+- **World in Brief: Anthropic’s big spending plans; Apple’s earnings beat estimates - The Economist** (priority 65, neutral)
+  - A development in Apple's space: "World in Brief: Anthropic’s big spending plans; Apple’s earnings beat estimates - The Economist". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JVWGhoVHlxek00Z0N0Zmh3cDBCT29zN040bjRhQmIxMkZqdVNGaU5NQ0JqdXJkZVhYVlFjTkJRRU5ZN05XNV91SkFkV1dtSGYzOGl0djk3bHVvWHZDZmJLZ1Z4U2g0LWFCNGxtMmhIcHpvNktpeWRUYnRUM1I5NlJQa2JtTnpLdUJlbFRKRURpNDc1UGE0?oc=5
+- **Despite Apple's earnings beat, Wall Street has a big 'concern' about next quarter - Yahoo Finance** (priority 65, neutral)
+  - A development in Apple's space: "Despite Apple's earnings beat, Wall Street has a big 'concern' about next quarter - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVNYel9tZy1lWUhULXUyT0d6ZXlkdS1HNjJ3SkpJVGRMNnh5a1dGLWhnTUlLUDc3YVg3empTcG8wZXNvVEpyV2lvTjNlVmJCMnFfUWZCRUd6WE16aDZJU0RBdkdKenQxaFNJdENtOEFQM2NDWEljZG5zQ0RMbmJ1YWpQemVScjNkbDVnTzJyeC1rV3hoVDJaRUhhNGlWNW1vOFh6Q1Y1R29EQ1duSF93R25LbXp1alVSVGNYUDE5U0FYUQ?oc=5
+- **Options Action: Apple earnings anxiety - CNBC** (priority 65, neutral)
+  - A development in Apple's space: "Options Action: Apple earnings anxiety - CNBC". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXNhNXdzY3FjYmpUR2V2QllCOFV0WU1mc2QycTN6X3R4ekY5R2FRMm92U3FLRFJLdm1xR2JuWkQtYXU1eVhHYWo1TVdfZWZMOW9rV0tTUHF2WGRPc25SSV9XZHFGUElCNDNoSkNSSHdXeFFFcmY2N2ZUXzJJeVRTM1BoSS0tcFE?oc=5
+- **Hello, everyone, it’s John: Apple’s Q4 2026 earnings call transcript - Six Colors** (priority 65, neutral)
+  - A development in Apple's space: "Hello, everyone, it’s John: Apple’s Q4 2026 earnings call transcript - Six Colors". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMioAFBVV95cUxQRks4d0pOZ1Uza0h0Q0dRS2tBaFcxaHQwQWtWRWQ4MkZncGtXX2pHY3JNakpMMmdQS2ZvR2hGZTJDdGJRM29sOHhZckY1T1ZVSXZReVh6cmNsYTFMTVVkcVBrNEU1bkE3eUQ4bjU2TXZCVUlpbGpPX0hrdzlFY1BFbE1ZbUZJemxQcFBWYTRNUzV1SjBhLW9ycnNZVWpoTGNE?oc=5
+- **Apple forecasts margin drop in holiday quarter as rising memory costs bite - Reuters** (priority 65, neutral)
+  - A development in Apple's space: "Apple forecasts margin drop in holiday quarter as rising memory costs bite - Reuters". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGFsc2NMYXRUbERoRkphY2hPVWNDM0ZRRmw3OHZzNnlfN0h1aEowUG9uaHZraTJPNlcyVFVYZGVjYmx2Ui01d09OTm9YejM3UGF1aUJKcHVUSUxxb0ZGNTktQmVuRVF0X0pKYTF2clJ6YnJpVmNmUEZESHc4ZWRqMkt1d0VyMEV2RVZlUkYtUE9EcW03ZXB5RzFmQk01endLRWtzNFpnVGd4el90TFUxLWhxaXRxYUsyT1lmbjIySjQ2NXcxdVE?oc=5
+- **Shares steady as Apple earnings near, oil eases - DD News** (priority 65, neutral)
+  - A development in Apple's space: "Shares steady as Apple earnings near, oil eases - DD News". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMifEFVX3lxTFBPZ2VwM21Bc2FrLVRvLTl3Y3h5RFJlYUo3bXNLRVdhT1NLR1hUVnUtaTk0aWxPckxuZUlOaWl5SHMyZjBZdWhCZ0NzTVc2RDRoVTU3dGM2a2dTVzFzQ3IxaXIwWFNfdFV5OWJiWFgyT25HaDliM0JVOERWakk?oc=5
+- **Apple’s $1 Trillion Rally Leaves No Room for Error on Earnings - Bloomberg.com** (priority 65, neutral)
+  - A development in Apple's space: "Apple’s $1 Trillion Rally Leaves No Room for Error on Earnings - Bloomberg.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjc5RkZlVlNFVy1jRUNDbnhCZGJLd3JWTWVMMnV6LUlWaUpxNWFNSmRrTFVWMmFwaDVmSERlTTlVdzZEVHJmVmViemgzMnB3dXBha01ZeXg2a2ZNNEQ5dzN3RWgyQktQVFRYZnRkWko4aTduQjliWTljSmQzYlBiSnJWSU5POVZtRVNtNnBGc2NEc3lFVEs1Y2l5QXpZa1p4bndfcUFaU1VIVVp0NFF0XzlB?oc=5
+- **Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test - CNBC** (priority 65, threat)
+  - Signals a risk relevant to Apple: "Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test - CNBC". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMipgFBVV95cUxQOG8ybzVvQms0Y3hFQ1Jxb3hfZXRWQ2NITFJEM0d3Y2lRbm9GQmZmYmRkUGRqOGVISUNPQnZGZWduY3ZURzUzXzZUTnZaQXdMc0EwNkxNY2V2OEhDR2pwdU80RUVNRFY2VnBJbl9aYUlOUFRoU0VHV0t3b0JvSUwzRnNhcTlLQWlqWm9zNnNybEhUT2hvRWpRUlY1QUlqSExWa1NIVmZB0gGrAUFVX3lxTE9JbUJGbkowOTRYQm4xcWFJcHdGMnF2dGpjOF9IZ1NrcEdsTmRCbGlDcDRORDRQUGFJZE9sZGMxVzFxYXU4clhrUDd1YzEzdDJKcVlZX3E0c01UVUVTMng2N2Nvc0kxWnFYbFVjcXBPcGRrVjFlbUoxV082YWg3WjFNbmlxaVVRdlU1WW5jVF8wemJQQ1J0UU9zeXBrcUhqYXNhZzBHN1hvUUlVVQ?oc=5
+- **Apple earnings send the stock lower. Here's what investors need to know - MarketWatch** (priority 65, neutral)
+  - A development in Apple's space: "Apple earnings send the stock lower. Here's what investors need to know - MarketWatch". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXF2YXljd1RpMV9CR19zaGlFNTNGNTVSdEZnMkZyUTM3dTZRcl8xX0gzdG9JQTVBOHc5VGVhbnFoNDU0akREbGNQQWNUT3ZTeU5DcU1nRDRsU2FkcU5aQ1VDVXJTdHQ0NFJ4MnJaalY3VjNtSHc2dG9FVHhhX0JOckJfSnY5QzJU?oc=5
+- **Apple Fourth-Quarter Earnings Live Coverage - Bloomberg.com** (priority 65, neutral)
+  - A development in Apple's space: "Apple Fourth-Quarter Earnings Live Coverage - Bloomberg.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMimgFBVV95cUxOSXBtZmNsU3ZZT3plMThWZkd3WllGdXFQVE85R2ZFWGVndnlnVTJkblVpTUl0ejBKUnpxNjZ0aHJsbTBMUlU4UlhhUFpER3kxTFVlWWhWNFNBS3ZTZlhNRFB2NklxelV1R214a0N3cjYzRmF2NFZBYXVMakNtWGU0YmZKaXYzbFg5dXU5aWc4dkdCY1ZFUXIyWi1B?oc=5
+- **Apple Support Document on the New ‘Full Disk Access’ and ‘System & App Protection Override’ Settings in MacOS 27.3 Beta 2** (priority 65, neutral)
+  - A development in Apple's space: "Apple Support Document on the New ‘Full Disk Access’ and ‘System & App Protection Override’ Settings in MacOS 27.3 Beta 2". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://support.apple.com/en-us/149699
+- **Apple’s Cloud Services Are Having a Bad Day, Including Their Status Page** (priority 65, threat)
+  - Signals a risk relevant to Apple: "Apple’s Cloud Services Are Having a Bad Day, Including Their Status Page". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macrumors.com/2026/11/17/apple-accounts-experiencing-issues
+- **★ A Week With the New Privacy Controls in MacOS 27.3 Beta 2** (priority 65, neutral)
+  - A development in Apple's space: "★ A Week With the New Privacy Controls in MacOS 27.3 Beta 2". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273
+- **Finalist** (priority 65, neutral)
+  - A development in Apple's space: "Finalist". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.finalist.works/iphone-duo-planner
+- **Report: Apple gains ground as Latin American smartphone shipments plunge 24% in Q3** (priority 65, threat)
+  - Signals a risk relevant to Apple: "Report: Apple gains ground as Latin American smartphone shipments plunge 24% in Q3". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/25/report-apple-gains-ground-as-latin-american-smartphone-shipments-plunge-24-in-q3
+- **Screens can now turn iPhone Duo into a tiny MacBook** (priority 65, neutral)
+  - A development in Apple's space: "Screens can now turn iPhone Duo into a tiny MacBook". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/screens-can-now-turn-iphone-duo-into-a-tiny-macbook
+- **Wispr Flow improves dictation accuracy with new Canto-2 speech-to-text model** (priority 65, neutral)
+  - A development in Apple's space: "Wispr Flow improves dictation accuracy with new Canto-2 speech-to-text model". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/wispr-flow-improves-dictation-accuracy-with-new-canto-2-speech-to-text-model
+- **Readdle’s Documents app adds voice recording with transcripts, summaries, more** (priority 65, neutral)
+  - A development in Apple's space: "Readdle’s Documents app adds voice recording with transcripts, summaries, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/readdles-documents-app-adds-voice-recording-with-transcripts-summaries-more
+- **Report: Apple accounted for 57% of US smartphone shipments in Q3** (priority 65, neutral)
+  - A development in Apple's space: "Report: Apple accounted for 57% of US smartphone shipments in Q3". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/report-apple-accounted-for-57-of-us-smartphone-shipments-in-q3
+- **Tim Cook's Final Apple Earnings Call Showed the Company Made More Quarterly Revenue Than It Booked in All of Fiscal 2011, the Year He Became CEO. What Does That Growth Curve Mean for Apple Under John Ternus? - Yahoo Finance** (priority 64, opportunity)
+  - Signals a positive development relevant to Apple: "Tim Cook's Final Apple Earnings Call Showed the Company Made More Quarterly Revenue Than It Booked in All of Fiscal 2011, the Year He Became CEO. What Does That Growth Curve Mean for Apple Under John Ternus? - Yahoo Finance". Worth evaluating for a fast response.
+  - Evidence: https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXh4QXg2QklxVVBZc0tGSFUwbE9GeEZaTllPdjlMZ2VPWkMzVEVZcTM4c09TU2d4akhyR0JKc1dESXVlcHQ0aUpmQlZFdi1vMEl5OTdzSzVveTdCc254WWV4LUFOVWoyTElyX01SaWxZQkk3MF90a1R4WmlHb3FhcnphSmhaLV9SQVBmSFJyNzBqZDN1bDdoZld6WQ?oc=5
+- **Best iPad Cyber Monday deals: Black Friday Savings on iPad, Pro, Air and mini** (priority 64, neutral)
+  - A development in Apple's space: "Best iPad Cyber Monday deals: Black Friday Savings on iPad, Pro, Air and mini". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/1374180/best-ipad-black-friday-deals-2026-cyber-monday.html
+- **★ Obvious Affordances Are Due for a Comeback** (priority 63, neutral)
+  - A development in Apple's space: "★ Obvious Affordances Are Due for a Comeback". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback
+- **** (priority 63, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/get-a-15-amazon-gift-card-with-100-in-apple-gift-cards
+- **Major developers, legal experts, and 32 states back Epic in Apple’s SCOTUS appeal** (priority 63, neutral)
+  - A development in Apple's space: "Major developers, legal experts, and 32 states back Epic in Apple’s SCOTUS appeal". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/major-developers-legal-experts-and-32-states-back-epic-in-apples-scotus-appeal
+- **Apple Black Friday, Siri AI usage limits, more on HomeView** (priority 63, neutral)
+  - A development in Apple's space: "Apple Black Friday, Siri AI usage limits, more on HomeView". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/happy-hour-618
+- **HomeKit Weekly: Meross’s new presence sensor splits a room into three zones for Apple Home** (priority 63, neutral)
+  - A development in Apple's space: "HomeKit Weekly: Meross’s new presence sensor splits a room into three zones for Apple Home". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/meross-ms605
+- **Apple claims six of China’s 10 bestselling smartphones during Singles’ Day** (priority 63, threat)
+  - Signals a risk relevant to Apple: "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day
+- **Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate** (priority 63, neutral)
+  - A development in Apple's space: "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate
+- **Apple Beats Earnings but Services, China Disappoint. How Should Stock Traders Position? - Yahoo Finance** (priority 62, neutral)
+  - A development in Apple's space: "Apple Beats Earnings but Services, China Disappoint. How Should Stock Traders Position? - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjF4UDAtTXpDS09obHVVdDNQVVNyXzZSRm1URHV3SUhSN1IyUE1sV1lnSkNLSm9HYWpDQ1FGWXZ0dWJUZzFTcnR2RC1PMTB6dUlXbzNpdlBDZ25odDhqZm9WTW9EMVdYZkc2a1Q0VHRza0p6ZjNCWGRnWVZtMWFkY1NQeDZtZ3JYUnQ1U3owM3JmZ1pDU1Y0QS1SZzVUdDZ1R0E?oc=5
+- **Watch IDC’s Popal on Apple’s Earnings, Smartphone Competitors - Bloomberg.com** (priority 62, neutral)
+  - A development in Apple's space: "Watch IDC’s Popal on Apple’s Earnings, Smartphone Competitors - Bloomberg.com". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2FRWGZCanFLMFNpRWdyaVVnZGszaHJEOTNNTG5SMUFtOGFsY05JdU50Q3lwWUpJN1hMY0M5N0tRVU9OaTN5M3NQU2FZbmRKSWsyNmRka3F4R3NDWDFCQmNMTldNUUFyN3oxNDhDUXhHSFpLRFVjazluN3B4ekMzOWRrcXdHWWJOaHNUN3YwclBERzQzRWFmeDQ3VmJaWDFjS3dnRHdTRDBCcENHRnc?oc=5
+- **Apple (AAPL) Q3 2026 Earnings Call Transcript - The Motley Fool** (priority 62, neutral)
+  - A development in Apple's space: "Apple (AAPL) Q3 2026 Earnings Call Transcript - The Motley Fool". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkZwX0l2QUF5VnhjTl84UW5hemhac3ZwUENhMFM3eTBiVVJYMk9ZVW5oLXItYXotS3BaeDZMODFDQW5yR3Q2VDVxNF9Gb29tZ3B5TjJUYV9lUGQtOFotWjN6OVhwMlUyTDJSRUwybW9IM19BMjJSM2NCSjc5OS05a2oxN1hZRjJHNGhhRmoyM3VMSFNvWks3U3lSd202NmgwVFFwVg?oc=5
+- **Shares steady as Apple earnings near, oil eases - TradingView** (priority 62, neutral)
+  - A development in Apple's space: "Shares steady as Apple earnings near, oil eases - TradingView". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0NNNU1RY0VvbGlxb3hOV0hObXI5ZEJieV9BbTB1WUVoalV2ZEdMVXd4QVZsaHFHd0xIbm9xd1JUemFWeUFRazVVVmVOd19ZSDBqZ2M3dWc2dEx0SjRQVlNfOHlOWnZsQ1RWUXdzcGcyR3NYM3pMMm5EOHUtU1d6dWpYdXdmbzdXUE5xeTJGb0p4UEJWOGZYN0ttR3pKVThUbW11YmJlR2dHTXgxd0RWQ3MtUEtvY0E?oc=5
+- **US Stocks Rise in Pre-Market as Tech Shares Climb; Apple Earnings and South Korea's SK Hynix Lead Memory Sector - BigGo Finance** (priority 62, neutral)
+  - A development in Apple's space: "US Stocks Rise in Pre-Market as Tech Shares Climb; Apple Earnings and South Korea's SK Hynix Lead Memory Sector - BigGo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidkFVX3lxTE13VkRWQUItUjItbU9maEdIU0ZuVGFtTE1SbXk2bTBLemRtSlZMYTNQbmx3eThyWlRoODdtRU1hZk1KbWoxZTU1WjBPck9MRFNCbWtOYU1FZmxvTkE4TkZ0aG5xS3VuSng2RWxGbS11aVRILThTTmc?oc=5
+- **'Fast Money' traders react to Apple earnings - CNBC** (priority 62, neutral)
+  - A development in Apple's space: "'Fast Money' traders react to Apple earnings - CNBC". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHBRUFEzWm0tZlBWYjdQVjJSVGxSR2EzcHZUazc5SVFGeUhvR0N1dEpHX1hMQllRbEZKQWgtX2ZyMFZNN1hwcWNIVWZYZUdGSmNiWHA4UEtRTENIOEtZbnpMMjJ0czBZOE42b05xX3g0Wl9fQlpNdEZKU1JlekZHdnpVUFgwY0pUN1pnNnVR?oc=5
+- **Stocks bounce as Apple earnings near, oil falls - TradingView** (priority 62, threat)
+  - Signals a risk relevant to Apple: "Stocks bounce as Apple earnings near, oil falls - TradingView". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbklPZGJ0VFFtOVBsUUh1VE1DQlpLdGVKVHhTUUljRXlDaFNkNVE2c0JhdVlzZjVJN1pfSzZvTF9fdnRQR3RuZnZESFk3dVVGYlRYdXJZVjRLSXBmeS1aQnc3c29JMlctZ09QOTc2S1c5aDBrRTZNQXBPNVgwaWFnZFRHbnQ4MVUxV0YxbzBHRm5XaU10SlZteUI2eFliMFVsMFl4ZS1IV0FUYlBxS3o3VGVUOVBFR0E?oc=5
+- **Apple earnings: what to look for from AAPL - TradingView** (priority 62, neutral)
+  - A development in Apple's space: "Apple earnings: what to look for from AAPL - TradingView". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMipAFBVV95cUxPRVZ0cGgxRXNJVjJhTWpOYmdMcW8tZGl0c0h4VGRfVF9yZHZ2Q3B3cGgtb2w4TVJkN0RjRHZ5cFdsTTdBTkJHa3QxV05jNVFOZ3JzWHp5LVZvLUt2WFktVE03VGtvRTQxRzJNbUZOcHR4YVNvY2JBOFdjcV9EcmRVLW51aTQwUUtUOUszMmNnQ3hIM1p4bnIyUW5JdDRlQll5VGtKeA?oc=5
+- **Asia shares bend under AI stress; Apple earnings loom - TradingView** (priority 62, neutral)
+  - A development in Apple's space: "Asia shares bend under AI stress; Apple earnings loom - TradingView". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlVMal9ITHhhSHFsck1iak9JWThrdGR2ak5IQU9NTE1WanRYdDRvRExRQ0F5OERoNmJiSk0wTGc3THVac0Z2LXFTSlBkOG8xcnI1czlEbGtRNWFCdEpISGZoU2pGQ3kxZTZiOUlzMVBkMVdOYW9hS05mSHBMSklqV09rT2VDMXVMcm1tdVd6aE56MDFDY1VTelk3UU9LY1JFWHd0X3JFUFJYMUdLMk5nUk51MUlOYVdpTGJERmU1TQ?oc=5
+- **Apple falls 6% post earnings report: Here's what spooked investors - Business Standard** (priority 62, threat)
+  - Signals a risk relevant to Apple: "Apple falls 6% post earnings report: Here's what spooked investors - Business Standard". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMiywFBVV95cUxObjZKbjk2RDY3N0tMYzhaQkFNOTBrSmxHUGgzUUt4SFkyRzhrM01UVWQ4RWxEZm93aEhKelNVNVc1aXRqSXQ4VHNzZWRzVDMxX2xfQTh5WDhZQ0RNNDBWZEN6bjd4MThYdGxLMUtkMlJjdzFrZ2FXd2U4SC1yRHpXUFhGTEpQR0Nha0lzZE16dFZkdHhselZFSkozNTdxbjgxcDg1cnBvQ3FGSXNfenZuakR6Y0JLbWhqQWtpb3NONmM2aEtHSExCRWJzd9IB0AFBVV95cUxNVk9pU0FITFdoYld6WXh2OEh2YU9XN3huczIySklrNWh2ZzlBMm95bVl0cHNUM25PNGdHUEhoNWxXSDNfSi14a2lZeUlUZi1wQUw3RHpNQW1pR3VLUzIyOXNaWW9YMFZ0NnFCMUpVbEhMUzRFMnc1bnZoQXVSQzFoYTZjRFlqVnpZVWs2UGtvUExsdFdFZmJfVWNaVjB0WWZWVFlLSVJJWHBtbm9JTUR2VjhKMHNXVEczbUxlVU9tWVRNOXQ4X3RuTEdiaTVkYmZj?oc=5
+- **Apple shares slip in extended trading despite earnings beat - CNBC** (priority 62, neutral)
+  - A development in Apple's space: "Apple shares slip in extended trading despite earnings beat - CNBC". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUtBc1ZxX1d4ZEcxWjU5UnlUbFVCOHZ6bmR6dEl6ekU5TmVjM3BJN1ZqWGdVVHc0aXFXMXpwdXFPU3FkSHpjMDRvVkdkTWRxblVadE4wS1djSWNWZ2dQeTNpdWJVb1daYTNIVlRNQjlIdnJ5b0RGVFlETnVGd2xsbmdtSzZzdUlYek05bUJWcjBIR1ZiaWxycXhlS2hobEFqR1plSg?oc=5
+- **Amazon Surges and Apple Falls on Latest Earnings - WSJ** (priority 62, threat)
+  - Signals a risk relevant to Apple: "Amazon Surges and Apple Falls on Latest Earnings - WSJ". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxPOV95bUpPWXM0QVZNQ1ZBN2c2Z2VnOU9FOHQ5S2tTTzhITWlNa0JYYTNxT090NUdDMGpYdVpxYTBPVzMzMFpKakp3YXF4bVdPVUF0NkxIU3lRcjFmbHFobkwtWEJaeUdta3VZZVFxNFd3d2x5bXdVX2dVNU11b2E5ZUtfb3lvdVAtbmdxXzcyQzVCbDBnTk1N?oc=5
+- **Apple’s Valuation Faces High-Stakes Earnings Test - TradingPedia** (priority 62, neutral)
+  - A development in Apple's space: "Apple’s Valuation Faces High-Stakes Earnings Test - TradingPedia". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2ZZUTBCYXFBdmFBRTRMMHVUd3BwNlhEOUJxTFJ2bjcxQlhKN2ZHYmdxaE9sYTBoT01wV29ha1F1RUNYZDVqejNndnIyRGp4NllVd2pNTXlyYTRwWmN5S3RYMkFHSXpxTFZIT1hNZlRPRy11RHZWTHZqRDlWajlRR3pQQUI3ekF0dDRJZU9YTzVaOTQ?oc=5
+- **The Week Ahead: ISM PMI reports, US jobs report, Apple earnings - CMC Markets** (priority 62, neutral)
+  - A development in Apple's space: "The Week Ahead: ISM PMI reports, US jobs report, Apple earnings - CMC Markets". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDJYdWdyUUNXaU51YTVZdU0xVDlKNFJiSGV6QzgycVNmRmtSazJfanlKakFwV0NwUEV2RTdVM2pwME1hbDdEVlBmQWFHM1Z3U2RYamxPVzlvRHhzSXpnQXAwZWxFZHpOQjd3R29hN1prMmRDQmw4SHdiZzFlYU9DaDItZldFRHNOY3VESEZuRHA5UVRtWFh3b1VsSExCZHVBQnFkd3BtaG51TTdWYkc2Vw?oc=5
+- **Apple Reports Fourth Straight Quarter of $100 Billion+ Revenue - Counterpoint Research** (priority 62, neutral)
+  - A development in Apple's space: "Apple Reports Fourth Straight Quarter of $100 Billion+ Revenue - Counterpoint Research". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZ2b3FFVV9sckIzdEVGNW96dkM5Mk0xLThNbW40MVpzbmFhUjY3Ul9lSUVQMFVEbUU4TmFra2pLRzl3QmpCYWo3N3FRNjdCbUg4cVZrZTBnVVBTU0pJMUloZmZjMnZKaGF5NU8tdE05eUFrYWpsaDRydURsVUdHU1NMbWlOOVJkZWpTLU9WU0pmS1E?oc=5
+- **Apple Inc. (AAPL) Q3 FY2026 earnings call transcript - Yahoo Finance** (priority 62, neutral)
+  - A development in Apple's space: "Apple Inc. (AAPL) Q3 FY2026 earnings call transcript - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUE5VWFTUS1jN3VTVTZtUmZpNEFQSHRxZngxVjFZMTY4WXdHcGJUb2VtLWZLbDRnNEZYRkEtYW1Xc0xJVHYyR2gxTUVjeUlHWER3eXpDaHpWdnZnNm1xMEFyYlhheDR2YnRobWNzdVRQUDY4SG9CTWxJbk43RzFScVZnVGdkTlcwUWQ2T1d3?oc=5
+- **Apple earnings: what to look for from AAPL - Yahoo Finance** (priority 62, neutral)
+  - A development in Apple's space: "Apple earnings: what to look for from AAPL - Yahoo Finance". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3V6RXl6SHNubWhMUUxacmlLdG1QSElHSGczOWRWYk9ibE9WRG1oTGZiMEFxTmhwWHd1VXJKeUxKRWE2OG9fbzBYQ1pwSWtyYk1XS3pGNjQ2by0wbG1lNDJEaC1kMXlXb3FXdVlPUndMVGRPVHVHdEN6SXdUSHNpRTh0VFp6c2hjSk5UeVFwNkMzWnM?oc=5
+- **** (priority 62, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/inside/macos/tips/how-to-set-up-your-own-hotline-server-for-macos-in-2026
+- **WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities** (priority 62, neutral)
+  - A development in Apple's space: "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones
+- **Google Adding AI Training Opt-Out for Search History** (priority 62, neutral)
+  - A development in Apple's space: "Google Adding AI Training Opt-Out for Search History". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out
+- **The Talk Show: ‘A Whoopsie Treason’** (priority 61, neutral)
+  - A development in Apple's space: "The Talk Show: ‘A Whoopsie Treason’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/thetalkshow/2026/11/20/ep-457
+- **iOS 27.3 release date: Here’s when new iPhone features are coming** (priority 61, opportunity)
+  - Signals a positive development relevant to Apple: "iOS 27.3 release date: Here’s when new iPhone features are coming". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features
+- **Telegram issues security warning to iPhone users running older iOS versions** (priority 61, threat)
+  - Signals a risk relevant to Apple: "Telegram issues security warning to iPhone users running older iOS versions". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions
+- **macOS Golden Gate 27.3 Beta 3 Now Available for Developers** (priority 60, neutral)
+  - A development in Apple's space: "macOS Golden Gate 27.3 Beta 3 Now Available for Developers". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3
+- **‘The Economy Is a Hostage Situation’** (priority 59, neutral)
+  - A development in Apple's space: "‘The Economy Is a Hostage Situation’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/?gift=aQyUJR7AIw1mJWdQ6Ed6yMQrokNaYAmgr0aVusAzQCY
+- **MacWhisper now remembers speakers’ voices across recordings** (priority 59, neutral)
+  - A development in Apple's space: "MacWhisper now remembers speakers’ voices across recordings". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings
+- **A Closer Look at Claude’s Mac ‘Apps’** (priority 58, neutral)
+  - A development in Apple's space: "A Closer Look at Claude’s Mac ‘Apps’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps
+- **** (priority 58, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/30/mac-gamers-can-save-up-to-75-on-crossover-this-cyber-monday
+- **Best Black Friday & Cyber Monday MacBook and Mac deals 2026: Air, Pro, mini & iMac** (priority 58, neutral)
+  - A development in Apple's space: "Best Black Friday & Cyber Monday MacBook and Mac deals 2026: Air, Pro, mini & iMac". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/1373543/best-macbook-mac-black-friday-deals-2026-cyber-monday.html
+- **[Sponsor] Finalist Daily Planner Meets iPhone Duo** (priority 57, neutral)
+  - A development in Apple's space: "[Sponsor] Finalist Daily Planner Meets iPhone Duo". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.finalist.works/iphone-duo-planner
+- **Government Regulation and Demand** (priority 56, threat)
+  - Signals a risk relevant to Apple: "Government Regulation and Demand". Exposure should be assessed before it spreads.
+  - Evidence: https://stratechery.com/2026/obituaries
+- **Palantir sinks after earnings as analysts point to slowdown in total contract value - CNBC** (priority 55, neutral)
+  - A development in Apple's space: "Palantir sinks after earnings as analysts point to slowdown in total contract value - CNBC". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM0xLUm9BNk80ZHdXVFdMX2RJUmtQV3NpNTBoQ0FtRTBQSmhfb1Qxem4xUHJicVUtWlFrNjF5dlhkTXNJblhpbzNqVHl4V1BBN01ORWFSZVF2Qi1rNUV4NmRHUHZpbGVhZXZkMUI5aFMyN3lX0gF6QVVfeXFMUExvb1ZsZk9fQTZvMjltVTBwblFFclFHcHJPOTdlbURXZFQ1UUJpV2daYTVDSVk3dTVyVGtiSGoyMEtMSGVJN2dtVzFFbENwMG1ZNTM5M1ZhbWNIbE5qMkw4OEVONTZUNnpDbVJfUU54c1FIbDBxd29yOUE?oc=5
+- **SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)** (priority 55, neutral)
+  - A development in Apple's space: "SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://tidbits.com/2026/11/13/setshot-1-0-tracks-even-more-macos-settings
+- **Google’s Spark AI Agent Becomes ‘Tasks’** (priority 55, neutral)
+  - A development in Apple's space: "Google’s Spark AI Agent Becomes ‘Tasks’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IksyWGFvWkdyWVIiLCJwIjoiL3RlY2gvMTAzNTc1Ni9nb29nbGUtc3BhcmstYWktdGFza3MtZnJlZSIsImV4cCI6MTc5NTU1MzQxMiwiaWF0IjoxNzk1MTIxNDEyfQ.GdsUKdRXeGBskw7-FDgCXEmIYhdLPPexImzdWhJqA-c
+- **Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed** (priority 55, neutral)
+  - A development in Apple's space: "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting
+- **Ladybird Is Now in Alpha** (priority 55, neutral)
+  - A development in Apple's space: "Ladybird Is Now in Alpha". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://ladybird.org/posts/alpha
+- **CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]** (priority 55, neutral)
+  - A development in Apple's space: "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more
+- **Indie App Spotlight: &#8216;Misma&#8217; is a gamified savings app that helps you reach your goals** (priority 55, neutral)
+  - A development in Apple's space: "Indie App Spotlight: &#8216;Misma&#8217; is a gamified savings app that helps you reach your goals". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals
+- **[Sponsor] WorkOS: Internal Apps, Protected From Day One** (priority 54, neutral)
+  - A development in Apple's space: "[Sponsor] WorkOS: Internal Apps, Protected From Day One". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: http://www.workos.com/atlas
+- **Jensen Huang Tweets** (priority 53, neutral)
+  - A development in Apple's space: "Jensen Huang Tweets". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://x.com/JensenHuang/status/2122726005219737649
+- **Anthropic IPOs, Topping SpaceX for the Largest Ever** (priority 49, neutral)
+  - A development in Apple's space: "Anthropic IPOs, Topping SpaceX for the Largest Ever". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.techmeme.com/261118/p34
+- **Semafor: ‘Hours Before Huang’s Reinstatement, Trump Called Nvidia’s Board to Argue for His Return’** (priority 47, neutral)
+  - A development in Apple's space: "Semafor: ‘Hours Before Huang’s Reinstatement, Trump Called Nvidia’s Board to Argue for His Return’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvidia-ceo
+- **WhatsApp launches highly requested new feature for sending messages later** (priority 45, opportunity)
+  - Signals a positive development relevant to Apple: "WhatsApp launches highly requested new feature for sending messages later". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/25/whatsapp-launches-highly-requested-new-feature-for-sending-messages-later
+- **iOS 27.3 adds limits for these advanced features, details here** (priority 45, opportunity)
+  - Signals a positive development relevant to Apple: "iOS 27.3 adds limits for these advanced features, details here". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/ios-27-3-adds-limits-for-these-advanced-features-details-here
+- **Trump Made Up to $15M on Nvidia Stock After Huang’s Return** (priority 44, neutral)
+  - A development in Apple's space: "Trump Made Up to $15M on Nvidia Stock After Huang’s Return". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market
+- **Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term** (priority 44, threat)
+  - Signals a risk relevant to Apple: "Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term". Exposure should be assessed before it spreads.
+  - Evidence: https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident
+- **Review: Aqara W200 supports Adaptive Temperature in HomeKit at a great price** (priority 44, neutral)
+  - A development in Apple's space: "Review: Aqara W200 supports Adaptive Temperature in HomeKit at a great price". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/27/aqara-w200-adaptive-temperature-thermostat-review
+- **Anker&#8217;s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday** (priority 44, threat)
+  - Signals a risk relevant to Apple: "Anker&#8217;s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday
+- **Nvidia and Trump’s State Capitalism** (priority 42, threat)
+  - Signals a risk relevant to Apple: "Nvidia and Trump’s State Capitalism". Exposure should be assessed before it spreads.
+  - Evidence: https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c
+- **** (priority 40, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products
+- **** (priority 40, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses
+- **** (priority 40, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view
+- **** (priority 40, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay
+- **The Talk Show: ‘Lick Fewer Things’** (priority 36, neutral)
+  - A development in Apple's space: "The Talk Show: ‘Lick Fewer Things’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/thetalkshow/2026/11/30/ep-458
+- **** (priority 36, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://appleinsider.com/articles/26/11/18/adobe-black-friday-deals-slash-up-to-77-off-creative-cloud-pro-firefly-ai-tools
+- **Anthropic Delays Next Claude Model, Wants Rivals to Follow** (priority 36, neutral)
+  - A development in Apple's space: "Anthropic Delays Next Claude Model, Wants Rivals to Follow". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay
+- **SpaceX gives Cursor a new name and faster interface** (priority 36, neutral)
+  - A development in Apple's space: "SpaceX gives Cursor a new name and faster interface". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface
+- **MagSafe Monday: Anker’s MagStand puts three chargers into a stand that&#8217;s the size of a Coke can** (priority 36, neutral)
+  - A development in Apple's space: "MagSafe Monday: Anker’s MagStand puts three chargers into a stand that&#8217;s the size of a Coke can". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/anker-magstand
+- **Strava’s 2026 fitness report reveals the year’s biggest workout trends** (priority 36, neutral)
+  - A development in Apple's space: "Strava’s 2026 fitness report reveals the year’s biggest workout trends". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/12/01/stravas-2026-fitness-report-reveals-the-years-biggest-workout-trends
+- **Jason Zengerle Profiles Treasury Secretary Scott Bessent for The New Yorker** (priority 33, neutral)
+  - A development in Apple's space: "Jason Zengerle Profiles Treasury Secretary Scott Bessent for The New Yorker". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.newyorker.com/magazine/2026/11/30/scott-bessent-profile
+- **David Sacks’s Pool Boy Is Cocky** (priority 33, neutral)
+  - A development in Apple's space: "David Sacks’s Pool Boy Is Cocky". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.threads.com/@karaswisher/post/DgGBe_XI147
+- **Enron Employees Give Kenneth Lay a Standing Ovation Upon His Return as CEO in 2001** (priority 33, neutral)
+  - A development in Apple's space: "Enron Employees Give Kenneth Lay a Standing Ovation Upon His Return as CEO in 2001". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.threads.com/@meidastouch/post/DgGKhbTAka5
+- **Restoring a 1982 ‘Star Wars’ Poster From Japan** (priority 33, neutral)
+  - A development in Apple's space: "Restoring a 1982 ‘Star Wars’ Poster From Japan". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.instagram.com/p/DcUk0WjBwVI
+- **I Told You to Bet the Over** (priority 33, neutral)
+  - A development in Apple's space: "I Told You to Bet the Over". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?st=HzeUyV
+- **Patriotism, Trump-Style** (priority 33, neutral)
+  - A development in Apple's space: "Patriotism, Trump-Style". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://nypost.com/2026/11/23/us-news/trump-suggests-jensen-huang-could-have-moved-to-china-if-not-reinstated-as-nvidia-ceo-sex-sells-fellas
+- **20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain** (priority 33, neutral)
+  - A development in Apple's space: "20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP
+- **‘The Life of a Composer’** (priority 33, neutral)
+  - A development in Apple's space: "‘The Life of a Composer’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://composer.pablostanley.com/
+- **‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’** (priority 33, threat)
+  - Signals a risk relevant to Apple: "‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’". Exposure should be assessed before it spreads.
+  - Evidence: https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html
+- **1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata** (priority 33, neutral)
+  - A development in Apple's space: "1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://1password.com/blog/update-on-nov-2026-security-incident
+- **1Password confirms security incident, here’s what you need to know** (priority 33, neutral)
+  - A development in Apple's space: "1Password confirms security incident, here’s what you need to know". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/25/1password-confirms-security-incident-heres-what-you-need-to-know
+- **Proton Pass is up to 60% off for Black Friday, and it does way more than just store your passwords** (priority 33, neutral)
+  - A development in Apple's space: "Proton Pass is up to 60% off for Black Friday, and it does way more than just store your passwords". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/proton-pass-is-up-to-60-off-for-black-friday-and-it-does-way-more-than-just-store-your-passwords-sponsored
+- **X finally gets six parental controls for teen accounts, but kids must consent** (priority 33, neutral)
+  - A development in Apple's space: "X finally gets six parental controls for teen accounts, but kids must consent". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/26/x-finally-gets-six-parental-controls-for-teen-accounts-but-kids-must-consent
+- **WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface** (priority 33, opportunity)
+  - Signals a positive development relevant to Apple: "WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface". Worth evaluating for a fast response.
+  - Evidence: https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface
+- **In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves** (priority 33, neutral)
+  - A development in Apple's space: "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/redesigned-health-app-expands-language-support
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-homeview-available-today
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists
+- **** (priority 33, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series
+- **** (priority 31, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today
+- **** (priority 31, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools
+- **** (priority 31, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6
+- **** (priority 31, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6
+- **** (priority 31, neutral)
+  - A development in Apple's space: "". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display
+- **★ Touch and Glow** (priority 29, neutral)
+  - A development in Apple's space: "★ Touch and Glow". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/2026/11/touch_and_glow
+- **‘Meet the Anthropic Researcher Behind Silicon Valley’s “Consensual Non-Consent” Orgies’** (priority 29, neutral)
+  - A development in Apple's space: "‘Meet the Anthropic Researcher Behind Silicon Valley’s “Consensual Non-Consent” Orgies’". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://freebeacon.com/america/horrifying-meet-the-anthropic-researcher-behind-silicon-valleys-consensual-non-consent-orgies
+- **★ The 50-Yard Line** (priority 29, neutral)
+  - A development in Apple's space: "★ The 50-Yard Line". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://daringfireball.net/2026/11/the_50-yard_line
+- **Grand Theft Auto 6** (priority 29, threat)
+  - Signals a risk relevant to Apple: "Grand Theft Auto 6". Exposure should be assessed before it spreads.
+  - Evidence: https://www.theverge.com/games/1035801/grand-theft-auto-6-review?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjJ2dm1YT25YaEwiLCJwIjoiL2dhbWVzLzEwMzU4MDEvZ3JhbmQtdGhlZnQtYXV0by02LXJldmlldyIsImV4cCI6MTc5NTU1MTkzNiwiaWF0IjoxNzk1MTE5OTM2fQ.XQt8Qcs5vUE3Paa_aDtLGeZOo2ZDaOU7mB0dTBzXrrQ
+- **The U.S. — Utterly Predictably — Has Lost Measles Elimination Status Under Trump and RFK Jr.** (priority 29, neutral)
+  - A development in Apple's space: "The U.S. — Utterly Predictably — Has Lost Measles Elimination Status Under Trump and RFK Jr.". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.wsj.com/health/measles-is-back-it-will-take-years-to-eliminate-it-again-9971736e?st=GKiu3E
+- **Ivy** (priority 29, neutral)
+  - A development in Apple's space: "Ivy". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://semantical.com/
+- **Nvidia Board Reinstates Jensen Huang** (priority 29, neutral)
+  - A development in Apple's space: "Nvidia Board Reinstates Jensen Huang". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+- **Elon Musk Claims to Be Unfamiliar With MAGA** (priority 29, neutral)
+  - A development in Apple's space: "Elon Musk Claims to Be Unfamiliar With MAGA". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.usatoday.com/story/opinion/columnist/2026/11/19/musk-maga-trump-republicans-billionaires/92855121007
+- **Donald Trump on Jensen Huang’s Reinstatement at Nvidia** (priority 29, neutral)
+  - A development in Apple's space: "Donald Trump on Jensen Huang’s Reinstatement at Nvidia". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://truthsocial.com/@realDonaldTrump/posts/117666713950631493
+- **Jensen Huang Returns to Work** (priority 29, neutral)
+  - A development in Apple's space: "Jensen Huang Returns to Work". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.businessinsider.com/jensen-huang-returns-to-nvidia-hq-im-terribly-sorry-2026-11
+
+## 5. Internal Business Intelligence
+
+No developments in this category for Apple in the brief window. Nothing to report here — check the Source Appendix for what was monitored.
+
+
+## 6. Opportunities Identified
+
+- **** (priority 88, impact 75)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids
+- **Apple probably won’t replace your cracked iPhone Duo anymore** (priority 88, impact 75)
+  - Signals a positive development relevant to Apple: "Apple probably won’t replace your cracked iPhone Duo anymore". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macworld.com/article/3301750/apple-probably-wont-replace-your-cracked-iphone-duo-anymore.html
+- **Apple unveils stunning (RED) HomePod mini, AirPods Max, and more** (priority 88, impact 75)
+  - Signals a positive development relevant to Apple: "Apple unveils stunning (RED) HomePod mini, AirPods Max, and more". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macworld.com/article/3301839/apple-unveils-stunning-red-homepod-mini-airpods-max-and-more.html
+- **Apple Podcasts Now Has Its Own Year-End Replay** (priority 88, impact 75)
+  - Signals a positive development relevant to Apple: "Apple Podcasts Now Has Its Own Year-End Replay". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-podcasts-replay
+- **Apple Podcasts launches Replay 2026, its first-ever listening recap** (priority 88, impact 75)
+  - Signals a positive development relevant to Apple: "Apple Podcasts launches Replay 2026, its first-ever listening recap". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap
+- **iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer** (priority 88, impact 75)
+  - Signals a positive development relevant to Apple: "iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcmJxODdKSjhnR1dvbDZkVzk1OGtOamxfRmgwQ21JaXczWnRacC1rVGxTM1JaWDRwYlZOUGYxS2M2TXJyNXNiSnk4TW9vOENtbW9XUWtKX19TQkxFUFFkZjhLdnlFcEZQek9YbkxFTkxxejBWTlZSbzVXUXJIUQ?oc=5
+- **If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]** (priority 86, impact 75)
+  - Signals a positive development relevant to Apple: "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update
+- **Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]** (priority 85, impact 75)
+  - Signals a positive development relevant to Apple: "Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://9to5mac.com/2026/11/27/best-apple-black-friday-thanksgiving-deals
+- **Apple launches Black Friday Shopping Event: Here&#8217;s how much you can save** (priority 85, impact 75)
+  - Signals a positive development relevant to Apple: "Apple launches Black Friday Shopping Event: Here&#8217;s how much you can save". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-black-friday-shopping-event-deals
+- **iOS 27.2 has two CarPlay improvements, here’s what’s new** (priority 85, impact 75)
+  - Signals a positive development relevant to Apple: "iOS 27.2 has two CarPlay improvements, here’s what’s new". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/ios-27-2-has-two-carplay-improvements-heres-whats-new
+- **Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for** (priority 85, impact 75)
+  - Signals a positive development relevant to Apple: "Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/apples-new-homeview-is-exactly-the-home-product-ive-been-waiting-for
+- **At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]** (priority 84, impact 75)
+  - Signals a positive development relevant to Apple: "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/30/999-macbook-air-best-value-mac-versus-neo
+- **The M5 MacBook Air fell under $1,000 for the first time in forever** (priority 83, impact 73)
+  - Signals a positive development relevant to Apple: "The M5 MacBook Air fell under $1,000 for the first time in forever". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://www.macworld.com/article/3300447/the-m5-macbook-air-fell-under-1000-for-the-first-time-in-forever.html
+- **Apple partners with news organizations to boost Siri AI** (priority 83, impact 70)
+  - Signals a positive development relevant to Apple: "Apple partners with news organizations to boost Siri AI". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macworld.com/article/3302387/apple-partners-with-news-organizations-to-boost-siri-ai.html
+- **** (priority 81, impact 75)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://appleinsider.com/articles/26/11/27/m6-mac-mini-black-friday-deals-offer-up-to-170-in-online-savings
+- **** (priority 81, impact 75)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://appleinsider.com/articles/26/11/27/black-friday-iphone-deals-go-beyond-1200-off-with-free-apple-gear
+- **** (priority 81, impact 75)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://appleinsider.com/articles/26/11/28/productred-homepod-mini-leaks-onto-store-shelves-early
+- **Apple Pay Supporting the Fight Against AIDS This Week** (priority 81, impact 70)
+  - Signals a positive development relevant to Apple: "Apple Pay Supporting the Fight Against AIDS This Week". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-pay-global-fund-donations
+- **iPhone Duo Diary: Pros &#038; cons in early real-life use** (priority 81, impact 75)
+  - Signals a positive development relevant to Apple: "iPhone Duo Diary: Pros &#038; cons in early real-life use". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use
+- **Three new iPhones will launch early next year, here’s what’s coming** (priority 81, impact 75)
+  - Signals a positive development relevant to Apple: "Three new iPhones will launch early next year, here’s what’s coming". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming
+- **Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]** (priority 81, impact 75)
+  - Signals a positive development relevant to Apple: "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement
+- **Apple’s Growth Machine Is Slowing. High Prices Might Not Save It. - WSJ** (priority 80, impact 73)
+  - Signals a positive development relevant to Apple: "Apple’s Growth Machine Is Slowing. High Prices Might Not Save It. - WSJ". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXg1T0wzZEdfLVgtQjFMTXdtM3ctMGZDM3kta2tabVczRUZkNU5KMUdJTTk4SkliaGhnSzllNllMaWt5ZG0xUC01WjdyTmR2UEFlNkg2QVlTNXlEalI0YmV5dVFycUtnbGdNcDh4RzNNSkg3VmdESlM4MmVrQkNmR0JSa2lfblk3MGlQenktcUtvSnVhTlB3TGxLNElBcnZ5V1E?oc=5
+- **iOS 27.3 beta 3 is out now as the wide release grows near** (priority 80, impact 58)
+  - Signals a positive development relevant to Apple: "iOS 27.3 beta 3 is out now as the wide release grows near". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macworld.com/article/3270011/ios-27-3-beta-is-out-now-heres-what-could-be-coming-to-your-iphone-soon.html
+- **Aptronix Launches ‘The No Regret Deal’ on iPhone 17: India’s First 10-Device Exchange, Assured Buyback and iPhone 17 from inr 38,900 - ANI News** (priority 80, impact 75)
+  - Signals a positive development relevant to Apple: "Aptronix Launches ‘The No Regret Deal’ on iPhone 17: India’s First 10-Device Exchange, Assured Buyback and iPhone 17 from inr 38,900 - ANI News". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://news.google.com/rss/articles/CBMimAJBVV95cUxNY050QWdtMGt1a2YzbDBRMGJDZ21hSTFmWDJvLURfeVB3M1JfdERWUWg0MXAtYlFrbkFQQkxpUDU0QktOYnB2d1BscFFZcGdERDBtSVl6aW9BeW15QUZxN2VuR0Rrc3VQWWxTcl9TbGN6MkJUNWdGdHJHazBJVUFXOG5ZejlxTEpDWkhTRWpIQnFiZ3dOTGkzSHdQV2VaYktsakZJUER4cm1Dc3BBQmsya3ZrV3p6ekVfa2E5ZzBGTWd4ZzFKaDZuelYwT0dyLWFNdnlKZG4xTjBudkRlalBRcTc1UnMxbjV2ZnhQeDdCN2R4czl4YUtENUpkRUoyc1dPTm5lOTJzd2t2bVdFTWdfSElyaU9QNm1n?oc=5
+- **iOS 27.3 adds two-factor authentication redesign, here&#8217;s what&#8217;s new** (priority 78, impact 75)
+  - Signals a positive development relevant to Apple: "iOS 27.3 adds two-factor authentication redesign, here&#8217;s what&#8217;s new". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new
+- **iPhone Duo vs Samsung Galaxy Z Fold 8: Here&#8217;s what each phone does better** (priority 77, impact 75)
+  - Signals a positive development relevant to Apple: "iPhone Duo vs Samsung Galaxy Z Fold 8: Here&#8217;s what each phone does better". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better
+- **Apple’s Profit Grows 12% Despite Component Price Worries - The New York Times** (priority 76, impact 73)
+  - Signals a positive development relevant to Apple: "Apple’s Profit Grows 12% Despite Component Price Worries - The New York Times". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMTBmNE4zMjRjRWdvcmNRRGVHeFBNUVZzVFhRTmFYb2psc29rUkk0THh5S2w5X3RsVHFleFNEVG02TWpXVS1zSVNyXzRreFhQRV85eWxTZ25MSFp1elFDaThLdEk5X1BQWm44c3Fsc3pCQWs?oc=5
+- **** (priority 76, impact 50)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://appleinsider.com/inside/apple-music/tips/how-to-get-apples-revamped-2026-apple-music-replay
+- **** (priority 76, impact 50)
+  - Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://appleinsider.com/articles/26/11/30/siri-ai-now-in-beta-on-homepod-mini-2-apple-clarifies-iphone-duo-face-unlocks
+- **Apple Announces News Publisher Deals to Improve Siri AI Answers** (priority 75, impact 70)
+  - Signals a positive development relevant to Apple: "Apple Announces News Publisher Deals to Improve Siri AI Answers". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai
+- **Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend** (priority 75, impact 75)
+  - Signals a positive development relevant to Apple: "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Pricing.
+  - Evidence: https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend
+- **These US states recently said ‘no’ to Apple Wallet driver’s licenses** (priority 75, impact 75)
+  - Signals a positive development relevant to Apple: "These US states recently said ‘no’ to Apple Wallet driver’s licenses". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses
+- **Apple releases iOS 27.3 beta 3 for iPhone** (priority 74, impact 50)
+  - Signals a positive development relevant to Apple: "Apple releases iOS 27.3 beta 3 for iPhone". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone
+- **Apple TV just won prestigious award for hit drama series** (priority 73, impact 50)
+  - Signals a positive development relevant to Apple: "Apple TV just won prestigious award for hit drama series". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/25/apple-tv-just-won-prestigious-award-for-hit-drama-series
+- **Entertainment - Services - Apple** (priority 72, impact 59)
+  - Signals a positive development relevant to Apple: "Entertainment - Services - Apple". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.apple.com/services
+- **M6 iMac Cyber Monday sale knocks up to $100 off at Amazon** (priority 72, impact 50)
+  - Signals a positive development relevant to Apple: "M6 iMac Cyber Monday sale knocks up to $100 off at Amazon". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://www.macworld.com/article/3291279/m6-imac-cyber-monday-sale-knocks-up-to-100-off-at-amazon.html
+- **Apple Calendar Users Are Getting Two New Features With iOS 27.3 - Engadget** (priority 72, impact 50)
+  - Signals a positive development relevant to Apple: "Apple Calendar Users Are Getting Two New Features With iOS 27.3 - Engadget". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://news.google.com/rss/articles/CBMiekFVX3lxTE5uZnVXaWs4eWxtblN5c1VGcE1wUVRqZE1sdkl1cWtySEU3WGoycTFhVEtDdFJhSDdsdnNKamRZNHBvM2JVR3R4RlFWX2JXN0pQSVN4WExoUTN4YnRZdGFCc1VlUVlITHFBMmxGMWxJZkNaRkQ1QVVaOFh3?oc=5
+- **macOS 27.3 adds three new Mac features, here&#8217;s what&#8217;s coming** (priority 71, impact 75)
+  - Signals a positive development relevant to Apple: "macOS 27.3 adds three new Mac features, here&#8217;s what&#8217;s coming". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming
+- **Live Take | Apple Beats Earnings, but Margin Guidance Raises a Bigger Question - Moomoo** (priority 65, impact 50)
+  - Signals a positive development relevant to Apple: "Live Take | Apple Beats Earnings, but Margin Guidance Raises a Bigger Question - Moomoo". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXZuNEFxUHk2RS04cGtHb1Iwb2RFR1JreG1TSnE2dXNwRjFVQ2pOODYwQnFPLXgxeEthLXZ1NXRES0pmRnpnYmozeThnVnp4dFBsT3JkbW40Q09jaTdlMktXN0E1UDhTSmk4ZFA5V2p3VDlzN3VtVF9aZngwdHBVbTBoR0RmTGY3b25yYTZzNDZDQlJKWXdGM0FxRzBObHQyYk9hZGVxVW16ZWQ2OHUw?oc=5
+- **Tim Cook's Final Apple Earnings Call Showed the Company Made More Quarterly Revenue Than It Booked in All of Fiscal 2011, the Year He Became CEO. What Does That Growth Curve Mean for Apple Under John Ternus? - Yahoo Finance** (priority 64, impact 50)
+  - Signals a positive development relevant to Apple: "Tim Cook's Final Apple Earnings Call Showed the Company Made More Quarterly Revenue Than It Booked in All of Fiscal 2011, the Year He Became CEO. What Does That Growth Curve Mean for Apple Under John Ternus? - Yahoo Finance". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXh4QXg2QklxVVBZc0tGSFUwbE9GeEZaTllPdjlMZ2VPWkMzVEVZcTM4c09TU2d4akhyR0JKc1dESXVlcHQ0aUpmQlZFdi1vMEl5OTdzSzVveTdCc254WWV4LUFOVWoyTElyX01SaWxZQkk3MF90a1R4WmlHb3FhcnphSmhaLV9SQVBmSFJyNzBqZDN1bDdoZld6WQ?oc=5
+- **iOS 27.3 release date: Here’s when new iPhone features are coming** (priority 61, impact 50)
+  - Signals a positive development relevant to Apple: "iOS 27.3 release date: Here’s when new iPhone features are coming". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features
+- **WhatsApp launches highly requested new feature for sending messages later** (priority 45, impact 75)
+  - Signals a positive development relevant to Apple: "WhatsApp launches highly requested new feature for sending messages later". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/25/whatsapp-launches-highly-requested-new-feature-for-sending-messages-later
+- **iOS 27.3 adds limits for these advanced features, details here** (priority 45, impact 75)
+  - Signals a positive development relevant to Apple: "iOS 27.3 adds limits for these advanced features, details here". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/ios-27-3-adds-limits-for-these-advanced-features-details-here
+- **WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface** (priority 33, impact 50)
+  - Signals a positive development relevant to Apple: "WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface". Worth evaluating for a fast response.
+  - Next step: Evaluate within 3 days and draft a response or position; assign an owner in Product.
+  - Evidence: https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface
+
+## 7. Risks & Threats
+
+- **Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more** (priority 87, urgency 84)
+  - Signals a risk relevant to Apple: "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals
+- **Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more** (priority 87, urgency 84)
+  - Signals a risk relevant to Apple: "Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more
+- **Apple iPhone 17 gets flat 11% discount on Flipkart; additional bank offers and exchange brings it down to... - Moneycontrol.com** (priority 87, urgency 84)
+  - Signals a risk relevant to Apple: "Apple iPhone 17 gets flat 11% discount on Flipkart; additional bank offers and exchange brings it down to... - Moneycontrol.com". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDJtbFRDNlBvREdUWUdqcVBTbFBqSGpGVDZfV0VNdXRnU0FvSE5zaUowS3RNUXJ4bHpqY29OXzh3U2FKLXZzZ0hhRWd6ZUQ4WWZBTGhieHdxbEg2UThfLTQwazBERnJRMmtQTlVtUjUtU2lVSTlPYXN1RmxXUE1fU2k5bHh1SWtqQnR6OU1CY0xlRC14OHEzc0RZWGhIaFVDWThRWTk0S2VOUDVacTlJaW93Qm1RMnN6cXk5aldIaEZ5ZjlKNXM0SEktRE9hYmFTNnM0cmFVTm9VYzJnNVdXME5OWEktOC1TOGxQWEtJaDNIanhrSElhaWY1a2JLbUdEX0I5RkVn0gGLAkFVX3lxTE9DQWI2N21fbUNtUGhUVGFqbUNQYnBkTENtcThiVjZJZ1p0cWNjT0dXQ1lId0VmTC1ud2R5YmQyS296ZjRXc3FHVi1Od08zMDAtYkFnYUZ6eF8zYjRsSWpCQW1EUVZhRjR0WjlQMi1OREptNGhnQlFYbXl2SDBvY21kVXpwbHRLd1cxTGthYndGb29EXy03bS0ya01BNkYzTGwyYzBMWlUtb1FKcFI5RWhsTnoybEpRSFNHZXNpNVM3em1FTTVMdWx2RzRTZTRMMkdEZXFBNkQ2M0tyZVFnekVwZzFOSzloMWtjeUk3N0dKWVdvLU96LWNOSFlDeGVIeUdKUVJfUU1FRDJjTQ?oc=5
+- **Apple&#039;s New (RED) Products Available for Pickup a Day Early** (priority 85, urgency 83)
+  - Signals a risk relevant to Apple: "Apple&#039;s New (RED) Products Available for Pickup a Day Early". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macrumors.com/2026/11/30/red-products-available-for-pickup-early
+- **** (priority 84, urgency 72)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/best-black-friday-apple-deals-deliver-up-to-800-off-macs-ipads-airpods-watch
+- **** (priority 84, urgency 72)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/28/amazon-extends-its-best-black-friday-apple-deals-into-cyber-monday
+- **Best Mac Black Friday deals: $400 off MacBook Air, Neo $100 off, $220 off M6, PROLED, more** (priority 84, urgency 72)
+  - Signals a risk relevant to Apple: "Best Mac Black Friday deals: $400 off MacBook Air, Neo $100 off, $220 off M6, PROLED, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/26/best-mac-black-friday-deals
+- **Thanksgiving deals: M5 MacBook Air $400 off, MacBook Neo $100 off, Apple Watch Ultra 4 $150 off, more** (priority 84, urgency 72)
+  - Signals a risk relevant to Apple: "Thanksgiving deals: M5 MacBook Air $400 off, MacBook Neo $100 off, Apple Watch Ultra 4 $150 off, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/26/deals-macbook-air-neo-apple-watch-ultra-4
+- **Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more** (priority 84, urgency 72)
+  - Signals a risk relevant to Apple: "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/28/best-homekit-black-friday-deals-home-key-locks-adaptive-temperature-more
+- **** (priority 83, urgency 84)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/30/apple-watch-ultra-4-hits-record-low-649-with-cyber-monday-deal
+- **Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more** (priority 81, urgency 83)
+  - Signals a risk relevant to Apple: "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more
+- **** (priority 80, urgency 72)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/best-black-friday-apple-watch-deals-start-at-179-with-up-to-250-off
+- **PSA: Don&#039;t Update Google Authenticator on iOS 27 Right Now** (priority 80, urgency 85)
+  - Signals a risk relevant to Apple: "PSA: Don&#039;t Update Google Authenticator on iOS 27 Right Now". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27
+- **Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving** (priority 79, urgency 78)
+  - Signals a risk relevant to Apple: "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving
+- **UK may ban smart glasses as worldwide backlash continues ahead of Apple&#8217;s launch** (priority 78, urgency 85)
+  - Signals a risk relevant to Apple: "UK may ban smart glasses as worldwide backlash continues ahead of Apple&#8217;s launch". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch
+- **** (priority 77, urgency 73)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft
+- **Apple's new CEO John Ternus faces first earnings call with memory costs at record highs - Telegraph India** (priority 74, urgency 55)
+  - Signals a risk relevant to Apple: "Apple's new CEO John Ternus faces first earnings call with memory costs at record highs - Telegraph India". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMizgFBVV95cUxPbzEwZExOaEk2cTJUc2IxUXZuTEYwWEJDNFlPeFgtYmEtdlV0OEY3UnJvTlphcmtYc3RxRmhiRmY2NjVPUVRsRnpDYldjRHlEdVladU9VdlFMX2NQMXFDMlUxWVBaNTJZR0k1aGhuam45RkhENU9kTDAtdXByTDlWR3VXMm4wSkZUOGNUOHVjMU5FLTBDOTNBT1Z2WFh0THVUUWREOU5kYVU2OGwzSDE4NjVNRkRYYTcwYmg3cmZMcDU0ekJTLVkzb3VPWkxUQdIB0wFBVV95cUxNOGJ5cTFCaW5aNTM1V2FjQXlwcUxmY1M2Nld2dnozNXNfY1FBQUNwS2VLZ0dNSmxPTmpWTDdTVVZkTUZ6UWFRMDk1RFpybGFHVTZNcDVKLWMySlBGd0V3NUxpVkJrTkhzTkdnYUpyUVNTbzdsbkJHMUw5cEwzc3NNcmotYWRlUTRXMTZ4QjhreTJLa0RUa2hUdnJxVzN6TzFtNUpFREpBV3gyaDl4c0tyZHRaWHhEdHQtel84bkxuVUpSb25jNWdOT093SGpaUy1ENDM4?oc=5
+- **The Character․AI mess underlines the importance of Apple&#8217;s approach to AI privacy** (priority 74, urgency 70)
+  - Signals a risk relevant to Apple: "The Character․AI mess underlines the importance of Apple&#8217;s approach to AI privacy". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy
+- **Should revamped iPhone notifications allow us to block promos? [Poll]** (priority 74, urgency 73)
+  - Signals a risk relevant to Apple: "Should revamped iPhone notifications allow us to block promos? [Poll]". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll
+- **** (priority 72, urgency 70)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/27/apple-faces-another-app-store-antitrust-fight-this-time-in-chile
+- **These are the best Mac Black Friday deals** (priority 72, urgency 72)
+  - Signals a risk relevant to Apple: "These are the best Mac Black Friday deals". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/mac-black-friday-deals-roundup
+- **Here are the best Black Friday iPad deals** (priority 72, urgency 72)
+  - Signals a risk relevant to Apple: "Here are the best Black Friday iPad deals". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/here-are-the-best-black-friday-ipad-deals
+- **Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only** (priority 72, urgency 72)
+  - Signals a risk relevant to Apple: "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live
+- **Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]** (priority 71, urgency 60)
+  - Signals a risk relevant to Apple: "Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile
+- **OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers - Yahoo Finance** (priority 69, urgency 60)
+  - Signals a risk relevant to Apple: "OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers - Yahoo Finance". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG1mT1lPYzVxQVFRVVdmNWRtQnlqUVZxc3BoU3hDeDB6TkFrcE1LUFVaTVBSSFVvcERsSlBNdFNDdHJzVTZrQmdoVTFUU0drVjNoLUxBNTM0RFkzd1lPZGswMWRjaGVpWmNRZWdyZFA3ZklBdnNULV9Od2F4M19RekpGNE1hckRUWDZqMWNFWG80ZVVMdkJtbWxra2UzbXpmaWFSSk9xMnpBN3M?oc=5
+- **OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds** (priority 69, urgency 60)
+  - Signals a risk relevant to Apple: "OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats
+- **Can One Website Hack Your iPhone? WhatsApp Security Warning Raises Alarm - Howl.Link** (priority 68, urgency 73)
+  - Signals a risk relevant to Apple: "Can One Website Hack Your iPhone? WhatsApp Security Warning Raises Alarm - Howl.Link". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zSkFPZl9veDVSeHJsTkJDRV9RbjBvcWJ5SkJ5dlQwcnQ0MHEwc2NqTmlLYjJHUE5nR29r?oc=5
+- **OpenAI Countersues Apple for Stealing Trade Secrets** (priority 67, urgency 65)
+  - Signals a risk relevant to Apple: "OpenAI Countersues Apple for Stealing Trade Secrets". Exposure should be assessed before it spreads.
+  - Evidence: https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1
+- **Vocal Remover for Mac: How to Remove or Isolate Vocals From a Song** (priority 67, urgency 83)
+  - Signals a risk relevant to Apple: "Vocal Remover for Mac: How to Remove or Isolate Vocals From a Song". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macworld.com/article/3286848/vocal-remover-for-mac-how-to-remove-or-isolate-vocals-from-a-song.html
+- **** (priority 66, urgency 73)
+  - Signals a risk relevant to Apple: "". Exposure should be assessed before it spreads.
+  - Evidence: https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing
+- **Apple Stock Falls After Q4 2026 Earnings Beat: Why Margins and Memory Costs Worry Investors - KuCoin** (priority 65, urgency 45)
+  - Signals a risk relevant to Apple: "Apple Stock Falls After Q4 2026 Earnings Beat: Why Margins and Memory Costs Worry Investors - KuCoin". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMieEFVX3lxTFBaMjNiWklWM3dNYjl5ZS1FWFFfbjhjVndOUFdzRi11VVFhcnlVUktKRE41bnhLd2ktc2lYckVXQ2JsMjM3clhnVktaM0JkZ0paV0ZsNG54azRUdWlSU3ZMNXZmeXprWnZoMVVIelRGM2tscWhNTHVsNg?oc=5
+- **Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test - CNBC** (priority 65, urgency 45)
+  - Signals a risk relevant to Apple: "Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test - CNBC". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMipgFBVV95cUxQOG8ybzVvQms0Y3hFQ1Jxb3hfZXRWQ2NITFJEM0d3Y2lRbm9GQmZmYmRkUGRqOGVISUNPQnZGZWduY3ZURzUzXzZUTnZaQXdMc0EwNkxNY2V2OEhDR2pwdU80RUVNRFY2VnBJbl9aYUlOUFRoU0VHV0t3b0JvSUwzRnNhcTlLQWlqWm9zNnNybEhUT2hvRWpRUlY1QUlqSExWa1NIVmZB0gGrAUFVX3lxTE9JbUJGbkowOTRYQm4xcWFJcHdGMnF2dGpjOF9IZ1NrcEdsTmRCbGlDcDRORDRQUGFJZE9sZGMxVzFxYXU4clhrUDd1YzEzdDJKcVlZX3E0c01UVUVTMng2N2Nvc0kxWnFYbFVjcXBPcGRrVjFlbUoxV082YWg3WjFNbmlxaVVRdlU1WW5jVF8wemJQQ1J0UU9zeXBrcUhqYXNhZzBHN1hvUUlVVQ?oc=5
+- **Apple’s Cloud Services Are Having a Bad Day, Including Their Status Page** (priority 65, urgency 45)
+  - Signals a risk relevant to Apple: "Apple’s Cloud Services Are Having a Bad Day, Including Their Status Page". Exposure should be assessed before it spreads.
+  - Evidence: https://www.macrumors.com/2026/11/17/apple-accounts-experiencing-issues
+- **Report: Apple gains ground as Latin American smartphone shipments plunge 24% in Q3** (priority 65, urgency 60)
+  - Signals a risk relevant to Apple: "Report: Apple gains ground as Latin American smartphone shipments plunge 24% in Q3". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/25/report-apple-gains-ground-as-latin-american-smartphone-shipments-plunge-24-in-q3
+- **Apple claims six of China’s 10 bestselling smartphones during Singles’ Day** (priority 63, urgency 60)
+  - Signals a risk relevant to Apple: "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day
+- **Stocks bounce as Apple earnings near, oil falls - TradingView** (priority 62, urgency 35)
+  - Signals a risk relevant to Apple: "Stocks bounce as Apple earnings near, oil falls - TradingView". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbklPZGJ0VFFtOVBsUUh1VE1DQlpLdGVKVHhTUUljRXlDaFNkNVE2c0JhdVlzZjVJN1pfSzZvTF9fdnRQR3RuZnZESFk3dVVGYlRYdXJZVjRLSXBmeS1aQnc3c29JMlctZ09QOTc2S1c5aDBrRTZNQXBPNVgwaWFnZFRHbnQ4MVUxV0YxbzBHRm5XaU10SlZteUI2eFliMFVsMFl4ZS1IV0FUYlBxS3o3VGVUOVBFR0E?oc=5
+- **Apple falls 6% post earnings report: Here's what spooked investors - Business Standard** (priority 62, urgency 35)
+  - Signals a risk relevant to Apple: "Apple falls 6% post earnings report: Here's what spooked investors - Business Standard". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMiywFBVV95cUxObjZKbjk2RDY3N0tMYzhaQkFNOTBrSmxHUGgzUUt4SFkyRzhrM01UVWQ4RWxEZm93aEhKelNVNVc1aXRqSXQ4VHNzZWRzVDMxX2xfQTh5WDhZQ0RNNDBWZEN6bjd4MThYdGxLMUtkMlJjdzFrZ2FXd2U4SC1yRHpXUFhGTEpQR0Nha0lzZE16dFZkdHhselZFSkozNTdxbjgxcDg1cnBvQ3FGSXNfenZuakR6Y0JLbWhqQWtpb3NONmM2aEtHSExCRWJzd9IB0AFBVV95cUxNVk9pU0FITFdoYld6WXh2OEh2YU9XN3huczIySklrNWh2ZzlBMm95bVl0cHNUM25PNGdHUEhoNWxXSDNfSi14a2lZeUlUZi1wQUw3RHpNQW1pR3VLUzIyOXNaWW9YMFZ0NnFCMUpVbEhMUzRFMnc1bnZoQXVSQzFoYTZjRFlqVnpZVWs2UGtvUExsdFdFZmJfVWNaVjB0WWZWVFlLSVJJWHBtbm9JTUR2VjhKMHNXVEczbUxlVU9tWVRNOXQ4X3RuTEdiaTVkYmZj?oc=5
+- **Amazon Surges and Apple Falls on Latest Earnings - WSJ** (priority 62, urgency 35)
+  - Signals a risk relevant to Apple: "Amazon Surges and Apple Falls on Latest Earnings - WSJ". Exposure should be assessed before it spreads.
+  - Evidence: https://news.google.com/rss/articles/CBMilwFBVV95cUxPOV95bUpPWXM0QVZNQ1ZBN2c2Z2VnOU9FOHQ5S2tTTzhITWlNa0JYYTNxT090NUdDMGpYdVpxYTBPVzMzMFpKakp3YXF4bVdPVUF0NkxIU3lRcjFmbHFobkwtWEJaeUdta3VZZVFxNFd3d2x5bXdVX2dVNU11b2E5ZUtfb3lvdVAtbmdxXzcyQzVCbDBnTk1N?oc=5
+- **Telegram issues security warning to iPhone users running older iOS versions** (priority 61, urgency 60)
+  - Signals a risk relevant to Apple: "Telegram issues security warning to iPhone users running older iOS versions". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions
+- **Government Regulation and Demand** (priority 56, urgency 55)
+  - Signals a risk relevant to Apple: "Government Regulation and Demand". Exposure should be assessed before it spreads.
+  - Evidence: https://stratechery.com/2026/obituaries
+- **Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term** (priority 44, urgency 72)
+  - Signals a risk relevant to Apple: "Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term". Exposure should be assessed before it spreads.
+  - Evidence: https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident
+- **Anker&#8217;s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday** (priority 44, urgency 72)
+  - Signals a risk relevant to Apple: "Anker&#8217;s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday". Exposure should be assessed before it spreads.
+  - Evidence: https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday
+- **Nvidia and Trump’s State Capitalism** (priority 42, urgency 70)
+  - Signals a risk relevant to Apple: "Nvidia and Trump’s State Capitalism". Exposure should be assessed before it spreads.
+  - Evidence: https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c
+- **‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’** (priority 33, urgency 60)
+  - Signals a risk relevant to Apple: "‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’". Exposure should be assessed before it spreads.
+  - Evidence: https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html
+- **Grand Theft Auto 6** (priority 29, urgency 45)
+  - Signals a risk relevant to Apple: "Grand Theft Auto 6". Exposure should be assessed before it spreads.
+  - Evidence: https://www.theverge.com/games/1035801/grand-theft-auto-6-review?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjJ2dm1YT25YaEwiLCJwIjoiL2dhbWVzLzEwMzU4MDEvZ3JhbmQtdGhlZnQtYXV0by02LXJldmlldyIsImV4cCI6MTc5NTU1MTkzNiwiaWF0IjoxNzk1MTE5OTM2fQ.XQt8Qcs5vUE3Paa_aDtLGeZOo2ZDaOU7mB0dTBzXrrQ
+
+## 8. Recommended Actions for This Week
+
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 88)
+  - Reason: Signals a positive development relevant to Apple: "". Worth evaluating for a fast response.
+  - Evidence:  — https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 88)
+  - Reason: Signals a positive development relevant to Apple: "Apple probably won’t replace your cracked iPhone Duo anymore". Worth evaluating for a fast response.
+  - Evidence: Apple probably won’t replace your cracked iPhone Duo anymore — https://www.macworld.com/article/3301750/apple-probably-wont-replace-your-cracked-iphone-duo-anymore.html
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 88)
+  - Reason: Signals a positive development relevant to Apple: "Apple unveils stunning (RED) HomePod mini, AirPods Max, and more". Worth evaluating for a fast response.
+  - Evidence: Apple unveils stunning (RED) HomePod mini, AirPods Max, and more — https://www.macworld.com/article/3301839/apple-unveils-stunning-red-homepod-mini-airpods-max-and-more.html
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 88)
+  - Reason: Signals a positive development relevant to Apple: "Apple Podcasts Now Has Its Own Year-End Replay". Worth evaluating for a fast response.
+  - Evidence: Apple Podcasts Now Has Its Own Year-End Replay — https://www.macrumors.com/2026/11/30/apple-podcasts-replay
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 88)
+  - Reason: Signals a positive development relevant to Apple: "Apple Podcasts launches Replay 2026, its first-ever listening recap". Worth evaluating for a fast response.
+  - Evidence: Apple Podcasts launches Replay 2026, its first-ever listening recap — https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 88)
+  - Reason: Signals a positive development relevant to Apple: "iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer". Worth evaluating for a fast response.
+  - Evidence: iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer — https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcmJxODdKSjhnR1dvbDZkVzk1OGtOamxfRmgwQ21JaXczWnRacC1rVGxTM1JaWDRwYlZOUGYxS2M2TXJyNXNiSnk4TW9vOENtbW9XUWtKX19TQkxFUFFkZjhLdnlFcEZQek9YbkxFTkxxejBWTlZSbzVXUXJIUQ?oc=5
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Product.** (owner area: Product, priority 86)
+  - Reason: Signals a positive development relevant to Apple: "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]". Worth evaluating for a fast response.
+  - Evidence: If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed] — https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update
+- [ ] **Evaluate within 3 days and draft a response or position; assign an owner in Pricing.** (owner area: Pricing, priority 85)
+  - Reason: Signals a positive development relevant to Apple: "Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]". Worth evaluating for a fast response.
+  - Evidence: Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated] — https://9to5mac.com/2026/11/27/best-apple-black-friday-thanksgiving-deals
+
+## 9. What We Should Watch
+
+- **Best Apple Black Friday deals 2026: Top deals for Cyber Monday** (priority 87, neutral)
+  - A development in Apple's space: "Best Apple Black Friday deals 2026: Top deals for Cyber Monday". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/1375970/best-apple-black-friday-deals-2026-cyber-monday.html
+- **Today’s your last chance to grab the Apple Watch SE 3 for $179** (priority 87, neutral)
+  - A development in Apple's space: "Today’s your last chance to grab the Apple Watch SE 3 for $179". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macworld.com/article/3302048/todays-your-last-chance-to-grab-the-apple-watch-se-3-for-179.html
+- **M4 iPad Air Drops to Best Ever Post-Hike Prices for Cyber Monday** (priority 87, neutral)
+  - A development in Apple's space: "M4 iPad Air Drops to Best Ever Post-Hike Prices for Cyber Monday". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/m4-ipad-air-drops-cyber-monday
+- **Apple Watch Ultra 4 Cyber Monday Deal Takes &#36;150 Off Select Models** (priority 87, neutral)
+  - A development in Apple's space: "Apple Watch Ultra 4 Cyber Monday Deal Takes &#36;150 Off Select Models". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/apple-watch-ultra-4-cyber-monday
+- **Last Chance Holiday Streaming Deals: Apple TV and Disney+/Hulu Offers End Today** (priority 87, neutral)
+  - A development in Apple's space: "Last Chance Holiday Streaming Deals: Apple TV and Disney+/Hulu Offers End Today". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/last-chance-streaming-deals
+- **Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more** (priority 87, neutral)
+  - A development in Apple's space: "Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods
+- **Our 10+ favorite Cyber Monday deals that might not be this low again** (priority 87, neutral)
+  - A development in Apple's space: "Our 10+ favorite Cyber Monday deals that might not be this low again". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://9to5mac.com/2026/11/30/our-10-favorite-cyber-monday-deals-that-might-not-be-this-low-again
+- **HomePod Mini 2 Supports Siri AI With Latest Betas** (priority 86, neutral)
+  - A development in Apple's space: "HomePod Mini 2 Supports Siri AI With Latest Betas". Relevant context for planning, even if no immediate action is needed.
+  - Evidence: https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai
+
+## 10. Source Appendix
+
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids · Published: 2026-11-30T14:58:37.000Z · Discovered: 2026-12-01T10:15:40.177Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: HomePod mini 2 and AirPods Max 2, to mark World AIDS Day and the 20-year anniversary of the program. Apple's new (Red) lineup - Image Credit: Apple Apple has long been a partner of Product(Red), but it hasn't been a prominent initiative at the company in recent years. After a two-year hiatus, Apple's brought it back. Monday's launch , confirming previous rumors of the revival, saw a selection of p
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/apple-podcasts-replay-shows-which-podcasts-you-played-most-in-2026 · Published: 2026-11-30T16:55:52.000Z · Discovered: 2026-12-01T10:15:40.103Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Podcasts Replay On Monday, Apple introduced Replay for Apple Podcasts. Replay gives listeners a personalized look at what they listened to and watched in 2026. The feature is similar to Apple Music Replay, which shows users their top artists, albums, and tracks of the year. Apple introduced that feature in 2019. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **Apple probably won’t replace your cracked iPhone Duo anymore** — Macworld
+  - Link: https://www.macworld.com/article/3301750/apple-probably-wont-replace-your-cracked-iphone-duo-anymore.html · Published: 2026-11-30T13:43:22.000Z · Discovered: 2026-12-01T10:15:38.209Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld The iPhone Duo didn’t have the smoothest of launches, with a not insignificant group of customers experiencing screens that cracked or malfunctioned during normal usage. Apple quickly responded to the problem by pledging to swap out affected units, but stopped short of issuing an official replacement program for affected users. A month later, its policy appears to have changed, and the co
+- **Apple unveils stunning (RED) HomePod mini, AirPods Max, and more** — Macworld
+  - Link: https://www.macworld.com/article/3301839/apple-unveils-stunning-red-homepod-mini-airpods-max-and-more.html · Published: 2026-11-30T14:23:38.000Z · Discovered: 2026-12-01T10:15:38.186Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld As expected, Apple today announced a new (RED) product collection, as the company marks 20 years of partnership with the AIDS charity Product Red. It’s the first new Product Red device since the 3rd-gen iPhone SE in 2022. There are five products in the new range, though they vary substantially in how much they incorporate the charity’s distinctive color. Leading the way is a glorious crim
+- **Apple Podcasts Now Has Its Own Year-End Replay** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-podcasts-replay · Published: 2026-11-30T16:32:23.000Z · Discovered: 2026-12-01T10:15:35.936Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: launched Apple Podcasts Replay, letting users see which shows and podcast categories they spent the year listening to and watching. In its announcement , Apple explained that Replay displays each user's results on cards that fill the screen, just like it does in Apple Music . Users can share individual highlights, such as their favorite shows and categories, or an overall summary of their year. Th
+- **Apple Podcasts launches Replay 2026, its first-ever listening recap** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap · Published: 2026-11-30T16:24:10.000Z · Discovered: 2026-12-01T10:15:31.970Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Today Apple Music Replay debuted , and for the first time, Apple Podcasts has launched its own Replay feature too. Here are the details. more… ]]>
+- **iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure - The Mac Observer** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcmJxODdKSjhnR1dvbDZkVzk1OGtOamxfRmgwQ21JaXczWnRacC1rVGxTM1JaWDRwYlZOUGYxS2M2TXJyNXNiSnk4TW9vOENtbW9XUWtKX19TQkxFUFFkZjhLdnlFcEZQek9YbkxFTkxxejBWTlZSbzVXUXJIUQ?oc=5 · Published: 2026-12-01T06:00:35.000Z · Discovered: 2026-12-01T10:15:17.224Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcmJxODdKSjhnR1dvbDZkVzk1OGtOamxfRmgwQ21JaXczWnRacC1rVGxTM1JaWDRwYlZOUGYxS2M2TXJyNXNiSnk4TW9vOENtbW9XUWtKX19TQkxFUFFkZjhLdnlFcEZQek9YbkxFTkxxejBWTlZSbzVXUXJIUQ?oc=5" target="_blank">iPhone 18 Production Delayed to January, Putting Apple’s 2027 Launch Schedule Under Pressure</a> <font color="#6f6f6f">The Mac Observer</font>
+- **Best Apple Black Friday deals 2026: Top deals for Cyber Monday** — Macworld
+  - Link: https://www.macworld.com/article/1375970/best-apple-black-friday-deals-2026-cyber-monday.html · Published: 2026-11-30T13:56:39.000Z · Discovered: 2026-12-01T10:15:38.197Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld 10 Best Black Friday Apple deals available now These are our top discounts on the Apple products we recommend for the U.K. and U.S.: Today’s best Apple deals: U.S. AirPods Pro 3 : $179 ($70 off at Walmart, MSRP $249) AirPods Max 2 : $399 ($150 off at Amazon, MSRP $549) MacBook Neo (256GB, 8GB RAM) : $599 ($100 off at Amazon, MSRP $699) MacBook Air (13-inch, M5, 1TB, 10-core) : $1,199 ($40
+- **Today’s your last chance to grab the Apple Watch SE 3 for $179** — Macworld
+  - Link: https://www.macworld.com/article/3302048/todays-your-last-chance-to-grab-the-apple-watch-se-3-for-179.html · Published: 2026-11-30T18:09:10.000Z · Discovered: 2026-12-01T10:15:38.125Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple Watch SE 3 View Deal Black Friday may have come and gone, but it’s time for Cyber Monday, which means you can still get the Apple Watch SE 3 for $179 at Amazon . That’s $70 (28 percent) off its MSRP and a fabulous chance to grab an Apple smartwatch for a good price. Now available for its very best price ever, the Apple Watch SE 3 is going to make it easy to check your notifications 
+- **M4 iPad Air Drops to Best Ever Post-Hike Prices for Cyber Monday** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/m4-ipad-air-drops-cyber-monday · Published: 2026-11-30T13:48:27.000Z · Discovered: 2026-12-01T10:15:36.162Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: &#36;599.00 for the 11-inch 128GB Wi-Fi iPad Air, down from &#36;749.00, which is &#36;50 cheaper than the deal we saw on Black Friday. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running. These are the best prices we've seen in the wake of Apple's summer price hikes, and
+- **Apple Watch Ultra 4 Cyber Monday Deal Takes &#36;150 Off Select Models** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-watch-ultra-4-cyber-monday · Published: 2026-11-30T14:34:02.000Z · Discovered: 2026-12-01T10:15:36.069Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: &#36;649.00 in a few colors, down from &#36;799.00. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running. Colors available at this price include the Black with Burgundy Alpine Loop (Small) , Black with Burgundy Trail Loop (S/M) , Natural with Desert Alpine Loop (Small) , a
+- **Last Chance Holiday Streaming Deals: Apple TV and Disney+/Hulu Offers End Today** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/last-chance-streaming-deals · Published: 2026-11-30T16:09:31.000Z · Discovered: 2026-12-01T10:15:35.986Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: big discounts on Apple TV and the Disney+/Hulu bundle . Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running. Apple TV Apple is offering an Apple TV promotion for new and qualified returning subscribers for Black Friday/Cyber Monday this year. Eligible customers can get si
+- **Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals · Published: 2026-11-30T13:53:13.000Z · Discovered: 2026-12-01T10:15:32.136Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The main event Cyber Monday sales are now live with millions of price drops at the ready over at Amazon and elsewhere. While the $100 price drop on AirPods Pro 3 is going in and out stock now, we do have a solid $150 off the latest AirPods Max 2 , all-time lows across the Apple Watch Series 12 lineup at $100 off , and best prices ever on the Black Titanium Apple Watch Ultra 4 at $150 off . Those d
+- **Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more · Published: 2026-11-30T15:59:13.000Z · Discovered: 2026-12-01T10:15:31.990Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The official 2026 Amazon Cyber Monday main event is now live and loaded with brilliant Apple deals, from the crazy $400 price drops on M5 MacBook Air right through to MacBook Neo at $599 ($100 off), we are also tracking the best prices of the year on AirPods Pro 3 at $100 off and AirPods Max 2 at $150 off . Stock is a little bit touch and go right now on AirPods Pro 3, but you’ll want to get in th
+- **Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods · Published: 2026-11-30T17:52:43.000Z · Discovered: 2026-12-01T10:15:31.927Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: We have moved into the final 24 hours of the biggest deal season of the year with Amazon’s massive Cyber Monday sale now in full swing. Alongside the all-time low on Apple Watch Series 12 at $100 off , we now have the best prices ever on the Black Titanium Apple Watch Ultra 4 at $150 off , and an all-time low on at $150 off on the latest AirPods Max 2 . Perhaps the best deal of all delivers M5 Mac
+- **Our 10+ favorite Cyber Monday deals that might not be this low again** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/our-10-favorite-cyber-monday-deals-that-might-not-be-this-low-again · Published: 2026-11-30T21:17:05.000Z · Discovered: 2026-12-01T10:15:31.770Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Amazon’s 2026 Cyber Monday sale will be gone before you know it, so we are touching base this afternoon to highlight 10 of the best Apple deals and accessories you can still score right now. From M5 MacBook Air at $400 off and MacBook Neo at $100 off to AirPods Max 2 at $150 off and the lowest price ever on the latest Apple Watch releases ( Series 12 $100 off and Ultra 4 $150 off) , there’s no tel
+- **Apple iPhone 17 gets flat 11% discount on Flipkart; additional bank offers and exchange brings it down to... - Moneycontrol.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDJtbFRDNlBvREdUWUdqcVBTbFBqSGpGVDZfV0VNdXRnU0FvSE5zaUowS3RNUXJ4bHpqY29OXzh3U2FKLXZzZ0hhRWd6ZUQ4WWZBTGhieHdxbEg2UThfLTQwazBERnJRMmtQTlVtUjUtU2lVSTlPYXN1RmxXUE1fU2k5bHh1SWtqQnR6OU1CY0xlRC14OHEzc0RZWGhIaFVDWThRWTk0S2VOUDVacTlJaW93Qm1RMnN6cXk5aldIaEZ5ZjlKNXM0SEktRE9hYmFTNnM0cmFVTm9VYzJnNVdXME5OWEktOC1TOGxQWEtJaDNIanhrSElhaWY1a2JLbUdEX0I5RkVn0gGLAkFVX3lxTE9DQWI2N21fbUNtUGhUVGFqbUNQYnBkTENtcThiVjZJZ1p0cWNjT0dXQ1lId0VmTC1ud2R5YmQyS296ZjRXc3FHVi1Od08zMDAtYkFnYUZ6eF8zYjRsSWpCQW1EUVZhRjR0WjlQMi1OREptNGhnQlFYbXl2SDBvY21kVXpwbHRLd1cxTGthYndGb29EXy03bS0ya01BNkYzTGwyYzBMWlUtb1FKcFI5RWhsTnoybEpRSFNHZXNpNVM3em1FTTVMdWx2RzRTZTRMMkdEZXFBNkQ2M0tyZVFnekVwZzFOSzloMWtjeUk3N0dKWVdvLU96LWNOSFlDeGVIeUdKUVJfUU1FRDJjTQ?oc=5 · Published: 2026-12-01T05:00:33.000Z · Discovered: 2026-12-01T10:15:15.873Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxPbDJtbFRDNlBvREdUWUdqcVBTbFBqSGpGVDZfV0VNdXRnU0FvSE5zaUowS3RNUXJ4bHpqY29OXzh3U2FKLXZzZ0hhRWd6ZUQ4WWZBTGhieHdxbEg2UThfLTQwazBERnJRMmtQTlVtUjUtU2lVSTlPYXN1RmxXUE1fU2k5bHh1SWtqQnR6OU1CY0xlRC14OHEzc0RZWGhIaFVDWThRWTk0S2VOUDVacTlJaW93Qm1RMnN6cXk5aldIaEZ5ZjlKNXM0SEktRE9hYmFTNnM0cmFVTm9VYzJnNVdXME5OWEktOC1TOGxQWEtJaDNIanhrSElhaWY1a2JLbUdEX0I5Rk
+- **HomePod Mini 2 Supports Siri AI With Latest Betas** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai · Published: 2026-11-30T22:24:54.000Z · Discovered: 2026-12-01T10:15:35.716Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Siri AI support to the HomePod mini 2 with the third HomePod Software 27.3 and iOS 27.3 betas. After upgrading to the new software, users will see an option to turn on the &zwnj;Siri&zwnj; AI beta in the Home app. When the &zwnj;HomePod mini 2&zwnj; was introduced, Apple said &zwnj;Siri&zwnj; AI support would be added in a future software update. The &zwnj;HomePod mini 2&zwnj; only has 2GB of RAM 
+- **If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update · Published: 2026-12-01T02:46:27.000Z · Discovered: 2026-12-01T10:15:31.513Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below. Google Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime. mor
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/black-friday-streaming-deals-deliver-disney-plus-hulu-for-499mo · Published: 2026-11-27T18:40:05.000Z · Discovered: 2026-12-01T10:15:40.400Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Black Friday streaming deals have expanded to include a year of Disney+ and Hulu for $4.99 per month, with new discounts on HBO Max and Peacock joining existing Apple TV savings. Black Friday streaming deals Disney+, Hulu, HBO Max, and Peacock have introduced discounts since our November 20 streaming roundup . Combining the new Disney+ and Hulu bundle with HBO Max's Black Friday promotion brings t
+- **Apple&#039;s New (RED) Products Available for Pickup a Day Early** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/red-products-available-for-pickup-early · Published: 2026-11-30T14:10:44.000Z · Discovered: 2026-12-01T10:15:36.130Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple's new (RED) collection is already available for same-day pickup at select Apple Stores, despite the company announcing that in-store availability would begin Tuesday, December 1. The HomePod mini 2 , AirPods Pro 3 with Wrist Strap, AirPods Max 2 , AirTag with FineWoven Key Ring, and Apple Watch Series 12 with Sport Band are all available early. For example, Apple's online store lists the &#3
+- **Best Apple Black Friday deals: AirPods, MacBook, Apple Watch, AirTag 2, more [Updated]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/best-apple-black-friday-thanksgiving-deals · Published: 2026-11-27T08:05:00.000Z · Discovered: 2026-12-01T10:15:33.056Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Amazon has now launched its massive Thanksgiving Black Friday sale and the deals are seriously wild on Apple gear. Not only do we have AirPods Pro 3 at $100 off the list price, but you can now score M5 MacBook Air is at a insane $400 off the list price, MacBook Neo is $100 off , the brand M6 MacBook Pro is $250 off , and the M5 Pro MacBook Pro is up to $500 off . On top of that, we still have Appl
+- **Apple launches Black Friday Shopping Event: Here&#8217;s how much you can save** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/apple-black-friday-shopping-event-deals · Published: 2026-11-27T08:10:50.000Z · Discovered: 2026-12-01T10:15:33.035Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple has officially kicked off its Black Friday Shopping Event in the United States and other countries. You can score an Apple gift card of up to $300 with an eligible product. Apple’s offer comes as Black Friday deals at Amazon continue, with more lucrative cash savings than Apple’s gift card offer. You can score $100 off AirPods Pro 3 , $100 off MacBook Neo , up to $400 off MacBook Air , and m
+- **iOS 27.2 has two CarPlay improvements, here’s what’s new** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/ios-27-2-has-two-carplay-improvements-heres-whats-new · Published: 2026-11-27T15:31:52.000Z · Discovered: 2026-12-01T10:15:32.922Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 27.2 introduced new features for Messages , Apple TV , and more, including two improvements for CarPlay. Here’s what’s new for CarPlay users. more… ]]>
+- **Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/apples-new-homeview-is-exactly-the-home-product-ive-been-waiting-for · Published: 2026-11-27T16:14:17.000Z · Discovered: 2026-12-01T10:15:32.876Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple has launched several exciting new products in the last month, including iPhone Duo and the redesigned MacBook Pro. But my personal favorite new product is Apple’s HomeView . Here’s how I’ve been using it. more… ]]>
+- **Apple TV unveils major new sci-fi series that&#8217;s coming soon** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/apple-tv-unveils-major-new-sci-fi-series-thats-coming-soon · Published: 2026-11-27T19:22:45.000Z · Discovered: 2026-12-01T10:15:32.715Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple TV ( only $6.99/month for Black Friday ) is about to debut its next major sci-fi series: Neuromancer. A recent behind-the-scenes piece reveals new details on what could be the streamer’s next Severance or Pluribus-sized hit. more… ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/best-black-friday-apple-deals-deliver-up-to-800-off-macs-ipads-airpods-watch · Published: 2026-11-27T16:17:15.000Z · Discovered: 2026-12-01T10:15:40.543Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Black Friday Apple deals offer up to $800 off - Image credit: Apple Black Friday weekend is in full swing, and deep discounts on Apple hardware are at your fingertips, including price cuts on the new PROLED MacBook Pro, Apple Watch Series 12, M6 Mac mini, and more. Plus snap up deals on monitors, docks, and even streaming services. For easy price comparison across hundreds of configurations, be su
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/28/amazon-extends-its-best-black-friday-apple-deals-into-cyber-monday · Published: 2026-11-28T09:04:51.000Z · Discovered: 2026-12-01T10:15:40.365Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save up to $800 on Apple for Cyber Monday - Image credit: Apple Black Friday weekend is in full swing, and many of the deep discounts on Apple hardware are still in effect, including price cuts on the new PROLED MacBook Pro, the lowest price on record for AirPods Pro 3, and a $100 markdown on the new OLED iPad mini 8. For easy price comparison across hundreds of products, be sure to check out our 
+- **Best Mac Black Friday deals: $400 off MacBook Air, Neo $100 off, $220 off M6, PROLED, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/best-mac-black-friday-deals · Published: 2026-11-26T12:22:23.000Z · Discovered: 2026-12-01T10:15:33.309Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: We are moving into Day 6 of the massive Amazon Black Friday sale with many of the best Apple deals of the year. Alongside the wild $100 price drop on AirPods Pro 3 and the new OLED iPad mini at $100 off , we are also catching some even lower MacBook deals headlined by the new M6 Pro at $220 off (All-time low) and an insane price on the M5 MacBook Air at $400 off . Those deals join the M5 MacBook A
+- **Thanksgiving deals: M5 MacBook Air $400 off, MacBook Neo $100 off, Apple Watch Ultra 4 $150 off, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/deals-macbook-air-neo-apple-watch-ultra-4 · Published: 2026-11-26T16:29:40.000Z · Discovered: 2026-12-01T10:15:33.242Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Black Friday might have started last week, but the Amazon Thanksgiving sale is now live and it is not playing around. Alongside the banger $100 price drop on AirPods Pro 3 , the M ac deals are absolutely crazy today: $400 off M5 MacBook Air , all MacBook Neo models at $100 off starting at $599 , and the new M6 MacBook Pro is $220 off . Those offers now sit next to the best prince ever on Apple Wat
+- **PSA: AirPods Pro 3 are in stock, still $149 ($100 off)** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/airpods-pro-3-best-black-friday-price · Published: 2026-11-26T20:24:23.000Z · Discovered: 2026-12-01T10:15:33.163Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Update November 26, 2026 : AirPods Pro 3 are still in stock after selling out. They’ve dropped down to their new all-time low price of $149 . Happy Thanksgiving! Apple’s AirPods Pro 3 have now dropped even lower for Black Friday, with an incredible $100 discount to $149 shipped – their best price ever. We’re also tracking deals on Apple’s brand new OLED iPad mini , the 2026 AirPods Max 2 down agai
+- **Amazon main event Black Friday sale now live! Apple, Google, Anker, LEGO, TVs, more** — 9to5Mac
+  - Link: https://9to5toys.com/2026/11/27/amazon-official-black-friday-sale-live-2026 · Published: 2026-11-27T08:02:08.000Z · Discovered: 2026-12-01T10:15:33.080Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The official main event Amazon Black Friday sale is now live! Millions of deals, all-new discounts in the Today’s Big Deals section , and a fresh collection of Doorbusters now up for grabs. The wild discounts on AirPods Pro 3 at an insane $100 off , the crazy M5 MacBook Air deals at $400 off, and MacBook Neo models at $100 off starting at $599 are all still live, alongside the even lower prices on
+- **Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/apple-black-friday-deals-airpods-macbook-watch · Published: 2026-11-27T16:27:22.000Z · Discovered: 2026-12-01T10:15:32.857Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The official main event Black Friday sales are now live everywhere and the Apple deals are wild at Amazon. Alongside the brilliant deal on AirPods Pro 3 at a wild $100 off , the M5 MacBook Air offers at $400 off , and MacBook Neo models at $100 off , Amazon has also now dropped the price again on the brand new M6 MacBook Pro to deliver new all-time lows at $250 off . All of that joins the best pri
+- **Here are the best Apple Watch deals for Black Friday** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/here-are-the-best-apple-watch-deals-for-black-friday · Published: 2026-11-27T20:40:35.000Z · Discovered: 2026-12-01T10:15:32.631Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Amazon is serving up the best prices ever on the latest Apple Watch models for Black Friday 2026. As we push through the biggest sale of the year, with particularly fantastic deals live on AirPods Pro 3 at an insane $100 off and 2026 AirPods Max at $130 off , not to mention the wild $400 discount on M5 MacBook Air and the new all-time low on the just-released M6 MacBook Pro at $250 off , we are go
+- **Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/best-homekit-black-friday-deals-home-key-locks-adaptive-temperature-more · Published: 2026-11-28T15:02:18.000Z · Discovered: 2026-12-01T10:15:32.424Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: With AirPods Pro 3 still down at a wild $100 off , and the crazy $400 price drop on M5 MacBook Air , it’s time to take stock of your Apple Home rig. While you’re going to have a hard time securing the new HomeView with delivery any time soon at this point, there are loads of brilliant deals on gear to upgrade the rest of your Apple Home in the meantime. With the Black Friday deals still rolling an
+- **At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/999-macbook-air-best-value-mac-versus-neo · Published: 2026-11-30T18:39:13.000Z · Discovered: 2026-12-01T10:15:31.908Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: When the M4 Mac mini launched two years ago, I called it the best value in Mac computers. Not only because it could be had for just $599 at the time, but also because it featured upgradable storage capability for those brave enough to crack open its case. Times have most certainly changed since then, with Apple launching an M6-powered follow-up to the Mac mini featuring soldered storage, and an $8
+- **Samsung rejects Apple’s request for lower pricing which might mean more expensive iPhones - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVl2N3I2OExLX3RSM2F6cV9fNzhZX0Q5eGdZRFlEazhBalY2bDRuYXhpSWFmTzhqRmZybzFqMXhlNWFDMDdaMnVYMWdMaWZMb205STByd0MxMkdxX1hrOFBBOU1OSTdNMHdGd1UwLTJlTTV5ZTRPcVRkQktCWUpVcy1kbjQ4QzlDU2pIRmdyS09EVlBJYTFkUE9XTWVoNVV5Y3JCR1FCU1dEbnR2S2VmdDVwMC1qMTlKX1hKNGMyQXQ?oc=5 · Published: 2026-11-29T14:51:32.000Z · Discovered: 2026-12-01T10:15:16.931Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdVl2N3I2OExLX3RSM2F6cV9fNzhZX0Q5eGdZRFlEazhBalY2bDRuYXhpSWFmTzhqRmZybzFqMXhlNWFDMDdaMnVYMWdMaWZMb205STByd0MxMkdxX1hrOFBBOU1OSTdNMHdGd1UwLTJlTTV5ZTRPcVRkQktCWUpVcy1kbjQ4QzlDU2pIRmdyS09EVlBJYTFkUE9XTWVoNVV5Y3JCR1FCU1dEbnR2S2VmdDVwMC1qMTlKX1hKNGMyQXQ?oc=5" target="_blank">Samsung rejects Apple’s request for lower pricing which might mean m
+- **Cyber Monday iPhone deals: don't miss record-low iPhone 17 Pro prices still live — plus get a free iPad & Apple Watch with the iPhone 18 Pro and iPhone Duo - TechRadar** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmp5bG4xOW92bTZ6MWpmUTlYWmUxM2RrOTc2bjJaT2ZSOHJWWUdhRWFvNkV4WWtsRTBPbXZxWVpsSlFxZ0Q1cFdvOWdwS1N2TVRRTUpHTmlVb09zSnA5OTgtOEZDeXpjYWoyaTNPblpDZzBoR1ZadG5NM3pyNGh5QUM4MlhTWjU1dVE?oc=5 · Published: 2026-11-30T09:38:55.000Z · Discovered: 2026-12-01T10:15:16.384Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmp5bG4xOW92bTZ6MWpmUTlYWmUxM2RrOTc2bjJaT2ZSOHJWWUdhRWFvNkV4WWtsRTBPbXZxWVpsSlFxZ0Q1cFdvOWdwS1N2TVRRTUpHTmlVb09zSnA5OTgtOEZDeXpjYWoyaTNPblpDZzBoR1ZadG5NM3pyNGh5QUM4MlhTWjU1dVE?oc=5" target="_blank">Cyber Monday iPhone deals: don't miss record-low iPhone 17 Pro prices still live — plus get a free iPad & Apple Watch with the iPhone 18 Pro
+- **20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products - Apple** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2NjZGthd1l0Z2RjanRSRVVGRmNTTGg3T2FYNkp3ZTdEa0w2WmVwc1JfdlJBZkFhS01vYTVOSVFnZVpPakNUWDJ5TWljYllqV0xLcHpXU1E4Z25pbDVlTnJjX2ZMSlhFOUJaWjhCVWVhaWttRkxCd1ZDM1BaMnFKeUdZYkxQV2RnRy13ZVZ2U0ctQQ?oc=5 · Published: 2026-11-30T23:47:06.000Z · Discovered: 2026-12-01T10:15:15.785Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2NjZGthd1l0Z2RjanRSRVVGRmNTTGg3T2FYNkp3ZTdEa0w2WmVwc1JfdlJBZkFhS01vYTVOSVFnZVpPakNUWDJ5TWljYllqV0xLcHpXU1E4Z25pbDVlTnJjX2ZMSlhFOUJaWjhCVWVhaWttRkxCd1ZDM1BaMnFKeUdZYkxQV2RnRy13ZVZ2U0ctQQ?oc=5" target="_blank">20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products</a> <font color="#6f6f6f">Apple</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/cyber-monday-deals-drop-apples-m5-macbook-air-to-999-save-up-to-400 · Published: 2026-11-30T13:51:55.000Z · Discovered: 2026-12-01T10:15:40.164Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save up to $400 on Apple's M5 MacBook Air for Cyber Monday - Image credit: Apple Amazon has extended its $300 discount on the 13-inch MacBook Air through Cyber Monday, bringing the price of Apple's M5 laptop down to just $999. Buy M5 MacBook Air for $999 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/apple-watch-ultra-4-hits-record-low-649-with-cyber-monday-deal · Published: 2026-11-30T15:46:50.000Z · Discovered: 2026-12-01T10:15:40.128Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Watch Ultra 4 The discount beats Amazon's previous record-low price of $649.99, which we covered on Thanksgiving . The 19% savings come less than three months after the smartwatch's September release. Amazon's $649 offer applies to the 49mm black titanium model with a small Burgundy Alpine Loop. It's in stock and sold and shipped directly by Amazon, while the medium band configuration costs 
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/apples-1tb-m5-13-inch-macbook-air-is-400-off-for-cyber-monday-now-1199 · Published: 2026-11-30T16:05:57.000Z · Discovered: 2026-12-01T10:15:40.115Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save $400 on a 13-inch MacBook Air today This is your chance to pick up an upgraded M5 MacBook Air with more storage than the base model for a price that's less than the base model usually costs. But if you do just want the cheapest MacBook Air you can get, the whole lineup is also on sale right now. Buy 1TB MacBook Air for $1,199 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2 · Published: 2026-11-30T17:48:19.000Z · Discovered: 2026-12-01T10:15:40.013Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Beats 360 are just $249 for Cyber Monday This limited-time $249 Beats 360 Cyber Monday deal makes them a compelling alternative to AirPods Max 2, despite Apple's over-ear headphones also benefiting from their own Cyber Monday deal. They're also down to their lowest price yet . Buy Beats 360 for $249 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **The M5 MacBook Air fell under $1,000 for the first time in forever** — Macworld
+  - Link: https://www.macworld.com/article/3300447/the-m5-macbook-air-fell-under-1000-for-the-first-time-in-forever.html · Published: 2026-11-30T12:44:30.000Z · Discovered: 2026-12-01T10:15:38.260Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple MacBook Air M5, 13-inch View Deal When Apple raised the price of the 13-inch MacBook Air by $200 back in June, we thought the days of getting one for under $1,000 were over. So consider us pleasantly surprised by this Black Friday deal: Amazon is selling the M5 MacBook Air with 512GB of storage for just $999 , an impressive savings of $300 and the best price we’ve seen in forever. T
+- **Apple partners with news organizations to boost Siri AI** — Macworld
+  - Link: https://www.macworld.com/article/3302387/apple-partners-with-news-organizations-to-boost-siri-ai.html · Published: 2026-12-01T00:24:46.000Z · Discovered: 2026-12-01T10:15:38.088Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple has announced a new news partnership program for Siri AI. The company is partnering with a couple dozen news organizations to start. Siri AI will get access to current real-time reporting as well as past news archives from the organizations, and will use that information when answering queries from users. The news organizations get paid, instead of the typical practice of AI agents 
+- **Best Cyber Monday Accessory Discounts From Amazon, Anker, Sonos, and More** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/best-cyber-monday-accessory-deals · Published: 2026-11-30T16:52:16.000Z · Discovered: 2026-12-01T10:15:35.909Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: all the Apple Cyber Monday deals available now covers every Apple device on sale right now. In this article, we're focusing on accessories for smartphones and computers, as well as a few extras like video games and more. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running
+- **PSA: Apple&#8217;s Black Friday Shopping Event ends tonight** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/psa-apples-black-friday-shopping-event-ends-tonight · Published: 2026-11-30T15:32:52.000Z · Discovered: 2026-12-01T10:15:32.034Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: You have just a few more hours to take advantage of Apple’s Black Friday Event . You can score an Apple Gift Card of up to $300 when you buy an eligible Apple device. The event kicked off on Friday, and it wraps up tonight at 11:59 p.m. PT. Apple’s promo, of course, comes as the Apple deals with cash discounts continue on Amazon. M5 MacBook Air Up to $400 off Apple Studio Display $1,399 (Reg. $1,5
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/m6-mac-mini-black-friday-deals-offer-up-to-170-in-online-savings · Published: 2026-11-27T15:01:44.000Z · Discovered: 2026-12-01T10:15:40.492Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Mac mini M6 Apple released the M6 Mac mini to the public in late September. This makes any Black Friday deal on the model very special indeed, due to being so soon after launch. There are two deals of note for the standard model ( MHQK4LL/A ) this Black Friday, taking a chunk off the pint-sized model's price. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/black-friday-iphone-deals-go-beyond-1200-off-with-free-apple-gear · Published: 2026-11-27T18:27:44.000Z · Discovered: 2026-12-01T10:15:40.419Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Black Friday iPhone deals All three carriers are offering ways to get the iPhone 18 Pro without monthly device payments. Promotions also extend to the iPhone 18 Pro Max, Apple's foldable iPhone Duo, and older models. Carriers have been competing for customers since the iPhone 18 Pro launched, when we first covered carrier discounts reaching $1,200. Black Friday brings additional switching incentiv
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/28/productred-homepod-mini-leaks-onto-store-shelves-early · Published: 2026-11-28T12:58:50.000Z · Discovered: 2026-12-01T10:15:40.353Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: HomePod mini 2 on shelves before any official announcement. An early Product(Red) HomePod mini 2 sighting - Image credit: Mark Gurman/X Apple is bringing back Product(Red) after a two-year hiatus, and is expected to bring out a bunch of items using the color. But while Apple hasn't officially confirmed any product launches, it seems one has managed to slip onto store shelves early. Shared by Bloom
+- **Apple Pay Supporting the Fight Against AIDS This Week** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-pay-global-fund-donations · Published: 2026-11-30T15:09:48.000Z · Discovered: 2026-12-01T10:15:36.041Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: the Global Fund to Fight AIDS, Tuberculosis and Malaria for every purchase made using Apple Pay on Apple.com, through the Apple Store app, or at an Apple Store in the U.S. and many other countries from today through December 4. Apple's donation this year will be capped at &#36;3 million. The Global Fund is a public-private partnership that aims to combat diseases such as HIV/AIDS, tuberculosis, an
+- **iPhone Duo Diary: Pros &#038; cons in early real-life use** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use · Published: 2026-11-27T17:00:00.000Z · Discovered: 2026-12-01T10:15:32.809Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: I said back at the launch that I was experiencing extreme levels of technolust for the iPhone Duo despite feeling that it wasn’t the best match for me. A hands-on session of around half an hour in an Apple Store didn’t change either impression. But there’s of course no substitute for real-life usage of a device to find out how accurate my initial impressions might be, so I’m currently using the Du
+- **Three new iPhones will launch early next year, here’s what’s coming** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming · Published: 2026-11-27T17:57:23.000Z · Discovered: 2026-12-01T10:15:32.789Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple recently launched the iPhone 18 Pro and iPhone Duo, but three more new iPhone models will reportedly arrive in early 2027. Here’s what’s coming. more… ]]>
+- **Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement · Published: 2026-11-28T03:07:04.000Z · Discovered: 2026-12-01T10:15:32.509Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Earlier this week, Bloomberg reported that Apple was gearing up to launch Product(RED) versions of select products, including the HomePod mini 2. However, a retail store may have inadvertently put the new model on display ahead of its official announcement. Here are the details. more… ]]>
+- **Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more · Published: 2026-11-30T23:18:00.000Z · Discovered: 2026-12-01T10:15:31.604Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Update November 30, 2026 : Amazon has now delivering a rare all-time low on the new Black Apple Watch Ultra 4 with the all-new Translucent Black Ocean Band at $150 off . The 2026 main event Amazon Cyber Monday sale is now in full swing, and with just 24 hours left on the biggest deal event of the year, we are taking a closer look at the all-time low Apple Watch deals . Not only do we have Apple Wa
+- **Apple’s Growth Machine Is Slowing. High Prices Might Not Save It. - WSJ** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXg1T0wzZEdfLVgtQjFMTXdtM3ctMGZDM3kta2tabVczRUZkNU5KMUdJTTk4SkliaGhnSzllNllMaWt5ZG0xUC01WjdyTmR2UEFlNkg2QVlTNXlEalI0YmV5dVFycUtnbGdNcDh4RzNNSkg3VmdESlM4MmVrQkNmR0JSa2lfblk3MGlQenktcUtvSnVhTlB3TGxLNElBcnZ5V1E?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.990Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXg1T0wzZEdfLVgtQjFMTXdtM3ctMGZDM3kta2tabVczRUZkNU5KMUdJTTk4SkliaGhnSzllNllMaWt5ZG0xUC01WjdyTmR2UEFlNkg2QVlTNXlEalI0YmV5dVFycUtnbGdNcDh4RzNNSkg3VmdESlM4MmVrQkNmR0JSa2lfblk3MGlQenktcUtvSnVhTlB3TGxLNElBcnZ5V1E?oc=5" target="_blank">Apple’s Growth Machine Is Slowing. High Prices Might Not Save It.</a> <font color="#6f6f6f">WSJ</font>
+- **Apple shrugs off the tech sell-off – but can earnings justify the share price? - www.ig.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPTnBpeXQtUHQ5UzN4T1Q5VDQ1X2d5NmExVms2WUJ1dHd2UWFiYjF4Q09aV3Y0TkxWZ2lxVlBkNHhTR01jYnZ5S3NXWERPS0ZRTHU5d2t6ZENqLUJrT01EWDdnM1FfZUNDZGF6dXAzRDJ4TUZHOUtxSjlRYlR1X2FlenlqNWQ4LW53dzl3Zy1fYTZ3a2VvaGFYaEN4MFBVcWlqY2VjN2FvS19fdG9EM0E?oc=5 · Published: 2026-11-28T13:47:52.000Z · Discovered: 2026-12-01T10:15:45.029Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPTnBpeXQtUHQ5UzN4T1Q5VDQ1X2d5NmExVms2WUJ1dHd2UWFiYjF4Q09aV3Y0TkxWZ2lxVlBkNHhTR01jYnZ5S3NXWERPS0ZRTHU5d2t6ZENqLUJrT01EWDdnM1FfZUNDZGF6dXAzRDJ4TUZHOUtxSjlRYlR1X2FlenlqNWQ4LW53dzl3Zy1fYTZ3a2VvaGFYaEN4MFBVcWlqY2VjN2FvS19fdG9EM0E?oc=5" target="_blank">Apple shrugs off the tech sell-off – but can earnings justify the share price?</a> <font col
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/black-friday-deal-zone-slashes-15-inch-m5-macbook-air-24gb-ram-to-1399 · Published: 2026-11-27T05:08:36.000Z · Discovered: 2026-12-01T10:15:40.568Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save $300 on M5 MacBook Air 24GB during Black Friday Deal Zone - Image credit: Apple The Black Friday Deal Zone brings the price of the upgraded 15-inch MacBook Air down to $1,399 . This reflects a $300 discount off Apple's $1,699 MSRP. Buy 15" MacBook Air 24GB for $1,399 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/get-1200-off-iphone-duo-or-iphone-18-pro-during-t-mobile-black-friday-sale · Published: 2026-11-27T06:59:45.000Z · Discovered: 2026-12-01T10:15:40.530Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Get $1,200 off iPhone Duo or iPhone 18 Pro on T-Mobile for a limited time It's the start of the holiday season and that means big-time deals and discounts, especially around Black Friday. T-Mobile will provide Apple's latest iPhone 18 Pro on them with any-condition trade-in or $1,200 off iPhone Duo with $0 out of pocket. Get T-Mobile Black Friday deals Continue Reading on AppleInsider ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/best-airpods-black-friday-deals-deliver-149-airpods-pro-3 · Published: 2026-11-27T13:49:52.000Z · Discovered: 2026-12-01T10:15:40.504Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save $100 on AirPods Pro 3 for Black Friday. A standout deal this Black Friday is Amazon's $100 markdown on AirPods Pro 3, which are now on sale for $149. This is the lowest price we've seen on the premium earbuds, which offer spatial audio, USB-C charging, and active noise cancellation. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/best-black-friday-macbook-pro-deals-start-at-1749-with-up-to-500-off · Published: 2026-11-27T20:09:59.000Z · Discovered: 2026-12-01T10:15:40.467Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: MacBook Pro deals start at $1,749 at Amazon, with savings of up to $800 across Apple's laptop lineup, including the redesigned PROLED touchscreen models. Save up to $800 with Black Friday MacBook Pro deals. Amazon has knocked another $30 off the starting price of the 14-inch M6 MacBook Pro compared to the November 24 deals. Shoppers can save considerably more on M5 Pro and M5 Max configurations, p
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/best-black-friday-apple-watch-deals-start-at-179-with-up-to-250-off · Published: 2026-11-27T21:51:35.000Z · Discovered: 2026-12-01T10:15:40.376Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Watch deals bring the Apple Watch SE 3 down to $179, the Series 12 to $299, and the previous-generation Ultra 3 to $549, with savings of up to $250. Apple Watch Series 12 Amazon has discounted Apple's current smartwatch lineup for Black Friday, including several titanium and ceramic configurations. Best Buy has joined the price cuts with a $250 discount on the Apple Watch Ultra 3, making it 
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/29/cyber-monday-macbook-pro-deals-start-at-1749-save-up-to-800 · Published: 2026-11-29T16:24:53.000Z · Discovered: 2026-12-01T10:15:40.293Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save up to $800 with MacBook Pro Cyber Monday deals. The holiday price war has driven the price of Apple's November MacBook Pro releases even lower, with Amazon and B&H both offering a $250 discount on the 14-inch M6 MacBook Pro. That's another $30 in savings compared to the deal we covered on Thanksgiving. Get MacBook Pro deals Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/29/airpods-max-2-plunge-to-best-399-price-with-150-cyber-monday-discount · Published: 2026-11-29T16:53:04.000Z · Discovered: 2026-12-01T10:15:40.281Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Grab AirPods Max 2 at the lowest price ever for Cyber Monday - Image credit: Apple You can pick up AirPods Max 2 at a $150 discount at Amazon, which matches the lowest price on record for the 2026 release. Buy AirPods Max 2 for $399 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday · Published: 2026-11-30T05:15:45.000Z · Discovered: 2026-12-01T10:15:40.256Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: MacBook Pro M6 is now on sale If there's a better time to buy the 14-inch MacBook Pro, we don't know when that is. Only announced in October 2026, the M6-powered 14-inch MacBook Pro is the ideal mix of performance and portability, now also at a great price. Buy M6 14" MBP 16GB/1TB for $1,599 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/cyber-monday-apple-watch-deals-start-at-just-179 · Published: 2026-11-30T06:49:26.000Z · Discovered: 2026-12-01T10:15:40.243Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Grab Apple Watch Cyber Monday deals from $179. Apple Watch deals are plentiful this Cyber Monday, with prices as low as $179 and markdowns of up to $250 off. Apple Watches make a great holiday gift, and even the current Series 12 is on sale. We've rounded up the best deals broken down by series below. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday · Published: 2026-11-30T04:50:21.000Z · Discovered: 2026-12-01T10:15:40.189Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save $100 on Apple's MacBook Neo for Cyber Monday. With the $100 discount ending on Cyber Monday, now is the time to pick up Apple's 256GB MacBook Neo for $599 at Amazon. All four colors are eligible for the reduced price, but inventory is extremely limited. Buy 256GB MacBook Neo for $599 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **iOS 27.3 beta 3 is out now as the wide release grows near** — Macworld
+  - Link: https://www.macworld.com/article/3270011/ios-27-3-beta-is-out-now-heres-what-could-be-coming-to-your-iphone-soon.html · Published: 2026-11-30T21:53:56.000Z · Discovered: 2026-12-01T10:15:38.100Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple has begun beta testing for iOS and iPadOS 27.3, along with the 27.3 versions of all its other operating systems. This release should bring early Apple Intelligence features to China, as well as the Audio Intelligence features of Apple Watch Series 12 and Ultra 4, the redesigned Health app, and new Siri AI features within apps. We expect the final public release will take place somet
+- **PSA: Don&#039;t Update Google Authenticator on iOS 27 Right Now** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27 · Published: 2026-12-01T02:06:50.000Z · Discovered: 2026-12-01T10:15:35.633Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Multiple people on Google's support forums say that Google Authenticator 5.2.2 crashes on iOS 27 , iOS 27.2, iOS 27.2.1, and the iOS 27.3 beta. Users are unable to access two-factor authentication codes for logins because the app doesn't launch. Complaints about the update started rolling in earlier today, and Google hasn't addressed the issue so far. iPads running a version of iPadOS 27 do not ap
+- **AirPods Pro 3 one year later: Still the best, and getting even better** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later · Published: 2026-11-27T15:55:08.000Z · Discovered: 2026-12-01T10:15:32.895Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: It’s been just over a year since Apple released AirPods Pro 3, and I can confidently say I’ve worn them every day since. After a year of heavy use, I’m even more convinced that AirPods Pro 3 are the best money you can spend on Apple gear (especially at current sale pricing). Buy AirPods Pro 3: $149 (Reg. $249) more… ]]>
+- **Apple TV comedy from Ted Lasso creator hailed as &#8216;TV&#8217;s funniest show&#8217; in return** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return · Published: 2026-11-30T18:52:27.000Z · Discovered: 2026-12-01T10:15:31.889Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple TV ( now only $6.99 for Cyber Monday ) debuts a new season of Bad Monkey this week from the co-creator of Ted Lasso and Shrinking, and critics call it a “must-see.” Here a roundup of the first reviews for Bad Monkey season 2. more… ]]>
+- **Aptronix Launches ‘The No Regret Deal’ on iPhone 17: India’s First 10-Device Exchange, Assured Buyback and iPhone 17 from inr 38,900 - ANI News** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMimAJBVV95cUxNY050QWdtMGt1a2YzbDBRMGJDZ21hSTFmWDJvLURfeVB3M1JfdERWUWg0MXAtYlFrbkFQQkxpUDU0QktOYnB2d1BscFFZcGdERDBtSVl6aW9BeW15QUZxN2VuR0Rrc3VQWWxTcl9TbGN6MkJUNWdGdHJHazBJVUFXOG5ZejlxTEpDWkhTRWpIQnFiZ3dOTGkzSHdQV2VaYktsakZJUER4cm1Dc3BBQmsya3ZrV3p6ekVfa2E5ZzBGTWd4ZzFKaDZuelYwT0dyLWFNdnlKZG4xTjBudkRlalBRcTc1UnMxbjV2ZnhQeDdCN2R4czl4YUtENUpkRUoyc1dPTm5lOTJzd2t2bVdFTWdfSElyaU9QNm1n?oc=5 · Published: 2026-11-30T12:16:00.000Z · Discovered: 2026-12-01T10:15:16.469Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimAJBVV95cUxNY050QWdtMGt1a2YzbDBRMGJDZ21hSTFmWDJvLURfeVB3M1JfdERWUWg0MXAtYlFrbkFQQkxpUDU0QktOYnB2d1BscFFZcGdERDBtSVl6aW9BeW15QUZxN2VuR0Rrc3VQWWxTcl9TbGN6MkJUNWdGdHJHazBJVUFXOG5ZejlxTEpDWkhTRWpIQnFiZ3dOTGkzSHdQV2VaYktsakZJUER4cm1Dc3BBQmsya3ZrV3p6ekVfa2E5ZzBGTWd4ZzFKaDZuelYwT0dyLWFNdnlKZG4xTjBudkRlalBRcTc1UnMxbjV2ZnhQeDdCN2R4czl4YUtENUpkRUoyc1dPTm5lOT
+- **Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving · Published: 2026-11-30T23:20:11.000Z · Discovered: 2026-12-01T10:15:31.591Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple is escalating its legal battle against OpenAI, filing a proposed amended complaint on Monday. In the filing, Apple alleges that Tang Tan, OpenAI’s hardware chief, used Migration Assistant to copy tens of thousands of confidential files and his entire Apple work email account to a personal MacBook Air shortly before he left the company in 2024. Apple says court-ordered discovery helped its fo
+- **Cyber Monday phone deals: 40 last-minute discounts on iPhones, Samsung Galaxy phones, Google Pixels, and more - TechRadar** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxQSU94SE94dlktNVJjd3hEekZ6aGgxTDIwSzFZQzZMSGJpQ2wyQlBnVExYRUZ4OHVuNTlRZVBWSkhNdEM2NjZWX3ZJNE10UmJxSjhhWmtfNDBxeHFsRUh6TXpoV2xxejZJbFh3RHd2U3JGR3g5SDI4Qi1QUUw4UmdXSEk2SQ?oc=5 · Published: 2026-11-30T19:18:03.000Z · Discovered: 2026-12-01T10:15:17.036Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQSU94SE94dlktNVJjd3hEekZ6aGgxTDIwSzFZQzZMSGJpQ2wyQlBnVExYRUZ4OHVuNTlRZVBWSkhNdEM2NjZWX3ZJNE10UmJxSjhhWmtfNDBxeHFsRUh6TXpoV2xxejZJbFh3RHd2U3JGR3g5SDI4Qi1QUUw4UmdXSEk2SQ?oc=5" target="_blank">Cyber Monday phone deals: 40 last-minute discounts on iPhones, Samsung Galaxy phones, Google Pixels, and more</a> <font color="#6f6f6f">TechRadar</fo
+- **Future iPhone Prices Might Get Even Higher Thanks To Samsung - BGR** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE9WUEZRU2RhSXBpTHRWMjQyM0FqOGRFYksxUGJlM2U5LW1zQXlmLXJpVFlWU2s4MzNIVF8xeWNKZkpvS3lNZkcwaHNXQ2xWTnE3dC1xZ3dMaTJ0LVU4aWNqRmE1d0RMZ1dYRWdFaHF6aHphakhTU080OA?oc=5 · Published: 2026-11-30T23:17:00.000Z · Discovered: 2026-12-01T10:15:16.916Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9WUEZRU2RhSXBpTHRWMjQyM0FqOGRFYksxUGJlM2U5LW1zQXlmLXJpVFlWU2s4MzNIVF8xeWNKZkpvS3lNZkcwaHNXQ2xWTnE3dC1xZ3dMaTJ0LVU4aWNqRmE1d0RMZ1dYRWdFaHF6aHphakhTU080OA?oc=5" target="_blank">Future iPhone Prices Might Get Even Higher Thanks To Samsung</a> <font color="#6f6f6f">BGR</font>
+- **UK may ban smart glasses as worldwide backlash continues ahead of Apple&#8217;s launch** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch · Published: 2026-11-30T12:54:34.000Z · Discovered: 2026-12-01T10:15:32.187Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The UK government is considering calls to ban the use of smart glasses with cameras like Meta Ray-Ban after growing concern about abuse of the ability to film people without their knowledge. A growing number of organizations around the world have already banned the use of the devices, but it’s unclear whether next year’s Apple Glasses would be affected … more… ]]>
+- **iOS 27.3&#8217;s powerful recap feature is getting more upgrades soon, per leak** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak · Published: 2026-11-30T15:16:19.000Z · Discovered: 2026-12-01T10:15:32.054Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 27.3 and watchOS 27.3 introduce a powerful new AI feature on compatible hardware: Siri Recap. And leaker pdfu has discovered Apple’s plans to expand and upgrade recaps with suggested actions. more… ]]>
+- **iOS 27.3 adds two-factor authentication redesign, here&#8217;s what&#8217;s new** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new · Published: 2026-11-30T16:40:53.000Z · Discovered: 2026-12-01T10:15:31.948Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 27.3 is currently in beta and launches to all users very soon . Alongside its many new features , iOS 27.3 will introduce a redesign of Apple’s two-factor authentication feature. more… ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft · Published: 2026-11-28T00:11:45.000Z · Discovered: 2026-12-01T10:15:40.388Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: OpenAI has countersued Apple with its own trade secret theft claims So far, the lawsuit launched by Apple against OpenAI has seen Apple take on the AI company after former Apple employees defected, taking trade secrets with them. While it has chiefly involved attacks by Apple, OpenAI has now made its own litigious move on the matter. In its countersuit, the Financial Times reports, OpenAI claims t
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/owc-thunderbolt-go-dock-for-14888-beats-amazons-cyber-monday-deal · Published: 2026-11-30T15:22:17.000Z · Discovered: 2026-12-01T10:15:40.140Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: OWC Thunderbolt Go Dock Shoppers can save 50% on the docking station's $299.99 list price by purchasing directly from OWC . The same dock costs $199.99 at Amazon . Buy Thunderbolt Go dock for $148.88 OWC's Cyber Monday price is also $31 lower than the January deal we covered earlier in 2026. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **iOS 28 to &#8216;revamp&#8217; iPhone notifications, per report** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/ios-28-to-revamp-iphone-notifications-per-report · Published: 2026-11-26T18:04:57.000Z · Discovered: 2026-12-01T10:15:33.223Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 28 is coming next year, and a new rumor says the update will “revamp the iPhone’s notification system.” This comes as Android has introduced features like “Notification Organizer” to help users sort notifications into different categories. 9to5Mac is sponsored by Sony : Score Sony’s INZONE noise-canceling earbuds for 38% off . These deliver immersive 360 Spatial Sound, active noise canceling, 
+- **iPhone Duo vs Samsung Galaxy Z Fold 8: Here&#8217;s what each phone does better** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better · Published: 2026-11-28T19:44:43.000Z · Discovered: 2026-12-01T10:15:32.350Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try out the Galaxy Z Fold 8 , and while I’m certainly not a fan of OneUI, there’s a lot this phone does well that’s worth appreciating. more… ]]>
+- **2026 tech gift guide for Apple users [Cyber Monday prices]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended · Published: 2026-11-30T14:00:00.000Z · Discovered: 2026-12-01T10:15:32.116Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: It’s Cyber Monday, and I’ve updated my 2026 tech gift guide with prices checked November 30. These are products I’ve used myself and would give to the Apple users in my life. more… ]]>
+- **US Stock Futures Rise Ahead of Apple Earnings as Binance Hack, Oil Prices and Midterm Elections Take Focus: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFkbzFjTC16VjBnNUo3N2YxRU41dWtzRU56THg5dkFmWkxxaHpjb0hOWmdZWmdSODIzU2hiTjFLVXVsVXR4VUlPR3ZnUEdKRkpiRTJnV09ROEswVEJ6RDhpQ3VKNU9IRjZyT3NkZjMyM0w2UkpUemlSVmpyalRFa0dUczV6a2JBMmdreXE3QWM0T296alIw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.895Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFkbzFjTC16VjBnNUo3N2YxRU41dWtzRU56THg5dkFmWkxxaHpjb0hOWmdZWmdSODIzU2hiTjFLVXVsVXR4VUlPR3ZnUEdKRkpiRTJnV09ROEswVEJ6RDhpQ3VKNU9IRjZyT3NkZjMyM0w2UkpUemlSVmpyalRFa0dUczV6a2JBMmdreXE3QWM0T296alIw?oc=5" target="_blank">US Stock Futures Rise Ahead of Apple Earnings as Binance Hack, Oil Prices and Midterm Elections Take Focus: Dow Jones, S&P,
+- **Nasdaq 100 Forecast: NDX rebounds as oil prices fall and ahead of Apple earnings - FOREX.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzgwTmxDcm9nN3V1cTZDa3BneDU5QVlPaEpCMURaUVFIUXZvcmVPRzJfRXhROUo0N1JLdnhaamNuclVwWllBOHRVekQ4cDc3S3poeVJzZnpCOEtIMy1VS1RQVkI5dW5NVVQtS2kwblNmUDc1VkFzWkV4Nl9EVUZ5cGdhMmRwTEpQYWNEYWRMbGQ2aEFUajUyMUU5VTYyYV9reHVYSjFEYnN0YWFZY2RvclJ6SFU1a3M1VXF1WGM3cXd0VzF1?oc=5 · Published: 2026-11-23T01:55:15.000Z · Discovered: 2026-12-01T10:15:46.519Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzgwTmxDcm9nN3V1cTZDa3BneDU5QVlPaEpCMURaUVFIUXZvcmVPRzJfRXhROUo0N1JLdnhaamNuclVwWllBOHRVekQ4cDc3S3poeVJzZnpCOEtIMy1VS1RQVkI5dW5NVVQtS2kwblNmUDc1VkFzWkV4Nl9EVUZ5cGdhMmRwTEpQYWNEYWRMbGQ2aEFUajUyMUU5VTYyYV9reHVYSjFEYnN0YWFZY2RvclJ6SFU1a3M1VXF1WGM3cXd0VzF1?oc=5" target="_blank">Nasdaq 100 Forecast: NDX rebounds as oil prices fall and ahead 
+- **Apple’s Profit Grows 12% Despite Component Price Worries - The New York Times** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMTBmNE4zMjRjRWdvcmNRRGVHeFBNUVZzVFhRTmFYb2psc29rUkk0THh5S2w5X3RsVHFleFNEVG02TWpXVS1zSVNyXzRreFhQRV85eWxTZ25MSFp1elFDaThLdEk5X1BQWm44c3Fsc3pCQWs?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.855Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMTBmNE4zMjRjRWdvcmNRRGVHeFBNUVZzVFhRTmFYb2psc29rUkk0THh5S2w5X3RsVHFleFNEVG02TWpXVS1zSVNyXzRreFhQRV85eWxTZ25MSFp1elFDaThLdEk5X1BQWm44c3Fsc3pCQWs?oc=5" target="_blank">Apple’s Profit Grows 12% Despite Component Price Worries</a> <font color="#6f6f6f">The New York Times</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/siri-ai-will-answer-news-queries-after-apple-strikes-deal-with-bbc-cnn-and-more · Published: 2026-11-30T14:27:08.000Z · Discovered: 2026-12-01T10:15:40.153Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Siri AI provides accurate, up to date news in its responses. Siri AI will get better up-to-date news You may never have asked Siri AI about the news, but Apple has long provided bulletins through the HomePod , and of course has the Apple News+ service. Now Apple has announced deals with more than 20 national or international news providers, plus at least half a dozen local US newspapers. "These pa
+- **** — AppleInsider
+  - Link: https://appleinsider.com/inside/apple-music/tips/how-to-get-apples-revamped-2026-apple-music-replay · Published: 2026-11-30T16:58:43.000Z · Discovered: 2026-12-01T10:15:40.075Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Music Replay '26, showing your musical tastes and milestones throughout the year, and it's a little different this year. Here's how to see it. Apple Music's Replay '26 is available now on iPhones, iPads, the Mac, and online. As sure as Christmas music is already playing in malls, so Apple Music has released its summary of your year's listening to music. It's been doing this annually since 20
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/siri-ai-now-in-beta-on-homepod-mini-2-apple-clarifies-iphone-duo-face-unlocks · Published: 2026-11-30T23:44:51.000Z · Discovered: 2026-12-01T10:15:39.932Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: HomePod mini 2, as long as they have a paired iPhone or iPad with Apple Intelligence support. Siri AI is now available on the HomePod mini 2. Mere hours after giving its smallest smart speaker a new Product(Red) color option , Apple gave the HomePod mini 2 a massive cognitive boost with Siri AI. Apple's virtual assistant can answer questions, understand natural language, and control your Apple Hom
+- **Best AirPlay speakers for iPhones and Apple Music** — Macworld
+  - Link: https://www.macworld.com/article/668858/best-airplay-speakers.html · Published: 2026-11-30T11:34:52.000Z · Discovered: 2026-12-01T10:15:38.343Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple’s HomePod and HomePod mini are obvious choices for Apple users, but there are plenty of alternatives that work with your iPhone, iPad, Mac and Apple TV. Whether you want a compact kitchen speaker, a multi-room setup or a stereo system for music and TV, you could find features and value that better suit your needs. AirPlay makes it easy to stream audio from your iPhone, iPad or Mac t
+- **Best over-ear headphones 2026: AirPods Max 2 and alternatives** — Macworld
+  - Link: https://www.macworld.com/article/201379/best-over-ear-headphones-airpods-max-vs-the-competition.html · Published: 2026-11-30T11:49:48.000Z · Discovered: 2026-12-01T10:15:38.303Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld The best over-ear headphones for an iPhone, iPad or Mac need more than good sound. Comfort, effective noise cancellation, battery life and useful connections all matter – and Apple’s AirPods Max aren’t the only option. AirPods Max 2 is our pick for dedicated Apple users, combining excellent sound and noise cancellation with seamless integration across Apple devices. But its weight and pri
+- **Best Apple Watch Black Friday & Cyber Monday deals: Savings on Series 12, 11, SE, and Ultra** — Macworld
+  - Link: https://www.macworld.com/article/1376743/best-apple-watch-black-friday-deals-2026-cyber-monday.html · Published: 2026-11-30T13:10:13.000Z · Discovered: 2026-12-01T10:15:38.233Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Best Black Friday Apple Watch deals so far: U.S. Apple Watch Series 12, 42mm, GPS : $299 ($100 off at Amazon, MSRP $399). Apple Watch Series 12, 46mm, GPS : $349 ($100 off at Amazon, MSRP $449). Apple Watch SE 3, 40mm, GPS: $179 ($70 off at Amazon, MSRP $249). Best Black Friday Apple Watch deals so far: U.K. Apple Watch Ultra 4 : £719 (£30 off at Amazon, RRP £749). Apple Watch Ultra 3 : £
+- **Want the new (RED) gear? Be sure to take advantage of Apple’s Cyber Monday deal** — Macworld
+  - Link: https://www.macworld.com/article/3302052/want-the-new-red-gear-be-sure-to-take-advantage-of-apples-cyber-monday-deal.html · Published: 2026-11-30T17:46:30.000Z · Discovered: 2026-12-01T10:15:38.149Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple on Monday announced a handful of special (RED) products , and they look very cool, especially the HomePod mini 2. If you’re thinking about picking one up, be sure to do it during the Apple Store Black Friday Event , which closes at midnight tonight. While none of these devices are actually on sale, when you buy a HomePod mini, Apple Watch, or AirPods Max, you’ll get a bonus Apple gi
+- **Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more · Published: 2026-11-30T13:19:06.000Z · Discovered: 2026-12-01T10:15:32.168Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS. It follows two earlier reports , one of which had an accurate photo of the box for the new HomePod mini. The star of the show is that extremely vivid red HomePod mini 2 , with a color-matched woven power cord to go with the mesh fabric … mo
+- **Apple TV is $6.99/month (50% off) for today only, offer ends tonight** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-tv-is-6-99-month-for-today-only-offer-ends-tonight · Published: 2026-11-30T14:25:34.000Z · Discovered: 2026-12-01T10:15:32.073Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple TV has a Cyber Monday deal available now that lets new and returning subscribers get the service for just $6.99/month for up to six months (normally $14.99/month). Here are the details. more… ]]>
+- **9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/daily-november-30-2026 · Published: 2026-11-30T18:58:20.000Z · Discovered: 2026-12-01T10:15:31.850Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with code 9to5daily . more… ]]>
+- **Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion · Published: 2026-11-30T23:33:41.000Z · Discovered: 2026-12-01T10:15:31.578Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the next 18 days. Here are the details. more… ]]>
+- **OpenAI’s dots are everything Siri AI should (and could) be** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be · Published: 2026-12-01T00:18:04.000Z · Discovered: 2026-12-01T10:15:31.546Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: 9to5Mac is brought to you by Memoket : Memoket Gem is a 0.4 oz AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. 20-hour battery. Available now from memoket.ai and Amazon. Save 10% with code 9to5MemoBF. I am in awe of how useful OpenAI’s dot can be, though I am conflicted about its messaging app-like interface
+- **Apple Was Unprepared for Early iPhone Duo Hardware Failures, Says Report - The Mac Observer** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmdNLUU1b1ZNcUFMWFdEbVg5NG56YXpidjE2ZHFZSEFfb3pSeWx5cnBRT2RuQ2lNcWhHQmNCcmpkRlZfZHhueHp4SHQxU2wxaTFkcVlHbzVvWDRMb0JIWE9yNmZjNkRYeXBESjhoa05ENmswSE5rcWVVM2JfQW1vOWgwZm1RWjhqZlhmZDlfZnJteWdEYUlNOEVlYTR3d2xQdUF1M3J0Nk4?oc=5 · Published: 2026-12-01T10:05:41.000Z · Discovered: 2026-12-01T10:15:17.210Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmdNLUU1b1ZNcUFMWFdEbVg5NG56YXpidjE2ZHFZSEFfb3pSeWx5cnBRT2RuQ2lNcWhHQmNCcmpkRlZfZHhueHp4SHQxU2wxaTFkcVlHbzVvWDRMb0JIWE9yNmZjNkRYeXBESjhoa05ENmswSE5rcWVVM2JfQW1vOWgwZm1RWjhqZlhmZDlfZnJteWdEYUlNOEVlYTR3d2xQdUF1M3J0Nk4?oc=5" target="_blank">Apple Was Unprepared for Early iPhone Duo Hardware Failures, Says Report</a> <font color="#6f6f6f">T
+- **Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3 - 9to5Mac** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0p1dGdjRFlvNWliMDBIUDI1UFVaZENVUHQ2NlFrcW5SbmowWTFsYjlSdmtiRy1Hd2wzMkxXQnV2NHBva0JXZXI2T3E4Q1NCc2FxallNTGE5anFaTEhSaU5nMGRDbnM5NnBnZ1gwVG9xSkpOUDRhaTE3SnEtVFpoLXZCT1ZuZV9xdEhOVFIxbTRyTnhLTW9j?oc=5 · Published: 2026-11-30T22:39:00.000Z · Discovered: 2026-12-01T10:15:17.196Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0p1dGdjRFlvNWliMDBIUDI1UFVaZENVUHQ2NlFrcW5SbmowWTFsYjlSdmtiRy1Hd2wzMkxXQnV2NHBva0JXZXI2T3E4Q1NCc2FxallNTGE5anFaTEhSaU5nMGRDbnM5NnBnZ1gwVG9xSkpOUDRhaTE3SnEtVFpoLXZCT1ZuZV9xdEhOVFIxbTRyTnhLTW9j?oc=5" target="_blank">Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3</a> <font color="#6f6f6f">9to5Mac</font>
+- **UltraMob Spyware Infiltrates Apple App Store to Spy on iPhone Users - GBHackers News** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZSEp3UkMxMmZEQ1Eyc0RqRC1tQWZQY3o5Q196QUJRbEZGYXItYXBWdHhjX0lfMmVmMmFUZGhtRjUycmNBYTVnMHNNbjJGNGZHUnNIY3dqMkpsS1RSVGF2bTBOQnhlT29uaURTOURMQTdMSjFaQWfSAXtBVV95cUxQeC0ySEFJSzJpemRuM0NDeWxqdkR2eTZvcnV4OXRkSlRkNWhWWEtqcWFwRFd0b0VDWDN3SDRfekQ5VHpVb2drcGVYZy0tWDZYWDE3cV9iT2RyWG8zaFZqdWNHcGRiWmp5LXplTkZaUjR2WTlJc3hKOXFOVGM?oc=5 · Published: 2026-12-01T06:27:00.000Z · Discovered: 2026-12-01T10:15:17.182Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZSEp3UkMxMmZEQ1Eyc0RqRC1tQWZQY3o5Q196QUJRbEZGYXItYXBWdHhjX0lfMmVmMmFUZGhtRjUycmNBYTVnMHNNbjJGNGZHUnNIY3dqMkpsS1RSVGF2bTBOQnhlT29uaURTOURMQTdMSjFaQWfSAXtBVV95cUxQeC0ySEFJSzJpemRuM0NDeWxqdkR2eTZvcnV4OXRkSlRkNWhWWEtqcWFwRFd0b0VDWDN3SDRfekQ5VHpVb2drcGVYZy0tWDZYWDE3cV9iT2RyWG8zaFZqdWNHcGRiWmp5LXplTkZaUjR2WTlJc3hKOXFOVGM?oc=5" target="_blank">
+- **Apple reportedly moves away from unit replacements for cracked iPhone Duo displays - 9to5Mac** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmVJQTRFb19aWmF0Mjc5bUp5S1RFUV8zaVlPcW0tSkN0SWVYd2tQbkd0SW5ZenNDamo2dHc5TGRiWldLXy1sM1owdGE1SEx6TnBEU1NhZmJBSDRtbXlMWVJTdG5jbW54eEVsT1VJczhJSE5sX3FTbGVJY0Eta200WjJqNXdIMGFqMm9XeXgyM2tSaGR5OXJESEoxdF9pVXZLZ040NzZkLU84TlZJMjU5QUtBQlc?oc=5 · Published: 2026-11-30T19:58:00.000Z · Discovered: 2026-12-01T10:15:17.022Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmVJQTRFb19aWmF0Mjc5bUp5S1RFUV8zaVlPcW0tSkN0SWVYd2tQbkd0SW5ZenNDamo2dHc5TGRiWldLXy1sM1owdGE1SEx6TnBEU1NhZmJBSDRtbXlMWVJTdG5jbW54eEVsT1VJczhJSE5sX3FTbGVJY0Eta200WjJqNXdIMGFqMm9XeXgyM2tSaGR5OXJESEoxdF9pVXZLZ040NzZkLU84TlZJMjU5QUtBQlc?oc=5" target="_blank">Apple reportedly moves away from unit replacements for cracked iPhone Duo displays</
+- **Apple iPhone Duo lead time increases, JPMorgan finds (AAPL:NASDAQ) - Seeking Alpha** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDFhTl9tOHN1LWxfSXc1c3U0a3FpWENnanFFNDFld3Q1ME43MlFwZUY3Y1BCeEEyMTZmc3JBSWxhZUFXTnhLN29CdmJvenF2WnpvYU1FaVc2RXhZbEJDT2VCaUNwMXBzQWNfUWVkckxWaUFyUFNER2VpM3RDdmFBOF9KalJsQ0ZBb256ZUJNTV9JRE0?oc=5 · Published: 2026-11-30T16:42:59.000Z · Discovered: 2026-12-01T10:15:17.009Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDFhTl9tOHN1LWxfSXc1c3U0a3FpWENnanFFNDFld3Q1ME43MlFwZUY3Y1BCeEEyMTZmc3JBSWxhZUFXTnhLN29CdmJvenF2WnpvYU1FaVc2RXhZbEJDT2VCaUNwMXBzQWNfUWVkckxWaUFyUFNER2VpM3RDdmFBOF9KalJsQ0ZBb256ZUJNTV9JRE0?oc=5" target="_blank">Apple iPhone Duo lead time increases, JPMorgan finds (AAPL:NASDAQ)</a> <font color="#6f6f6f">Seeking Alpha</font>
+- **UltraMob Spyware Hid in an iPhone Network Test App on Apple's App Store - Startup Fortune** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3RKeDBrV3JnRU5MM0dYVE1CQXJ0RFBQUmdQMlBTU0NRZDFYSnd0T3NrZHlYOHd1U0E2aTZJbVNfTFZyaU9lSUI0NGg3QUF4cGpNWGM1Szh4M25XV3Z0VklVbExFVFBwVFVmSEM3Y1VlcE5RU1VOR2hDeFZ5Z0JWZzhYZmVRLTZzMGM2SzJ4My1kdVN5UkFTNFBObEhkTkE?oc=5 · Published: 2026-12-01T02:35:36.000Z · Discovered: 2026-12-01T10:15:16.858Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3RKeDBrV3JnRU5MM0dYVE1CQXJ0RFBQUmdQMlBTU0NRZDFYSnd0T3NrZHlYOHd1U0E2aTZJbVNfTFZyaU9lSUI0NGg3QUF4cGpNWGM1Szh4M25XV3Z0VklVbExFVFBwVFVmSEM3Y1VlcE5RU1VOR2hDeFZ5Z0JWZzhYZmVRLTZzMGM2SzJ4My1kdVN5UkFTNFBObEhkTkE?oc=5" target="_blank">UltraMob Spyware Hid in an iPhone Network Test App on Apple's App Store</a> <font color="#6f6f6f">Startup Fortun
+- **Siri AI now in beta on HomePod mini 2, Apple clarifies iPhone Duo face unlocks - AppleInsider** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzlMX0Npdi1Ic1pZQU5nN1JkZEhQYnBvTWljd0J2c0NOcDBPVWxNVEltOUpOM3JFY2MtTzB4dEtxXzhfalE5Wi1KcTFBV3NsZUcyNTRkaVZBTThtSUcwNEFKYW03dEJPalZ2V3k2cW1tT0tMSGxacEZiQmg2RjlQN2Z1UnpITFVyTUZjTjVZWEozTnpMYWRRdEVPSmFnUFZYVVBxOXNCNU5tTGV5dWRnUGNjYWhQd3c4bnE2aw?oc=5 · Published: 2026-11-30T23:44:00.000Z · Discovered: 2026-12-01T10:15:16.843Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzlMX0Npdi1Ic1pZQU5nN1JkZEhQYnBvTWljd0J2c0NOcDBPVWxNVEltOUpOM3JFY2MtTzB4dEtxXzhfalE5Wi1KcTFBV3NsZUcyNTRkaVZBTThtSUcwNEFKYW03dEJPalZ2V3k2cW1tT0tMSGxacEZiQmg2RjlQN2Z1UnpITFVyTUZjTjVZWEozTnpMYWRRdEVPSmFnUFZYVVBxOXNCNU5tTGV5dWRnUGNjYWhQd3c4bnE2aw?oc=5" target="_blank">Siri AI now in beta on HomePod mini 2, Apple clarifies iPhone Duo face un
+- **"Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users - شبكة تواصل الإخبارية** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRGd0SDdTX1VWUGdsT1NvZ1JJMDZGM19faUgwMXRES1oxeUJtcVdfTl80cEFKZm0yVExiRnJQZjB0dkFUTF92LUVmMlpCNGRQdjJv?oc=5 · Published: 2026-12-01T01:37:52.000Z · Discovered: 2026-12-01T10:15:16.813Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRGd0SDdTX1VWUGdsT1NvZ1JJMDZGM19faUgwMXRES1oxeUJtcVdfTl80cEFKZm0yVExiRnJQZjB0dkFUTF92LUVmMlpCNGRQdjJv?oc=5" target="_blank">"Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users</a> <font color="#6f6f6f">شبكة تواصل الإخبارية</font>
+- **Apple probably won’t replace your cracked iPhone Duo anymore - Macworld** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnllTXFfUHFvRktqQWxOdzI0QTRaTklWbi1TQ2tsSHJTLUNqaHp4bGRwNm8zcjN3YmNaSW90ck42UjRNbndlX0lkdnRNQ2ZDbHZwdEhmRk1HaG1GdGE0b19lWHFUcC12c25ReGM4WkoxbGM0Z1M0d1lTNEh2Z2xSaGNoX0dTQjVtQWo3anlHbFd4dGxqNnR6SnduVUNBbXBJbEZBaFFRNmk?oc=5 · Published: 2026-11-30T13:45:50.000Z · Discovered: 2026-12-01T10:15:16.787Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnllTXFfUHFvRktqQWxOdzI0QTRaTklWbi1TQ2tsSHJTLUNqaHp4bGRwNm8zcjN3YmNaSW90ck42UjRNbndlX0lkdnRNQ2ZDbHZwdEhmRk1HaG1GdGE0b19lWHFUcC12c25ReGM4WkoxbGM0Z1M0d1lTNEh2Z2xSaGNoX0dTQjVtQWo3anlHbFd4dGxqNnR6SnduVUNBbXBJbEZBaFFRNmk?oc=5" target="_blank">Apple probably won’t replace your cracked iPhone Duo anymore</a> <font color="#6f6f6f">Macworld</fon
+- **Apple's more affordable iPhones could make buyers wait longer, as production reportedly slips again - HT Tech** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlZLUFFYZEtKSnk4TlU1WWp5dE9hT1k0U2o0ZmpONG9uWDNuNWZ5VlZFYkhaNHJGWFptTDR5M0s5WndCM3QzRzJUNUNwejhnNURUUWtDV01Zb2ZlNFVnYjVCWncxanV6OWVITDVKRlZLcEdMSUFGeHJZX1lCNW5PbnFkYjVJQVdGTHpmMkp5bk91eFAwY2QxVlZhcWFMT2wybzEwTDNOTS1JS2xmYmFuUWNSUzJZVTRGaW1ET1drajVkQng0LWlwX3FNYXRZSk5ZLXBLSmxOeENfMDdBc0NFaW5IVHVGTjdqRmtrMHhOdE8?oc=5 · Published: 2026-11-30T12:21:10.000Z · Discovered: 2026-12-01T10:15:16.688Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlZLUFFYZEtKSnk4TlU1WWp5dE9hT1k0U2o0ZmpONG9uWDNuNWZ5VlZFYkhaNHJGWFptTDR5M0s5WndCM3QzRzJUNUNwejhnNURUUWtDV01Zb2ZlNFVnYjVCWncxanV6OWVITDVKRlZLcEdMSUFGeHJZX1lCNW5PbnFkYjVJQVdGTHpmMkp5bk91eFAwY2QxVlZhcWFMT2wybzEwTDNOTS1JS2xmYmFuUWNSUzJZVTRGaW1ET1drajVkQng0LWlwX3FNYXRZSk5ZLXBLSmxOeENfMDdBc0NFaW5IVHVGTjdqRmtrMHhOdE8?oc=5" target="_blank">Appl
+- **Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3 - MacRumors** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE94SlJKVjBkSEYwTlRvSjRtMnBvM2RhQ2hwNTEzYS1uNDhsR3lhNUw0SGtqeE9PeEY1QUN3YWJrN2wwMkxoSC1zc1hjT2ZySmNDYTFJY2RpeE83Qkk3QzlDR2lHTU10RWphZ01BaEszYWQyRGNtbGw0?oc=5 · Published: 2026-11-30T21:36:48.000Z · Discovered: 2026-12-01T10:15:16.630Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE94SlJKVjBkSEYwTlRvSjRtMnBvM2RhQ2hwNTEzYS1uNDhsR3lhNUw0SGtqeE9PeEY1QUN3YWJrN2wwMkxoSC1zc1hjT2ZySmNDYTFJY2RpeE83Qkk3QzlDR2lHTU10RWphZ01BaEszYWQyRGNtbGw0?oc=5" target="_blank">Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3</a> <font color="#6f6f6f">MacRumors</font>
+- **Apple Music Replay 2026 is here: What's new and how to see your stats - Mashable** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMickFVX3lxTFBCSDl4LW9FaUJrcjdWRzRlbUxNaWRjWEstLXV3WUFaZ0YxTGJvTHVLQUtlZ1dfWmpNVXliNXBnZDlrem5zUE0wekNWMDRVZ3FQZmhpaktpN3hMc0RiaTFnZUNhYjhCak1TWmNWWUNiSWtWdw?oc=5 · Published: 2026-11-30T22:48:44.000Z · Discovered: 2026-12-01T10:15:16.548Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBCSDl4LW9FaUJrcjdWRzRlbUxNaWRjWEstLXV3WUFaZ0YxTGJvTHVLQUtlZ1dfWmpNVXliNXBnZDlrem5zUE0wekNWMDRVZ3FQZmhpaktpN3hMc0RiaTFnZUNhYjhCak1TWmNWWUNiSWtWdw?oc=5" target="_blank">Apple Music Replay 2026 is here: What's new and how to see your stats</a> <font color="#6f6f6f">Mashable</font>
+- **Apple Music Replay for 2026 Redesigned, but Not Optimized for iPhone Duo - CNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUWI0a1Iwb3A3SVBRYjJNV0dsa0p0Q2lPZmlfcDhHQjhhd0dFRWdoWDNGWXRmWmxab1ZrU1NxTGJ2eDQ2T3JfQkEwbi1mZ2g4bGxyYXpLYUowbWtIMjRfWjNzWUVvUHUyOWVYOVBB?oc=5 · Published: 2026-11-30T21:45:07.000Z · Discovered: 2026-12-01T10:15:16.535Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUWI0a1Iwb3A3SVBRYjJNV0dsa0p0Q2lPZmlfcDhHQjhhd0dFRWdoWDNGWXRmWmxab1ZrU1NxTGJ2eDQ2T3JfQkEwbi1mZ2g4bGxyYXpLYUowbWtIMjRfWjNzWUVvUHUyOWVYOVBB?oc=5" target="_blank">Apple Music Replay for 2026 Redesigned, but Not Optimized for iPhone Duo</a> <font color="#6f6f6f">CNET</font>
+- **iPhone Duo New Setback: Unavoidable Growing Pain for Apple in the Foldable Era? - eu.36kr.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xODExdS1kZlNzU3VRLUFtT0t5VE5jWHNKRkNwcHJVdW9CQ21HYks3Nk9HTUxfd2JuR0JNSEY1X1VxTVAwc2dINmpPRnVISzE4d25R?oc=5 · Published: 2026-12-01T00:32:46.000Z · Discovered: 2026-12-01T10:15:16.520Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xODExdS1kZlNzU3VRLUFtT0t5VE5jWHNKRkNwcHJVdW9CQ21HYks3Nk9HTUxfd2JuR0JNSEY1X1VxTVAwc2dINmpPRnVISzE4d25R?oc=5" target="_blank">iPhone Duo New Setback: Unavoidable Growing Pain for Apple in the Foldable Era?</a> <font color="#6f6f6f">eu.36kr.com</font>
+- **Apple iPhone Air 2 Set to Fix Battery and Camera Flaws, Except the Speaker System - Gadget Pilipinas** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE0xX2ZtV3NQYWtIZG5kVXRBdHBVR0c2akRQQnhMbVdnVkVPTFpub2NnbG5TMlpGN1dlbm9xVmlFSi1yYkgyVkZVVEdmSVpNcHNjamE1Um5rUDlyYXU0NmphVTVjLXJvMTB3S2lqOFRtRC1ETV9R?oc=5 · Published: 2026-12-01T07:23:52.000Z · Discovered: 2026-12-01T10:15:16.500Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE0xX2ZtV3NQYWtIZG5kVXRBdHBVR0c2akRQQnhMbVdnVkVPTFpub2NnbG5TMlpGN1dlbm9xVmlFSi1yYkgyVkZVVEdmSVpNcHNjamE1Um5rUDlyYXU0NmphVTVjLXJvMTB3S2lqOFRtRC1ETV9R?oc=5" target="_blank">Apple iPhone Air 2 Set to Fix Battery and Camera Flaws, Except the Speaker System</a> <font color="#6f6f6f">Gadget Pilipinas</font>
+- **Apple new (RED) lineup includes AirPods, HomePod and AirTag - but the iPhone misses out - ZDNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1ZFSWRGLTJXT0xTUkRaWm5yNE5hRUk0WmswR2VBSUdQREhHVG9EdTRZcTVKUTRCQkxLekZUVDdEdVNNZWc0TzRGS0tsUkZjNXFDdDJ1YkZwY3hzVTJuUXhtekhoMWt6R09kSmtad0ZOaXBJTS04VnVRcjNmSjJrQThvMzdEakZmbHRJa2xodk0taVE?oc=5 · Published: 2026-11-30T17:38:37.000Z · Discovered: 2026-12-01T10:15:16.452Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1ZFSWRGLTJXT0xTUkRaWm5yNE5hRUk0WmswR2VBSUdQREhHVG9EdTRZcTVKUTRCQkxLekZUVDdEdVNNZWc0TzRGS0tsUkZjNXFDdDJ1YkZwY3hzVTJuUXhtekhoMWt6R09kSmtad0ZOaXBJTS04VnVRcjNmSjJrQThvMzdEakZmbHRJa2xodk0taVE?oc=5" target="_blank">Apple new (RED) lineup includes AirPods, HomePod and AirTag - but the iPhone misses out</a> <font color="#6f6f6f">ZDNET</font>
+- **Apple releases iOS 27.3 beta 3 for iPhone - 9to5Mac** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnRxRGU5SG9jTkU4RV9UMmV4UElVNGc5cENCRFp4RXRHTzI4c01QWUw0MzFtNF9DTXRxTXlvNWV2Njc3a2trdXJkdENqWkhwSUxsQWM3XzhYYXEzNlRsSF8wU3pIWWk1N2VrdWVXVEEtWkZFUHBJMzBsc0R4UQ?oc=5 · Published: 2026-11-30T21:33:00.000Z · Discovered: 2026-12-01T10:15:16.370Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnRxRGU5SG9jTkU4RV9UMmV4UElVNGc5cENCRFp4RXRHTzI4c01QWUw0MzFtNF9DTXRxTXlvNWV2Njc3a2trdXJkdENqWkhwSUxsQWM3XzhYYXEzNlRsSF8wU3pIWWk1N2VrdWVXVEEtWkZFUHBJMzBsc0R4UQ?oc=5" target="_blank">Apple releases iOS 27.3 beta 3 for iPhone</a> <font color="#6f6f6f">9to5Mac</font>
+- **Apple iPhone Air 2 said to fall short of entry-level smartphones in more than just battery - Notebookcheck** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc0VSUzlYVGdybGpVVDcwUXRBdl9DcVRqRVhBUTJaMmZ0TmFUODZUVHRhRGY1Wm15cFN3dmh4bE1XY3FKZ3JyTXZVdVg1RkpzLXN0bmlzNWtsMTVuV1pTc3BwWGlLZGlXb2ZDb2dfb285bE5HSEFxaUU1VHhsd0pXQzV1ejI1SHIyYzR3UkNRWWdkLTJMTGtCejdLUW42Vk1zNkppdW5VLVhfZUNZZklneHlUMTlwWmd2cGFOVTRzRmMxSFZBWXNkZWRfclpyQ0ZU?oc=5 · Published: 2026-11-30T14:50:00.000Z · Discovered: 2026-12-01T10:15:16.353Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc0VSUzlYVGdybGpVVDcwUXRBdl9DcVRqRVhBUTJaMmZ0TmFUODZUVHRhRGY1Wm15cFN3dmh4bE1XY3FKZ3JyTXZVdVg1RkpzLXN0bmlzNWtsMTVuV1pTc3BwWGlLZGlXb2ZDb2dfb285bE5HSEFxaUU1VHhsd0pXQzV1ejI1SHIyYzR3UkNRWWdkLTJMTGtCejdLUW42Vk1zNkppdW5VLVhfZUNZZklneHlUMTlwWmd2cGFOVTRzRmMxSFZBWXNkZWRfclpyQ0ZU?oc=5" target="_blank">Apple iPhone Air 2 said to fall short of entry-
+- **5 One UI Features Apple Needs To Bring To The iPhone Duo - BGR** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1cyNEJFakpMaDlyVUVwWXdoRUl3TU5JWmNrU2VRdDBuTW10OWxnVm0tVTdYeFhGMXRaSm5NamliVlVNS05yRm9MSUhDZU4tRlZyMVd5WGRtTlhXWFIxWHdlclA5a0tMckF0cVNpQ015aDlYaEUwNlBkT1pSOExTc0xLYw?oc=5 · Published: 2026-12-01T00:17:00.000Z · Discovered: 2026-12-01T10:15:16.289Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1cyNEJFakpMaDlyVUVwWXdoRUl3TU5JWmNrU2VRdDBuTW10OWxnVm0tVTdYeFhGMXRaSm5NamliVlVNS05yRm9MSUhDZU4tRlZyMVd5WGRtTlhXWFIxWHdlclA5a0tMckF0cVNpQ015aDlYaEUwNlBkT1pSOExTc0xLYw?oc=5" target="_blank">5 One UI Features Apple Needs To Bring To The iPhone Duo</a> <font color="#6f6f6f">BGR</font>
+- **Apple's Ecosystem Lock-In: Why iPhone Users Rarely Switch and What the iPhone Duo Reveals About It - BigGo Finance** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE52WUNzRURRX1J5YlRmZGdneFZUMTJqU1ZGUDNNVW9vQ0hDM1Z2SjU1Qm1XVnp2c2puVW5UVzdaVTNvNEFhTDgxZ1ljUURhaVlkeFpQcmJwY2ZtUTBfZTVGZFZoV3Bzd2xCLUV3SkFyUzNMQjk5M2c?oc=5 · Published: 2026-11-30T19:25:00.000Z · Discovered: 2026-12-01T10:15:16.269Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE52WUNzRURRX1J5YlRmZGdneFZUMTJqU1ZGUDNNVW9vQ0hDM1Z2SjU1Qm1XVnp2c2puVW5UVzdaVTNvNEFhTDgxZ1ljUURhaVlkeFpQcmJwY2ZtUTBfZTVGZFZoV3Bzd2xCLUV3SkFyUzNMQjk5M2c?oc=5" target="_blank">Apple's Ecosystem Lock-In: Why iPhone Users Rarely Switch and What the iPhone Duo Reveals About It</a> <font color="#6f6f6f">BigGo Finance</font>
+- **Apple's 32% Rally Crushes the Magnificent Seven as Services and iPhone Share Hit Records - BigGo Finance** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eblk4T1pTNWZiajVxMDdxTVR0eWtnV052SFhlSkU0SEM4Rk1ScjlERDVISDY2TGV5SENXcW5aZ05ReEtYUWJhWm5NVnc2dEtpZ2NZa3dlWDd0MFZqb0gtbjI3VW1HZTNtWElid0hVZFJ0OGVDd2c?oc=5 · Published: 2026-11-30T14:55:00.000Z · Discovered: 2026-12-01T10:15:16.237Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eblk4T1pTNWZiajVxMDdxTVR0eWtnV052SFhlSkU0SEM4Rk1ScjlERDVISDY2TGV5SENXcW5aZ05ReEtYUWJhWm5NVnc2dEtpZ2NZa3dlWDd0MFZqb0gtbjI3VW1HZTNtWElid0hVZFJ0OGVDd2c?oc=5" target="_blank">Apple's 32% Rally Crushes the Magnificent Seven as Services and iPhone Share Hit Records</a> <font color="#6f6f6f">BigGo Finance</font>
+- **Cyber Monday iPhone Case Deals: Apple MagSafe Cases From $35 - CNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSzBoQVpRX21NeS1NTHg4Z1IxMnFpRWE3WlRCSWlYZzVOV0ZqWGtDYmhLTUtzWjNJT1JNV0VPV1FpQTEzZnFQWUpMdG1Sa2ZBX2JTa3pmWjMwOEFHOEpuR0FLdGVSMGM2c1RCSS1tT3c?oc=5 · Published: 2026-12-01T09:44:30.000Z · Discovered: 2026-12-01T10:15:16.222Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSzBoQVpRX21NeS1NTHg4Z1IxMnFpRWE3WlRCSWlYZzVOV0ZqWGtDYmhLTUtzWjNJT1JNV0VPV1FpQTEzZnFQWUpMdG1Sa2ZBX2JTa3pmWjMwOEFHOEpuR0FLdGVSMGM2c1RCSS1tT3c?oc=5" target="_blank">Cyber Monday iPhone Case Deals: Apple MagSafe Cases From $35</a> <font color="#6f6f6f">CNET</font>
+- **iPhone 18e dummy unit reveals surprising display upgrade and a farewell to a classic Apple design - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0pFMHpSeHU5TmhuUGJlM3l5dGxsTnRpczFONjFQOUVPUTJvMXJkR3VFYkppQmQxaGFCNnB0NVo1OFMxNlh1SDlTVEFlcGxNMnJNM3lkQzhpUWFoVENJdEhSTjl1bm9FekRmVGgwa2xmdDNpZDV0cm1feW1rRTZXcTdOeFNZM2pZaG1vcmNqeFBJRWUyRXIwZ25ReGJtM0piaEx3YTdfWmpoYkVrX1pTeUtHQ2xMNVlVWnFKTFVEc3JZZ1lHS29qandNZDNNQmVfR2c?oc=5 · Published: 2026-12-01T05:08:21.000Z · Discovered: 2026-12-01T10:15:16.078Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0pFMHpSeHU5TmhuUGJlM3l5dGxsTnRpczFONjFQOUVPUTJvMXJkR3VFYkppQmQxaGFCNnB0NVo1OFMxNlh1SDlTVEFlcGxNMnJNM3lkQzhpUWFoVENJdEhSTjl1bm9FekRmVGgwa2xmdDNpZDV0cm1feW1rRTZXcTdOeFNZM2pZaG1vcmNqeFBJRWUyRXIwZ25ReGJtM0piaEx3YTdfWmpoYkVrX1pTeUtHQ2xMNVlVWnFKTFVEc3JZZ1lHS29qandNZDNNQmVfR2c?oc=5" target="_blank">iPhone 18e dummy unit reveals surprising dis
+- **WhatsApp ends support for these Apple iPhones: Check if your device is affected - Moneycontrol.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMHpFWllWODRMZE1rUDYxUDFGMkZsUjhLb3RNMm5TX3BXb3I3WFBNSVIzMjZReGVQdDJDTDlEOXdfQWVtTnYtNHpZV0l2MXIzYU04MXViUUZST2ozbTRJS29HcHREOFd6RURMMjhaRF91Q3EydzZ3YkRaYVRGeUdhaFlzcGVjZUVqVVBaWi1OTEl4d3JJaE01a3dXRUtHMm1kaklYTmFRa0NpRjRrMWExZXg3eVpIRXM2OHVHTTBieVNKcGU3ZkUxR3J6bDBhV2JHdDU2S1VtWdIB3AFBVV95cUxONFJyd0tEU1VqSDRISXpsUUtWaXJNWG5pWDBIMzNtVV9qV0Z4V2hUaU1XWVA3U2M2VzQ3Y00zRnh4R2hFbmhzN0RlX0ZPTGxyWXkyQ2VUX1gyUG8tUkJYWUpzMGRzY3B1eU5fZGptbU5VN3ZtNFZNaHlDQUU4LUdEdTNnRXFTYXhqaW9hT1RJNFVWUVZjZ2hfd0ttenBxaVc2N2pleWRXYUhSZG9GYlBpMmt3LXkzZy1Xd3JUTWNHNXA0ckE3Tm93X1JYWl8tU3B3YTA2SUpQTUV1NFRz?oc=5 · Published: 2026-12-01T07:25:20.000Z · Discovered: 2026-12-01T10:15:16.055Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMHpFWllWODRMZE1rUDYxUDFGMkZsUjhLb3RNMm5TX3BXb3I3WFBNSVIzMjZReGVQdDJDTDlEOXdfQWVtTnYtNHpZV0l2MXIzYU04MXViUUZST2ozbTRJS29HcHREOFd6RURMMjhaRF91Q3EydzZ3YkRaYVRGeUdhaFlzcGVjZUVqVVBaWi1OTEl4d3JJaE01a3dXRUtHMm1kaklYTmFRa0NpRjRrMWExZXg3eVpIRXM2OHVHTTBieVNKcGU3ZkUxR3J6bDBhV2JHdDU2S1VtWdIB3AFBVV95cUxONFJyd0tEU1VqSDRISXpsUUtWaXJNWG5pWDBIMzNtVV9qV0
+- **Got an iPhone Duo With a Cracked Screen? Apple Is Reportedly Changing Its Repair Policy - CNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXRNeFRJejQ0dFRLZWR0SDZ3RlRZUkVjQWFyMGROOEpHNmsxQ1ZuMDhqOUhpb1FmXzMyRE5fbWJLcTdTTlc5RjJNN1lpc0NMRmlvdGpIaEE3VnFVLU1rYTJTRHJIWnBrOHBZSklfTlBBUkFKaEU3MFlCYTRsb21BaXZMRmFsdUVTdEEzc0ZPNA?oc=5 · Published: 2026-11-30T22:51:51.000Z · Discovered: 2026-12-01T10:15:16.037Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXRNeFRJejQ0dFRLZWR0SDZ3RlRZUkVjQWFyMGROOEpHNmsxQ1ZuMDhqOUhpb1FmXzMyRE5fbWJLcTdTTlc5RjJNN1lpc0NMRmlvdGpIaEE3VnFVLU1rYTJTRHJIWnBrOHBZSklfTlBBUkFKaEU3MFlCYTRsb21BaXZMRmFsdUVTdEEzc0ZPNA?oc=5" target="_blank">Got an iPhone Duo With a Cracked Screen? Apple Is Reportedly Changing Its Repair Policy</a> <font color="#6f6f6f">CNET</font>
+- **Apple's iPhone Air 2 to Keep Single Speaker as Rivals Offer Stereo Audio - BigGo Finance** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFBrb2dUQThiVkd6MHplUTJodklud1d1bXRRVEx0Um1hSGNET2RsYnA5M04wM3FKSjVxNkpiYTc4X3BaUlh5ZmlPNHRlejRlQ3lzSUhiS0dncFJDdlA4SHdXQmR6dkc2bjkyVDRQbXpZUVNVN0dLa0E?oc=5 · Published: 2026-11-30T15:25:00.000Z · Discovered: 2026-12-01T10:15:16.017Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBrb2dUQThiVkd6MHplUTJodklud1d1bXRRVEx0Um1hSGNET2RsYnA5M04wM3FKSjVxNkpiYTc4X3BaUlh5ZmlPNHRlejRlQ3lzSUhiS0dncFJDdlA4SHdXQmR6dkc2bjkyVDRQbXpZUVNVN0dLa0E?oc=5" target="_blank">Apple's iPhone Air 2 to Keep Single Speaker as Rivals Offer Stereo Audio</a> <font color="#6f6f6f">BigGo Finance</font>
+- **Apple changes repair policy for cracked iPhone Duo screens - NewsNation** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOZi0teGVUcFFDYWdyLVNWN0t1cHpSQlgzd2pNd3VfeXBSMkQtYmJ1YWZCUTVsanFITW1wenpGSmZreloyZ0k4U0kwUFF2UDJkd0pzRTBSTU1aNk1qZUZXdEt1TkkxSU9lMnh5MUxZN0UtVGxwcFJ4eUFwQXdZVUw1MThkM3ptVXlYYWJKVmdMS05rcXRCRnFXcEpXUmJhZ9IBowFBVV95cUxQQTBIYTRzN2hTNjlOaFVVN0pRY3M2c2VLTE80RVZvOWtHZDhaRThZbzVzcjRqNF8tMkhSMTV5ZjhsOEdLV21GR1dvanUyR2RQeXBYLXh3aUhuRDJKNGJhM1JCQVRhekh3OEVhNU1meEtFNHhjNDloT243ZFhTaXU3WWFmNWRMN3FZdk80dGxJUmtuR2w0ajlSeXFxT2hpMGd6ODJJ?oc=5 · Published: 2026-12-01T04:55:15.000Z · Discovered: 2026-12-01T10:15:15.934Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOZi0teGVUcFFDYWdyLVNWN0t1cHpSQlgzd2pNd3VfeXBSMkQtYmJ1YWZCUTVsanFITW1wenpGSmZreloyZ0k4U0kwUFF2UDJkd0pzRTBSTU1aNk1qZUZXdEt1TkkxSU9lMnh5MUxZN0UtVGxwcFJ4eUFwQXdZVUw1MThkM3ptVXlYYWJKVmdMS05rcXRCRnFXcEpXUmJhZ9IBowFBVV95cUxQQTBIYTRzN2hTNjlOaFVVN0pRY3M2c2VLTE80RVZvOWtHZDhaRThZbzVzcjRqNF8tMkhSMTV5ZjhsOEdLV21GR1dvanUyR2RQeXBYLXh3aUhuRDJKNGJhM1JCQV
+- **Apple seems to be paying for the iPhone Duo screen fiasco - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxNT29TOTliRTFMaVZaLWttbmYyOVhiQ2MyX2dUWlF5aEJjM2lROWxlVVljLUZIWktEZ0VVLWVHQ2d5TE5YWEVFVnJEMWZzSUd5Zml0OFVwbFgxT1VNRUxBQjlZdF9oOFlJSEwwbHVtQTZ3VTJBSUNmYkhGZzFxSVBNY3hR?oc=5 · Published: 2026-11-30T15:39:37.000Z · Discovered: 2026-12-01T10:15:15.902Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNT29TOTliRTFMaVZaLWttbmYyOVhiQ2MyX2dUWlF5aEJjM2lROWxlVVljLUZIWktEZ0VVLWVHQ2d5TE5YWEVFVnJEMWZzSUd5Zml0OFVwbFgxT1VNRUxBQjlZdF9oOFlJSEwwbHVtQTZ3VTJBSUNmYkhGZzFxSVBNY3hR?oc=5" target="_blank">Apple seems to be paying for the iPhone Duo screen fiasco</a> <font color="#6f6f6f">PhoneArena</font>
+- **Apple CEO John Ternus really needs to nail the iPhone 20 Pro because I doubt the iPhone Duo has done him any favors - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEtQMjNvQ3pOMzlJRDFHbXhjREFqZ1gwelpfcW5nWS1mMlJvWG9vTGx3MnFyQ0FreXgtckVac0t5X1Z4Zmo3b1BKUjFwV21IaHphcUJsUDZiOXNfSHYyRnlvcHFJdElGbzNxVzY5bG8tS2UyOEVQcFJCeWZCYnlWUzNtM1p5SDZWRGkwa3dIQ2NkM1MzRURBZGtTbmswSGw1N2VpWjZRd2QyR29SODVFd2kwR1pkSzQ?oc=5 · Published: 2026-12-01T04:09:03.000Z · Discovered: 2026-12-01T10:15:15.816Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEtQMjNvQ3pOMzlJRDFHbXhjREFqZ1gwelpfcW5nWS1mMlJvWG9vTGx3MnFyQ0FreXgtckVac0t5X1Z4Zmo3b1BKUjFwV21IaHphcUJsUDZiOXNfSHYyRnlvcHFJdElGbzNxVzY5bG8tS2UyOEVQcFJCeWZCYnlWUzNtM1p5SDZWRGkwa3dIQ2NkM1MzRURBZGtTbmswSGw1N2VpWjZRd2QyR29SODVFd2kwR1pkSzQ?oc=5" target="_blank">Apple CEO John Ternus really needs to nail the iPhone 20 Pro because I doubt the
+- **Apple Just Broke Some Websites on Your iPhone. Here’s Why - Inc.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFOU1FmRm10UkNkT0NFZ3l0MHBjSUJzYkRHbUV5al9fV2F5NkRsMi15ZElQdUhGeGZyYWVRbU1vWVNKalpEamJadUVwVjBXS3RyRk5kbDFKSDJ6OXJhVUZBZmtsa1d5WkpENmJmRFQ3dWxpem00cTFQTnlsczZhZEoyQldDTDhxbzEzMDVTR19TS3lhYXg3WlNIYw?oc=5 · Published: 2026-11-30T16:48:37.000Z · Discovered: 2026-12-01T10:15:15.799Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFOU1FmRm10UkNkT0NFZ3l0MHBjSUJzYkRHbUV5al9fV2F5NkRsMi15ZElQdUhGeGZyYWVRbU1vWVNKalpEamJadUVwVjBXS3RyRk5kbDFKSDJ6OXJhVUZBZmtsa1d5WkpENmJmRFQ3dWxpem00cTFQTnlsczZhZEoyQldDTDhxbzEzMDVTR19TS3lhYXg3WlNIYw?oc=5" target="_blank">Apple Just Broke Some Websites on Your iPhone. Here’s Why</a> <font color="#6f6f6f">Inc.com</font>
+- **Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule - Forbes** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOS1nSTZZTm1SZksyOHpHUWdETTdqWFQ2ZlNQSVhMaDVnRGNpVTFkQzYxRkVsb3A5dnpzOGVLQ0ZkVm5KWnd0bW9UMkMzd1BvbThPR3VLVTdGT1FKeHYzRFlJRmprcGZxODFIaDFpemFjamNHWWptV2djblJsdVBUTzl3NDNEV05yNU1wdU4xQ3pMT0xHTlFKdjVubFZZMjRsLThOSTlNXzExVWdsZDlOTTJiSURyRnk2YkhSUXE2MUdnR1k?oc=5 · Published: 2026-11-30T19:48:00.000Z · Discovered: 2026-12-01T10:15:15.757Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOS1nSTZZTm1SZksyOHpHUWdETTdqWFQ2ZlNQSVhMaDVnRGNpVTFkQzYxRkVsb3A5dnpzOGVLQ0ZkVm5KWnd0bW9UMkMzd1BvbThPR3VLVTdGT1FKeHYzRFlJRmprcGZxODFIaDFpemFjamNHWWptV2djblJsdVBUTzl3NDNEV05yNU1wdU4xQ3pMT0xHTlFKdjVubFZZMjRsLThOSTlNXzExVWdsZDlOTTJiSURyRnk2YkhSUXE2MUdnR1k?oc=5" target="_blank">Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revise
+- **"Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users - NDTV** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkluT3p0TWJVUnpMenE4ZE1keFlaRG1fUlBBSGQ1MU4wUk5IV1B2Y1ZrRlJqS2JrMFVkOGdpVFllRzctY2ZDelJqZmtZUTlqdHdHa0h5a2NaSDR6eEFOd3BGMTlYc05fWVJHdGJPQkxJbmI1M2lBblFpT2VRNWVGSDlnSndUTUljZEEtem01a05qY3k4QWN5NUxWSlNxemVjejJxMkFVVmtfZ9IBsgFBVV95cUxOMWpEbTVPQ3JsVDBScFJhR3VRTjQydVhmUWRZZmc4NERaN0pVR25WZ0RsdGU1QUJMR1V1eEJjWXcwaFhnWFVzcjRIenBhOWxfY09VQ3VVZzAyTnJuTTFWcjNOVkpISkNTWlkwd0ZnOU1TNUxxRzI3aDRURjM2UTJIQUxCNjZXZE43SlFDMTJFS21YREJDSXRFQkdNWkdPbFQtaF9jakQwMU5oRWhVU0V6d1Nn?oc=5 · Published: 2026-12-01T01:23:30.000Z · Discovered: 2026-12-01T10:15:15.742Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <ol><li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkluT3p0TWJVUnpMenE4ZE1keFlaRG1fUlBBSGQ1MU4wUk5IV1B2Y1ZrRlJqS2JrMFVkOGdpVFllRzctY2ZDelJqZmtZUTlqdHdHa0h5a2NaSDR6eEFOd3BGMTlYc05fWVJHdGJPQkxJbmI1M2lBblFpT2VRNWVGSDlnSndUTUljZEEtem01a05qY3k4QWN5NUxWSlNxemVjejJxMkFVVmtfZ9IBsgFBVV95cUxOMWpEbTVPQ3JsVDBScFJhR3VRTjQydVhmUWRZZmc4NERaN0pVR25WZ0RsdGU1QUJMR1V1eEJjWXcwaFhnWFVzcjRIenBhOWxfY0
+- **Best AirPods Black Friday deals 2026: Our picks for Pro, standard AirPods and Max** — Macworld
+  - Link: https://www.macworld.com/article/1377158/best-airpods-black-friday-deals-2026-nov-cyber-monday.html · Published: 2026-11-30T12:58:38.000Z · Discovered: 2026-12-01T10:15:38.245Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Best Black Friday AirPods deals so far: U.S. AirPods Pro 3 : $179 ($70 off at Walmart, MSRP $249) AirPods Max 2 : $399 ($150 off at Amazon, MSRP $549) Best Black Friday AirPods deals so far: U.K. AirPods Pro 3 : £155.98 (£63 off at Amazon, RRP £219). AirPods 5 (wireless charging case) : £119 (£20 off at Amazon, RRP £139). AirPods Max 2 : £449 (£50 off at Amazon, MSRP £499) PRICES CHECKED 
+- **The iPad mini is down to $479 in this Cyber Monday blowout sale** — Macworld
+  - Link: https://www.macworld.com/article/3302000/the-ipad-mini-is-down-to-479-in-this-cyber-monday-blowout-sale.html · Published: 2026-11-30T16:37:31.000Z · Discovered: 2026-12-01T10:15:38.162Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Save $120 on the A17 Pro iPad mini View Deal There’s a new iPad mini on shelves with a bunch of upgrades: an OLED display, speedy A20 Pro processor, thinner bezels, and a larger 8.5-inch screen—and a higher price starting at $699. The A17 Pro model it replaced is still a fantastic small tablet, with an excellent display, compact design, and impressive performance. And for Cyber Monday, Am
+- **Apple Announces News Publisher Deals to Improve Siri AI Answers** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai · Published: 2026-11-30T14:12:47.000Z · Discovered: 2026-12-01T10:15:36.101Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: announced commercial agreements with news publishers that will let Siri AI draw on their journalism when answering users' questions. The partnerships cover older reporting as well as breaking news, giving &zwnj;Siri&zwnj; more material to consult when responding to questions about current events. Answers will link to the reporting they draw from, so users can visit the publications to read more. P
+- **Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend · Published: 2026-11-28T17:18:44.000Z · Discovered: 2026-12-01T10:15:32.373Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more… ]]>
+- **These US states recently said ‘no’ to Apple Wallet driver’s licenses** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses · Published: 2026-11-29T16:27:12.000Z · Discovered: 2026-12-01T10:15:32.246Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Wallet driver’s licenses keeps expanding to more US states, but two states recently indicated they won’t launch support anytime soon—if at all. more… ]]>
+- **Apple's new CEO John Ternus faces first earnings call with memory costs at record highs - Telegraph India** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPbzEwZExOaEk2cTJUc2IxUXZuTEYwWEJDNFlPeFgtYmEtdlV0OEY3UnJvTlphcmtYc3RxRmhiRmY2NjVPUVRsRnpDYldjRHlEdVladU9VdlFMX2NQMXFDMlUxWVBaNTJZR0k1aGhuam45RkhENU9kTDAtdXByTDlWR3VXMm4wSkZUOGNUOHVjMU5FLTBDOTNBT1Z2WFh0THVUUWREOU5kYVU2OGwzSDE4NjVNRkRYYTcwYmg3cmZMcDU0ekJTLVkzb3VPWkxUQdIB0wFBVV95cUxNOGJ5cTFCaW5aNTM1V2FjQXlwcUxmY1M2Nld2dnozNXNfY1FBQUNwS2VLZ0dNSmxPTmpWTDdTVVZkTUZ6UWFRMDk1RFpybGFHVTZNcDVKLWMySlBGd0V3NUxpVkJrTkhzTkdnYUpyUVNTbzdsbkJHMUw5cEwzc3NNcmotYWRlUTRXMTZ4QjhreTJLa0RUa2hUdnJxVzN6TzFtNUpFREpBV3gyaDl4c0tyZHRaWHhEdHQtel84bkxuVUpSb25jNWdOT093SGpaUy1ENDM4?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.791Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPbzEwZExOaEk2cTJUc2IxUXZuTEYwWEJDNFlPeFgtYmEtdlV0OEY3UnJvTlphcmtYc3RxRmhiRmY2NjVPUVRsRnpDYldjRHlEdVladU9VdlFMX2NQMXFDMlUxWVBaNTJZR0k1aGhuam45RkhENU9kTDAtdXByTDlWR3VXMm4wSkZUOGNUOHVjMU5FLTBDOTNBT1Z2WFh0THVUUWREOU5kYVU2OGwzSDE4NjVNRkRYYTcwYmg3cmZMcDU0ekJTLVkzb3VPWkxUQdIB0wFBVV95cUxNOGJ5cTFCaW5aNTM1V2FjQXlwcUxmY1M2Nld2dnozNXNfY1FBQUNwS2VLZ0
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/uks-tap-to-pay-plan-would-give-banks-a-free-ride-says-apple · Published: 2026-11-30T12:27:35.000Z · Discovered: 2026-12-01T10:15:40.220Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iPhone's NFC technology to rival payment systems, and perhaps fruitlessly repeating the arguments it tried with the EU. Tap to Vipps is an example of how EU firms have created Apple Wallet alternatives, which the UK now wants - image credit: Vipps MobilePay The European Union ultimately compelled Apple to open up NFC to Apple Wallet rivals in 2024, but the iPhone maker didn't give in without a fig
+- **Apple Music&#039;s Most Popular Song in 2026 Revealed** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026 · Published: 2026-11-30T16:19:03.000Z · Discovered: 2026-12-01T10:15:35.956Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple today released year-end charts for Apple Music and Shazam . Apple said country singer Ella Langley's "Choosin' Texas" was 2026's most popular song on Apple Music, at least through November 11, with the company noting that the song spent more than 50 days atop Apple Music's Daily Top 100: Global chart this year. Tag: Apple Music This article, " Apple Music&#039;s Most Popular Song in 2026 Rev
+- **Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3 · Published: 2026-11-30T21:36:48.000Z · Discovered: 2026-12-01T10:15:35.813Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: the second betas were released . Registered developers can download the betas by going to Settings > General > Software Update and opting in to the developer beta. iOS 27.3 adds a new Vertical Tabs layout option that moves Safari tabs to the left side of the display. There's also an Adaptive Dark Mode for Safari that can turn light sites darker when &zwnj;Dark Mode&zwnj; is activated. Siri AI can 
+- **The Character․AI mess underlines the importance of Apple&#8217;s approach to AI privacy** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy · Published: 2026-11-26T12:58:21.000Z · Discovered: 2026-12-01T10:15:33.283Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: With most AI chatbots using your interactions as training data, we’ve previously cautioned against sharing sensitive personal details with them, highlighting the much stronger privacy protections offered by Apple . If you ever needed evidence of the importance of this, the Character ․ ai mess provides it. The company recently filed for bankruptcy and is now offering all of its assets for sale, inc
+- **Should revamped iPhone notifications allow us to block promos? [Poll]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll · Published: 2026-11-30T12:11:07.000Z · Discovered: 2026-12-01T10:15:32.207Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Way back in 2020, I wrote a feature request asking for more finely grained control over notifications . While Apple does fulfill many of these, this one hasn’t yet happened. A new report says that the company is planning to revamp notifications as part of iOS 28, but it isn’t clear if it will go as far as I’d like it to … more… ]]>
+- **Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more · Published: 2026-11-30T21:33:47.000Z · Discovered: 2026-12-01T10:15:31.749Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple has just released new beta software for developers, with iPadOS 27.3 beta 3 and more rolling out now for testing. more… ]]>
+- **Apple releases iOS 27.3 beta 3 for iPhone** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone · Published: 2026-11-30T21:33:48.000Z · Discovered: 2026-12-01T10:15:31.723Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple has released iOS 27.3 beta 3 for developers. The upcoming iPhone software update brings a redesigned Health app, expanded Siri AI capabilities, new features for iPhone Duo, and more. more… ]]>
+- **How To Back Up Your iPhone Or iPad Files To A USB Flash Drive - Engadget** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmg4SG1SY01LaWJXVUdKUkUzakdjM05ZWmlnM0RfMFd3UGhwX1dELTJiMjhNY3JLanoySUZzV3BwTVl2bGF2VUZjNGJXWXVjZmgxd3dCaVlGd3BuUTlOOTV1SDNjUDZLTXA3Z0MyTzc4SjRYSURiamt1QW1OcGprcnFDczZ6ZFpiMkE?oc=5 · Published: 2026-11-30T14:15:00.000Z · Discovered: 2026-12-01T10:15:17.126Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmg4SG1SY01LaWJXVUdKUkUzakdjM05ZWmlnM0RfMFd3UGhwX1dELTJiMjhNY3JLanoySUZzV3BwTVl2bGF2VUZjNGJXWXVjZmgxd3dCaVlGd3BuUTlOOTV1SDNjUDZLTXA3Z0MyTzc4SjRYSURiamt1QW1OcGprcnFDczZ6ZFpiMkE?oc=5" target="_blank">How To Back Up Your iPhone Or iPad Files To A USB Flash Drive</a> <font color="#6f6f6f">Engadget</font>
+- **OpenScreens: a remote desktop for Mac, iPhone and iPad - Adafruit** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxNMFdoUVp3b0VCQ2V6aWJnNG02d291Sl9DdlhGX1Zxd2hZa3pZMG5ucW5Gc1M1cWw5LUNFek52eTJKVmt1ZVN1R016d1lfbXJmMG9zeVZLbk00TVo2ZV9aZUM1Sl9MSi1JckoyUXpqTHlOenhmNGxrdVFJYkdsRlVMN29jVkt2MURhUTctbE81ZmNubU9TcVp5cS1hMTR5ZnZBb2VPYm5pNE5xX1BoUktHb2dEX3VkamNKcXVCMmdmLWlmc2FzTGw0OERfVXV6MVNJQ0hwb0NIZUF2UWNJa05Icm9oNklkZS04SW9sMnRPS2lPSGR1bDF0aVAxeTFaM21ScGczT3drbjN4NzR2b0dNUjFaaDlMZ0YxRWZWWUVOWTA4MDhIeDh2bmNuejVXa0xfT1dEbktVSVE?oc=5 · Published: 2026-11-30T21:55:34.000Z · Discovered: 2026-12-01T10:15:16.900Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiuAJBVV95cUxNMFdoUVp3b0VCQ2V6aWJnNG02d291Sl9DdlhGX1Zxd2hZa3pZMG5ucW5Gc1M1cWw5LUNFek52eTJKVmt1ZVN1R016d1lfbXJmMG9zeVZLbk00TVo2ZV9aZUM1Sl9MSi1JckoyUXpqTHlOenhmNGxrdVFJYkdsRlVMN29jVkt2MURhUTctbE81ZmNubU9TcVp5cS1hMTR5ZnZBb2VPYm5pNE5xX1BoUktHb2dEX3VkamNKcXVCMmdmLWlmc2FzTGw0OERfVXV6MVNJQ0hwb0NIZUF2UWNJa05Icm9oNklkZS04SW9sMnRPS2lPSGR1bDF0aVAxeTFaM21ScGczT3
+- **WhatsApp drops support for older iOS and iPadOS versions starting today - 9to5Mac** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1N5RHkwVHZoVGFvUjdXWlBIUThHb0R4R09mV2x5Y3Q1Q1d0cXcyMHMyM3E0cEMzWDVDbTNSVG5FdnBocGVIYUZrckdkaDdRT0RCVjRzRDk3NThGdFVlY3B3WUszTGFCaUZCVWFPV0lOcnZpS21jTDRTVU9MVFBLOXZCUGJwVFpLTGJPekl5UjdFMlA2SXlZSTUyalIwNXhIVEVkVUVn?oc=5 · Published: 2026-12-01T01:11:00.000Z · Discovered: 2026-12-01T10:15:15.831Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1N5RHkwVHZoVGFvUjdXWlBIUThHb0R4R09mV2x5Y3Q1Q1d0cXcyMHMyM3E0cEMzWDVDbTNSVG5FdnBocGVIYUZrckdkaDdRT0RCVjRzRDk3NThGdFVlY3B3WUszTGFCaUZCVWFPV0lOcnZpS21jTDRTVU9MVFBLOXZCUGJwVFpLTGJPekl5UjdFMlA2SXlZSTUyalIwNXhIVEVkVUVn?oc=5" target="_blank">WhatsApp drops support for older iOS and iPadOS versions starting today</a> <font color="#6f6f6f">9to5M
+- **Apple earnings: where the options market puts the price of the report - Saxo** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNamt4bmlMaUpmOWFvLVFhTG9LNkd4R2dpU0dNNnRRaG5udTBZZ3g2RjFmVFYzYjRSUjJWbS1sUHdiV2VCOXVoeTlXQnk1enNDaHhWZF9vZFBtbTdGZVBfTDQ5MVBrVWhIcElqdnAydGVCTEY5WGdpdmRzdnAwZ0ZxSzhGUU9uNUhuT3ZNQzROWlN1Y0RRX0VGMTRzOU8ycGdBWXRtRXZaV0VjczRTSnktNHhmRjlfbG5INks4alMyV2hDcGZnNEtuakx3?oc=5 · Published: 2026-10-28T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.873Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNamt4bmlMaUpmOWFvLVFhTG9LNkd4R2dpU0dNNnRRaG5udTBZZ3g2RjFmVFYzYjRSUjJWbS1sUHdiV2VCOXVoeTlXQnk1enNDaHhWZF9vZFBtbTdGZVBfTDQ5MVBrVWhIcElqdnAydGVCTEY5WGdpdmRzdnAwZ0ZxSzhGUU9uNUhuT3ZNQzROWlN1Y0RRX0VGMTRzOU8ycGdBWXRtRXZaV0VjczRTSnktNHhmRjlfbG5INks4alMyV2hDcGZnNEtuakx3?oc=5" target="_blank">Apple earnings: where the options market puts the price
+- **Apple shrugs off the tech sell-off – but can earnings justify the share price? - IG** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0lGbzBnbGNVdUs4V2o3RWZweHV6SEdxZi1BWnZra09udVVzM19EVHo0RGFSRkpYbHpfTFBtbnFZTEdoRHVxdDVwMWJYZTJVNnNGUXNib1F3YTBCR1ZZNTJhanJGelZMWElaZU92ay1YZHkzelhnaHkyYnZuODI5YTNBSEN5MXZLaXJneXYxVVIzSUFLalpyal9WaEhqNi1fQUdrdVhVdlNKLUlDVUViSWN5bEZ0WW55Q3JhLXk4Sy1LSGc?oc=5 · Published: 2026-10-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.440Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0lGbzBnbGNVdUs4V2o3RWZweHV6SEdxZi1BWnZra09udVVzM19EVHo0RGFSRkpYbHpfTFBtbnFZTEdoRHVxdDVwMWJYZTJVNnNGUXNib1F3YTBCR1ZZNTJhanJGelZMWElaZU92ay1YZHkzelhnaHkyYnZuODI5YTNBSEN5MXZLaXJneXYxVVIzSUFLalpyal9WaEhqNi1fQUdrdVhVdlNKLUlDVUViSWN5bEZ0WW55Q3JhLXk4Sy1LSGc?oc=5" target="_blank">Apple shrugs off the tech sell-off – but can earnings justify th
+- **Small move, big night: how the options market prices Apple earnings - Saxo** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVVwbkVLRnJITWhrWERZYUpoRlJHU2NNTndyaVYwRUQxc1c2WW1sYmdDOEMxWGs5X3UzNThZN3dQZkZhMUxuanlfbHlwZ25iY3lwdndRb05uX2doUGcwT2w4amE3dW1VLU80TnZyd2RNaDFONFpFbUFLX3FwUVZkRE9iQWJWUk54dm55dVRwOENmd3dFZTFLWGpnZVRJQ19PWUljeFZLWXJKMmJkaHhrdTJ6VkZHOGR4ZlVLOVBn?oc=5 · Published: 2026-07-28T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.654Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVVwbkVLRnJITWhrWERZYUpoRlJHU2NNTndyaVYwRUQxc1c2WW1sYmdDOEMxWGs5X3UzNThZN3dQZkZhMUxuanlfbHlwZ25iY3lwdndRb05uX2doUGcwT2w4amE3dW1VLU80TnZyd2RNaDFONFpFbUFLX3FwUVZkRE9iQWJWUk54dm55dVRwOENmd3dFZTFLWGpnZVRJQ19PWUljeFZLWXJKMmJkaHhrdTJ6VkZHOGR4ZlVLOVBn?oc=5" target="_blank">Small move, big night: how the options market prices Apple earnings</a>
+- **Apple earnings: where the options market puts the price of the report - Saxo** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPalp3c1BrMHUtZ19zY1FFTURzTFhPbV9pdmxjS3RMOWc0YTZwY3ZWNF83UEdaTlFESzBTVTliVlZxcDRQSlNoYk16UHp3MmNCb1dfMUdmSHhDZ19UaUF1ZVY5WVVPTEtLd2p5aFFRQ08wUUNFempNNFFBRjZwN1ZudC1QeU1rVEt1T0ExMWZKQ0Nmb3BGZzlMamg0QU5fczhkZ2EtOHFPOGRjdXBLVHZfcEpLS0Y0dzdYTkZrenF5aVA0Zw?oc=5 · Published: 2026-10-28T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.335Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPalp3c1BrMHUtZ19zY1FFTURzTFhPbV9pdmxjS3RMOWc0YTZwY3ZWNF83UEdaTlFESzBTVTliVlZxcDRQSlNoYk16UHp3MmNCb1dfMUdmSHhDZ19UaUF1ZVY5WVVPTEtLd2p5aFFRQ08wUUNFempNNFFBRjZwN1ZudC1QeU1rVEt1T0ExMWZKQ0Nmb3BGZzlMamg0QU5fczhkZ2EtOHFPOGRjdXBLVHZfcEpLS0Y0dzdYTkZrenF5aVA0Zw?oc=5" target="_blank">Apple earnings: where the options market puts the price of the re
+- **★ MacBook Pro Pricing and Configurations for M6, M5 Pro, and M5 Max** — Daring Fireball
+  - Link: https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max · Published: 2026-10-30T22:56:10.000Z · Discovered: 2026-12-01T10:15:42.951Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple’s dynamic configuration UI in their online store doesn’t hide or disguise the pricing or configuration options, but it doesn’t present all of the options at a glance. I find it useful to organize all of the configuration options into tables on a single page, and I figured it might be useful to share this now, before I finish writing my full thoughts on the redesigned hardware and displays fo
+- **Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau** — Daring Fireball
+  - Link: https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau · Published: 2026-11-24T23:41:23.000Z · Discovered: 2026-12-01T10:15:42.282Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Filipe Espósito, reporting for Engadget (after a long stint writing for 9to5Mac): The current iPhone 17e doesn’t have a camera bump — instead, the lens has a small protrusion and sits flush against the back of the phone, with the microphone and LED flash also embedded in cutouts directly in the rear glass. But according to CAD images seen by Engadget, Apple appears to be considering changing that 
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/put-an-ipad-mini-7-in-your-bag-while-its-120-off-and-just-479-for-cyber-monday · Published: 2026-11-30T17:05:02.000Z · Discovered: 2026-12-01T10:15:40.058Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The iPad mini 7 is now a whole $120 off This last-gen iPad mini would normally start at $599 for the entry-level 128GB version, but that's been slashed by 20% to just $479 across all four colors. Keep in mind that these prices can change at a moment's notice, and with Cyber Monday coming to a close tonight, there's no telling how long this deal will last. Buy iPad mini 7 for $479 Continue Reading 
+- **Apple TV just won prestigious award for hit drama series** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/apple-tv-just-won-prestigious-award-for-hit-drama-series · Published: 2026-11-25T21:04:00.000Z · Discovered: 2026-12-01T10:15:33.519Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple TV ( now $6.99/month for Black Friday ) won big at this year’s Emmy Awards thanks to Widow’s Bay , and this week at the International Emmys, the streamer triumphed again as Carême won the top Drama Series prize. more… ]]>
+- **9to5Mac Daily: November 25, 2026 – CarPlay Ultra update, iPad rumors** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/daily-november-25-2026 · Published: 2026-11-25T23:46:20.000Z · Discovered: 2026-12-01T10:15:33.435Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by LiberNovo : If you spend hours at your desk, LiberNovo’s dynamic ergonomic chairs are worth a look. The brand’s Black Friday and Cyber Monday campaign i
+- **Check out this beautiful wallpaper to celebrate the opening of the latest Apple Store** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/check-out-this-beautiful-wallpaper-to-celebrate-the-opening-of-the-latest-apple-store · Published: 2026-11-26T12:03:10.000Z · Discovered: 2026-12-01T10:15:33.350Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple has quietly announced the upcoming opening of its latest retail store in Hyderabad, India . Located at the Lakeshore Mall in Kukatpally, it opens at 5pm on Thursday, December 10. As is now usual, the company has created some exclusive wallpaper to mark the event, and you can download it for iPhone, iPad, and Mac … more… ]]>
+- **9to5Mac Daily: November 26, 2026 – Tech we’re thankful for** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/daily-november-26-2026 · Published: 2026-11-26T18:06:20.000Z · Discovered: 2026-12-01T10:15:33.202Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by LiberNovo : If you spend hours at your desk, LiberNovo’s dynamic ergonomic chairs are worth a look. The brand’s Black Friday and Cyber Monday campaign i
+- **9to5Mac Overtime 092: The obvious answer is AirPods Pro 3** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3 · Published: 2026-11-27T15:31:45.000Z · Discovered: 2026-12-01T10:15:32.948Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: On this week’s Overtime, we talk Magic Mouse vs. MX Master, the smart glasses everyone keeps asking about, and what Jeff found when he tested the HomePod mini 2’s latency. Then we get into the best Black Friday Apple deals, like AirPods Pro 3 for $149 and why you should skip the MacBook Neo for a $999 MacBook Air . Sponsored by Memoket : Memoket Gem is an AI wearable that slots beside your Apple W
+- **9to5Mac Daily: November 27, 2026 – MacBook Air overhaul rumors, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/daily-november-27-2026 · Published: 2026-11-27T20:01:59.000Z · Discovered: 2026-12-01T10:15:32.671Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by LiberNovo : If you spend hours at your desk, LiberNovo’s dynamic ergonomic chairs are worth a look. The brand’s Black Friday and Cyber Monday campaign i
+- **Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-3-macbook · Published: 2026-11-28T13:26:54.000Z · Discovered: 2026-12-01T10:15:32.485Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The official Amazon Black Friday sale has now transitioned to the official Cyber Monday Weekend event , and the Apple deals are still soaring. Alongside AirPods Pro 3 at the fantastic $100 off and AirPods Max at $130 off , we also still have the Apple Watch Series 12 lineup at $100 off , the just-released OLED iPad mini (A20 Pro) at $100 off , and the latest 2026 AirTag 2 at the $18 all-time low T
+- **iPhone Duo display cracks on camera as Apple shifts fix to repairs - Notebookcheck** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnFZbHE3Y1ZIQms2YUJXRVN0UGxvOXRZVzRrYXhqM0ctWldIRlg2V1JOZW5JQWVKVDBMdVhLUU1URjZDOWQ0SElfRFZ5UjItc1RKVTM3RTViMWJjTzg1ZGNzbDZ3bWx2UldJdFp2M2pwVVJMUzFjYmNxbVIxdkE5MjNneUJTalpMZWFyS2lrQmIwUl8yRFFNeEpTS1NiamdRQlBhLUlIMDZkUzhYV0Y1ZQ?oc=5 · Published: 2026-11-29T14:43:00.000Z · Discovered: 2026-12-01T10:15:17.110Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnFZbHE3Y1ZIQms2YUJXRVN0UGxvOXRZVzRrYXhqM0ctWldIRlg2V1JOZW5JQWVKVDBMdVhLUU1URjZDOWQ0SElfRFZ5UjItc1RKVTM3RTViMWJjTzg1ZGNzbDZ3bWx2UldJdFp2M2pwVVJMUzFjYmNxbVIxdkE5MjNneUJTalpMZWFyS2lrQmIwUl8yRFFNeEpTS1NiamdRQlBhLUlIMDZkUzhYV0Y1ZQ?oc=5" target="_blank">iPhone Duo display cracks on camera as Apple shifts fix to repairs</a> <font color="#6f6f
+- **Cyber Monday brings record-low phone prices and cell plans up to 50% off - Business Insider** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHhiYTdBUXJ1NTBJSEFyYzhZaFZxSDNnNjdwX25GSFBvV2xCYnlyZkJVTXNLajR4NHRjTUo1dTRlT2ZjUGk0XzZIUWNrTHhEMWVuOG1JUnJTNEdQTFRQOW4xNThNdUtMSWhNNDRSRGhYblRkT0NGdjFhbV9YWU5IdjdiT1dDbHVuV0lsd0xB?oc=5 · Published: 2026-12-01T02:47:00.000Z · Discovered: 2026-12-01T10:15:17.063Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHhiYTdBUXJ1NTBJSEFyYzhZaFZxSDNnNjdwX25GSFBvV2xCYnlyZkJVTXNLajR4NHRjTUo1dTRlT2ZjUGk0XzZIUWNrTHhEMWVuOG1JUnJTNEdQTFRQOW4xNThNdUtMSWhNNDRSRGhYblRkT0NGdjFhbV9YWU5IdjdiT1dDbHVuV0lsd0xB?oc=5" target="_blank">Cyber Monday brings record-low phone prices and cell plans up to 50% off</a> <font color="#6f6f6f">Business Insider</font>
+- **If Apple killed the iPhone tomorrow, Google might be the first to celebrate - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPNndESks4bWwtRnZubUdrNnVLT3R5am9TbGZ1YVNiWXpLTTNFUUZMTU1YalBtaEpQNWRJY1hjM1RBT2pMN3BMOFg0aEJyWUZiQXB2bldVSnRQa2k2TkY1QUwzaFFreFNEMFRKU1dBdTRQbWdtX215SEptTG1ldzZmSQ?oc=5 · Published: 2026-11-30T09:19:16.000Z · Discovered: 2026-12-01T10:15:17.050Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPNndESks4bWwtRnZubUdrNnVLT3R5am9TbGZ1YVNiWXpLTTNFUUZMTU1YalBtaEpQNWRJY1hjM1RBT2pMN3BMOFg0aEJyWUZiQXB2bldVSnRQa2k2TkY1QUwzaFFreFNEMFRKU1dBdTRQbWdtX215SEptTG1ldzZmSQ?oc=5" target="_blank">If Apple killed the iPhone tomorrow, Google might be the first to celebrate</a> <font color="#6f6f6f">PhoneArena</font>
+- **iPhone 20 Pro video gives us our best look at Apple’s bezel-free flagship - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVB6RTJpZW1sZFFZOEhCRDZheEdSMVNVdEkyVUZaRWlDeWVTN2F3aEs1TjVJOXdMUTIwbFluWmVOYnBUQl9YdklqU3MwR0k2RDdfbkVSaE95SEdsamd3Y1pWeGZDaVhFSVd3clRoRFB6cDNxbzZzMFRkc3NEdGtVTXBsOUpSQU1hdFIwdHFsR1V3QklQUEtXa2p2cWlkTGV6Wmc?oc=5 · Published: 2026-11-30T01:09:10.000Z · Discovered: 2026-12-01T10:15:16.996Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVB6RTJpZW1sZFFZOEhCRDZheEdSMVNVdEkyVUZaRWlDeWVTN2F3aEs1TjVJOXdMUTIwbFluWmVOYnBUQl9YdklqU3MwR0k2RDdfbkVSaE95SEdsamd3Y1pWeGZDaVhFSVd3clRoRFB6cDNxbzZzMFRkc3NEdGtVTXBsOUpSQU1hdFIwdHFsR1V3QklQUEtXa2p2cWlkTGV6Wmc?oc=5" target="_blank">iPhone 20 Pro video gives us our best look at Apple’s bezel-free flagship</a> <font color="#6f6f6f">PhoneAre
+- **Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOemNrS3dEbHZXQ1FLN2VhSWdsSFVHUkVkMHdudThqUDBlSU9jVVhlb1dyX2pVRWhGbnBsT1lzUWVHNTNfdW1SanJZaFV0THcycWUxc193MzA1dmg5NlRiUmlIT2JUcHpQRUZCNTR0Wk41bFEwUk5Hb0xlemkyUHZEWmdPV3VNa0VfdVBnelJhSzJkdjYxOVFxVVJKcXBfVWE0UzA1T2c2MnVBTVJscjVScFU2RlcxQi1PcUZtS19wdTFIN2ZXdllXWmtB?oc=5 · Published: 2026-11-29T19:05:27.000Z · Discovered: 2026-12-01T10:15:16.981Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOemNrS3dEbHZXQ1FLN2VhSWdsSFVHUkVkMHdudThqUDBlSU9jVVhlb1dyX2pVRWhGbnBsT1lzUWVHNTNfdW1SanJZaFV0THcycWUxc193MzA1dmg5NlRiUmlIT2JUcHpQRUZCNTR0Wk41bFEwUk5Hb0xlemkyUHZEWmdPV3VNa0VfdVBnelJhSzJkdjYxOVFxVVJKcXBfVWE0UzA1T2c2MnVBTVJscjVScFU2RlcxQi1PcUZtS19wdTFIN2ZXdllXWmtB?oc=5" target="_blank">Apple going all in with the iPhone 20 Pro will be far f
+- **My Galaxy S24 Ultra's S Pen does 6 things the iPhone Duo's Apple Pencil can't even touch - Android Police** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQZzhlbEYwUjI2RE4xS2xLRHVFUHVjSERNelEwNTR3YmptbTM1WS00Y09vUlNhaFVJVy13YlBUUG1hNFRTMk5Gb21CM0pzczZXOU9oa0tTcTlfalB2dGREQUhWTmY3Sjh5cGk2dnFvUHpBd2hYMUowN3hxaWdlMmdCOE1rOEhnU1UtV1E?oc=5 · Published: 2026-11-29T22:09:10.000Z · Discovered: 2026-12-01T10:15:16.948Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQZzhlbEYwUjI2RE4xS2xLRHVFUHVjSERNelEwNTR3YmptbTM1WS00Y09vUlNhaFVJVy13YlBUUG1hNFRTMk5Gb21CM0pzczZXOU9oa0tTcTlfalB2dGREQUhWTmY3Sjh5cGk2dnFvUHpBd2hYMUowN3hxaWdlMmdCOE1rOEhnU1UtV1E?oc=5" target="_blank">My Galaxy S24 Ultra's S Pen does 6 things the iPhone Duo's Apple Pencil can't even touch</a> <font color="#6f6f6f">Android Police</font>
+- **Apple Shifts iPhone Duo Crack Policy From Full Replacement to Component Repairs - BigGo Finance** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE5LN1NyLXBiUEQ0TzV0aU5seXdES1VlY2Q3c2Jtdm0wYk93WDFMRmZ0RElfTWVmSDluRVRTa0FfMjlRZ1cxYW45QVdHaEFuQXg2ZGdxNVcwOVBRYU0wc2c0SFF0elZzdk9Qci15bG5NdFN4dWVSVEE?oc=5 · Published: 2026-11-29T23:05:00.000Z · Discovered: 2026-12-01T10:15:16.192Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5LN1NyLXBiUEQ0TzV0aU5seXdES1VlY2Q3c2Jtdm0wYk93WDFMRmZ0RElfTWVmSDluRVRTa0FfMjlRZ1cxYW45QVdHaEFuQXg2ZGdxNVcwOVBRYU0wc2c0SFF0elZzdk9Qci15bG5NdFN4dWVSVEE?oc=5" target="_blank">Apple Shifts iPhone Duo Crack Policy From Full Replacement to Component Repairs</a> <font color="#6f6f6f">BigGo Finance</font>
+- **Apple reportedly changing how it will treat broken iPhone Duo units moving forward - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOTDA4S1FEOUFNVTFxcVhGRDFzQVFSLVpxMm5qUklRaXJPZldGdG5rR0VlbTRabkxoemJSWjJDMmVlY1ZzTUJzb0pnbjN2RTg4d3RNSi1DSXFLMjRBUmNRZWxzMGQweDZNdHZISGotZGpsRDg1YjQwWTAtcFdONlZHbk9zMF9OUzc2emR3Sk5qZGYwREFKUWFHdDFsSWt0UQ?oc=5 · Published: 2026-11-29T03:23:48.000Z · Discovered: 2026-12-01T10:15:16.177Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOTDA4S1FEOUFNVTFxcVhGRDFzQVFSLVpxMm5qUklRaXJPZldGdG5rR0VlbTRabkxoemJSWjJDMmVlY1ZzTUJzb0pnbjN2RTg4d3RNSi1DSXFLMjRBUmNRZWxzMGQweDZNdHZISGotZGpsRDg1YjQwWTAtcFdONlZHbk9zMF9OUzc2emR3Sk5qZGYwREFKUWFHdDFsSWt0UQ?oc=5" target="_blank">Apple reportedly changing how it will treat broken iPhone Duo units moving forward</a> <font color="#6f6f6f">Phon
+- **Apple chose the wrong upgrade for the iPhone 18 Pro - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDRHSWFzRk9kalYyWUVtR00wbEotVWpEOG5TN2dQRW1QMGo0T3I1Smg2Y0pWWWR0TnZMWXZjb2MzX1p4NUp5OUtnNi10b01uWHQtT0VTY1NBQ0h3UGZSWHdaTTlCemVoWmw3ajlTUnIyUzJUZ3FUQnhUTWRobmd1RWlKbGlvNFF4bDRVOWJSNm02bG9VMXlR?oc=5 · Published: 2026-11-29T18:22:41.000Z · Discovered: 2026-12-01T10:15:16.164Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDRHSWFzRk9kalYyWUVtR00wbEotVWpEOG5TN2dQRW1QMGo0T3I1Smg2Y0pWWWR0TnZMWXZjb2MzX1p4NUp5OUtnNi10b01uWHQtT0VTY1NBQ0h3UGZSWHdaTTlCemVoWmw3ajlTUnIyUzJUZ3FUQnhUTWRobmd1RWlKbGlvNFF4bDRVOWJSNm02bG9VMXlR?oc=5" target="_blank">Apple chose the wrong upgrade for the iPhone 18 Pro</a> <font color="#6f6f6f">PhoneArena</font>
+- **Report: Apple to offer the iPhone 20 Pro in a special ceramic version - GSMArena.com news - GSMArena.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQblVKODdfbHhTTGUwYkFqVURLU1dNU3phY3g4dFREbTFBaXFUYVBvX251MGhCTmUxZ1A5SEhJZW1TbDNxRkNzLXBxMVRNbzFKZExOOS1iTTFINFJrYzlNcFNsaU5hVmR1YjNFTTVzY3J5bzh4QjRpTzFYcjFyZmJobW9EaEhJXzk5TTdCRDRqNmVONE5yOU5xT1BaUGJ4Z3l2UHA0aU1TZGQ5elo20gGoAUFVX3lxTE04VHlyalJLVWhNS3lMdGRrZ2FkUUFmS3NhSGU3U2xHNnRMMzhXZ0x6aElydmtTTjg1d25Fd3RzRlFOdkZUWmVDRzVDZlhQa1praXRTcFRibXlkWUxXcXIzT0o0amN0YUxTR3NwaEUzaDJOOTNDZm1FSV93bF9ZYmJqZl9WSW9qeW9KSWVBREZQRUpvNnVYOVJlZDdpcU04UDhrSFUwQjhlaw?oc=5 · Published: 2026-11-28T18:09:02.000Z · Discovered: 2026-12-01T10:15:16.101Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQblVKODdfbHhTTGUwYkFqVURLU1dNU3phY3g4dFREbTFBaXFUYVBvX251MGhCTmUxZ1A5SEhJZW1TbDNxRkNzLXBxMVRNbzFKZExOOS1iTTFINFJrYzlNcFNsaU5hVmR1YjNFTTVzY3J5bzh4QjRpTzFYcjFyZmJobW9EaEhJXzk5TTdCRDRqNmVONE5yOU5xT1BaUGJ4Z3l2UHA0aU1TZGQ5elo20gGoAUFVX3lxTE04VHlyalJLVWhNS3lMdGRrZ2FkUUFmS3NhSGU3U2xHNnRMMzhXZ0x6aElydmtTTjg1d25Fd3RzRlFOdkZUWmVDRzVDZlhQa1praXRTcF
+- **T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free - Mashable** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE9fLVB6MmtIS29Ed09hQ1ZXQ1JMZjlBUXFpbVlZdjlPQlNuYTdJUEhra2NCWUtLUnc4eXRfTk5HTHBOTmdSTERGc244bUphWkpaWUR3c3AzTjNCN1ZraXNmenN0YUJSYnVfcW01N2JZcm5TT2RDZzd5Rm9B?oc=5 · Published: 2026-11-30T08:18:43.000Z · Discovered: 2026-12-01T10:15:15.950Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9fLVB6MmtIS29Ed09hQ1ZXQ1JMZjlBUXFpbVlZdjlPQlNuYTdJUEhra2NCWUtLUnc4eXRfTk5HTHBOTmdSTERGc244bUphWkpaWUR3c3AzTjNCN1ZraXNmenN0YUJSYnVfcW01N2JZcm5TT2RDZzd5Rm9B?oc=5" target="_blank">T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free</a> <font color="#6f6f6f">Mashable</font>
+- **Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL - GSMArena.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNU1ZbDNzSFpwQ21KNXA0Zy1TLVR1UG15cXRUbllXOFVEa3hEQUY1VDFQbDJfRGZWWXZVSXNqYnNZczZhNERqZFAzT3Q0bndNUmExUjdmdHhsUFlkY1ljTFNPcUg1MFVQbW44VlZ1WHU0WmdYUkdtY0QzS1BUR3VwQnFMVm9IM1N5Y2pHVFdjTlFTUTZuRnlBTGw4OUM0TktkdWZSWWVaZTkzdw?oc=5 · Published: 2026-11-27T20:03:01.000Z · Discovered: 2026-12-01T10:15:15.921Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNU1ZbDNzSFpwQ21KNXA0Zy1TLVR1UG15cXRUbllXOFVEa3hEQUY1VDFQbDJfRGZWWXZVSXNqYnNZczZhNERqZFAzT3Q0bndNUmExUjdmdHhsUFlkY1ljTFNPcUg1MFVQbW44VlZ1WHU0WmdYUkdtY0QzS1BUR3VwQnFMVm9IM1N5Y2pHVFdjTlFTUTZuRnlBTGw4OUM0TktkdWZSWWVaZTkzdw?oc=5" target="_blank">Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL</a> <font color="#6f6f6f">GSMArena.com</font>
+- **Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens - MacRumors** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWRacDhzZlBGT0g0dE1yVnVWcHhCZFM5UXctbkxCWnNlaVhBM0JySlVJOFd3MEZLelNqNVB5bVNralNHdjlDT29KaU1hUmw4ajQyNW1Nc3FMalNqdi11djdLMFF0dFN2ZDUtQjA3ckMtcTlQSnAwbWZSRkdNQzk4RW5wVThLUUFN?oc=5 · Published: 2026-11-28T23:50:03.000Z · Discovered: 2026-12-01T10:15:15.730Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWRacDhzZlBGT0g0dE1yVnVWcHhCZFM5UXctbkxCWnNlaVhBM0JySlVJOFd3MEZLelNqNVB5bVNralNHdjlDT29KaU1hUmw4ajQyNW1Nc3FMalNqdi11djdLMFF0dFN2ZDUtQjA3ckMtcTlQSnAwbWZSRkdNQzk4RW5wVThLUUFN?oc=5" target="_blank">Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens</a> <font color="#6f6f6f">MacRumors</font>
+- **Entertainment - Services - Apple** — Apple Services page
+  - Link: https://www.apple.com/services · Published: date not stated · Discovered: 2026-12-01T10:15:48.236Z
+  - Status: verified · Credibility 90 · Evidence 60
+  - Snippet: Apple Store Mac iPad iPhone Watch Vision AirPods Home Entertainment Accessories Support 0 + Apple One Apple TV Apple Music Apple Arcade Apple Fitness+ Apple News+ Apple Podcasts Apple Books Meet the A-list of entertainment. Award&#x2011;winning movies. Binge&#x2011;worthy shows. Your favorite music mastered in Spatial Audio. The most epic collection of mobile games. And the world&rsquo;s largest l
+- **Apple export earnings more than double in Nepal's Humla district - FreshPlaza** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0VlTmd5Zml6ZVRRQXZlVFdULWU5T1ZiNnFOWnlDZGZ1S2tqVjNMZ0tRNTN5aVRmdUdjV2J5eFVTbnROQ2FHeGg2UUV6eW5rMV9SZy1GbDRKYTdKWnBTTjk2S3pGUGhTQVIwa3FHWXhtWmt5NXZGQ183eDNEWExjb21UU2c0MXp2Z0N3ZHBGdnVidXBTZzBYeWVycGx6X1B1bVg0eG9UZmdjRFZwNVpGS0FLRzItaURCU3gzMlJfOA?oc=5 · Published: 2026-11-30T18:22:30.000Z · Discovered: 2026-12-01T10:15:44.983Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0VlTmd5Zml6ZVRRQXZlVFdULWU5T1ZiNnFOWnlDZGZ1S2tqVjNMZ0tRNTN5aVRmdUdjV2J5eFVTbnROQ2FHeGg2UUV6eW5rMV9SZy1GbDRKYTdKWnBTTjk2S3pGUGhTQVIwa3FHWXhtWmt5NXZGQ183eDNEWExjb21UU2c0MXp2Z0N3ZHBGdnVidXBTZzBYeWVycGx6X1B1bVg0eG9UZmdjRFZwNVpGS0FLRzItaURCU3gzMlJfOA?oc=5" target="_blank">Apple export earnings more than double in Nepal's Humla district</a> 
+- **What Has Apple Stopped Talking About? - Trefis** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQem5wRlJZQlRpUFhJSmZTYjJhUGh3VDNLUTFlMjRoV2tObVdQNm16TUxfVlZMNE1pOXRCZGZLbjVndTg4c2Y4eURGR0FPWGFTd2ZzeEZOMHFsTXFZd19BbjBVY3Z1S2pBRm5JckxlZnZuR0pXR2RNVUJoY0ZobzkxSmR1cHNuaEdwZUc1WGRoTVZZd1BIY1QyUFNfTmZVQQ?oc=5 · Published: 2026-11-30T12:32:35.000Z · Discovered: 2026-12-01T10:15:44.960Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQem5wRlJZQlRpUFhJSmZTYjJhUGh3VDNLUTFlMjRoV2tObVdQNm16TUxfVlZMNE1pOXRCZGZLbjVndTg4c2Y4eURGR0FPWGFTd2ZzeEZOMHFsTXFZd19BbjBVY3Z1S2pBRm5JckxlZnZuR0pXR2RNVUJoY0ZobzkxSmR1cHNuaEdwZUc1WGRoTVZZd1BIY1QyUFNfTmZVQQ?oc=5" target="_blank">What Has Apple Stopped Talking About?</a> <font color="#6f6f6f">Trefis</font>
+- **Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next? - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5 · Published: 2026-11-30T12:56:21.000Z · Discovered: 2026-12-01T10:15:44.938Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5" target="_blank">Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/apple-faces-another-app-store-antitrust-fight-this-time-in-chile · Published: 2026-11-27T15:30:18.000Z · Discovered: 2026-12-01T10:15:40.480Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Chile seeks $80 million fine over Apple's iOS restrictions On Friday, Chile's competition regulator asked the country's antitrust court to fine Apple approximately $80 million over alleged anticompetitive practices. The regulator also seeks corrective measures addressing Apple's restrictions on app distribution and in-app payments on iOS. Reuters reports Chile's National Economic Prosecutor's Offi
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/wines-native-runtime-update-leaves-rosetta-2-behind · Published: 2026-11-30T12:44:51.000Z · Discovered: 2026-12-01T10:15:40.208Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Silicon Macs faster, and better. Wine lets gamers play Windows games on Mac Games have high demands of the hardware that it runs on, and Wine does its best to cope. However, in the latest update to the tool, gamers should see an improvement when playing on their Mac . Wine 11.23 has been released , with the key feature being support for ARM64 macOS . That means it's now an app that can run n
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security · Published: 2026-11-30T18:41:36.000Z · Discovered: 2026-12-01T10:15:40.038Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Anthropic makes Claude. AI has become an essential tool for online criminals, especially due to the ability to find and use vulnerabilities that are extremely difficult to uncover by humans. A big example was the discovery Anthropic's Mythos AI model managed to get past security processes in macOS back in May. With that in mind, Anthropic is making a move to fix things. Continue Reading on AppleIn
+- **M6 iMac Cyber Monday sale knocks up to $100 off at Amazon** — Macworld
+  - Link: https://www.macworld.com/article/3291279/m6-imac-cyber-monday-sale-knocks-up-to-100-off-at-amazon.html · Published: 2026-11-30T14:55:22.000Z · Discovered: 2026-12-01T10:15:38.174Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld The M6 iMac is $100 off at Amazon View Deal Apple’s iMac might not be as popular as it once was, but it’s still the best all-in-one out there, with a 24-inch display, keyboard, and mouse, a speedy processor, and lots of expansion. It’s a great holiday gift for the family and an ideal computer for a home office or a dorm—anywhere you want a large screen and a fast Mac but don’t necessarily
+- **The black M6 MacBook Pro with a bonus 96W charger is a whopping $420 off today** — Macworld
+  - Link: https://www.macworld.com/article/3301984/the-black-m6-macbook-pro-with-a-bonus-96w-charger-is-a-whopping-420-off-today.html · Published: 2026-11-30T18:02:22.000Z · Discovered: 2026-12-01T10:15:38.137Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Save $400 on the M6 MacBook Pro View Deal For the prosumer who needs a little more from a laptop than what the MacBook Air offers, Apple’s M6 MacBook Pro more than fits the bill. Its M6 chip is faster than the MacBook Air’s M5, and the MacBook Pro offers a better display and has more ports. However, it’s much pricier than the MacBook Air, starting at $1,999. But you’re in luck, because B&
+- **Latest macOS beta: What’s new and should you install it?** — Macworld
+  - Link: https://www.macworld.com/article/671123/should-i-install-macos-beta-latest-version.html · Published: 2026-11-30T21:07:00.000Z · Discovered: 2026-12-01T10:15:38.113Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Apple released macOS 27 Golden Gate on September 14, 2026, but development hasn’t stopped. The latest update, macOS 27.2, became publicly available on October 26, completing its beta cycle. The newest beta is macOS 27.3. The developer beta became available on November 3, 2026. The public beta became available a few days later. Developer beta 2 was released on November 16, 2026. Beta relea
+- **Apple Music Replay 2026 Now Fully Available** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available · Published: 2026-11-30T15:39:22.000Z · Discovered: 2026-12-01T10:15:36.008Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: announced that the full Apple Music Replay 2026 experience is now available, allowing you to reflect on your listening habits over the past year. Apple Music already offers monthly Replay playlists throughout the year, but this full year-end experience provides a lot more information. There are two main components of the Replay 2026 experience. First, there is a full year-end playlist containing t
+- **Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3 · Published: 2026-11-30T21:35:00.000Z · Discovered: 2026-12-01T10:15:35.833Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Registered developers can download the betas through the Settings app on each device. Two new Audio Intelligence features are coming to the Apple Watch Series 12 and Apple Watch Ultra 4 in watchOS 27.3. Live Rewind will allow users to double-press the Digital Crown to get a transcription of what was said in the last 15 seconds, while Siri Recap will turn conversations users have had during the day
+- **Judge orders Apple to produce 3,200 documents in Epic Games dispute** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute · Published: 2026-11-26T19:52:24.000Z · Discovered: 2026-12-01T10:15:33.184Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: A federal judge has ordered Apple to produce a random sample of 3,200 documents for Epic Games to review, following Epic’s allegations that Apple improperly withheld more than 122,000 documents related to its proposed App Store commissions. Here are the details. more… ]]>
+- **These are the best Mac Black Friday deals** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/mac-black-friday-deals-roundup · Published: 2026-11-27T13:53:28.000Z · Discovered: 2026-12-01T10:15:32.992Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: We have now made our way to the Black Friday main event , with Amazon’s biggest sale of the year delivering an incredible $100 price drop on AirPods Pro 3 , but the MacBook deals are going crazy here today too, folks. We have M5 MacBook Air at a wild $400 off the list and MacBook Neo at $100 off with deals starting from $599 , but Amazon has also dropped the price even lower on both the brand new 
+- **Here are the best Black Friday iPad deals** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/here-are-the-best-black-friday-ipad-deals · Published: 2026-11-27T18:03:10.000Z · Discovered: 2026-12-01T10:15:32.771Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The official Amazon Black Friday sale is flying right now with a bananas deal on AirPods Pro 3 at $100 off , an equally wild $400 off M5 MacBook Air , and now even lower prices on the new M6 MacBook Pro at $250 off , but there are some solid iPad discounts live today too. While perhaps not as eventful as the Mac discounts for some, we are still talking about the best price ever on the brand new OL
+- **Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only** — 9to5Mac
+  - Link: https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live · Published: 2026-11-30T08:01:46.000Z · Discovered: 2026-12-01T10:15:32.226Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The official 2026 Amazon Cyber Monday main event is now live ! This is it, the final 24-hours of the biggest deal season of the year has arrived and the clock starts ticking now. With AirPods Pro 3 now live again at a wild $100 off , crazy $400 price drops on M5 MacBook Air , the now even lower deal on the 2026 AirPods Max 2 at $150 off , and MacBook Neo at $599 ($100 off), today might very well b
+- **Apple Music Replay 2026 now available: Highlight Reel, new data, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel · Published: 2026-11-30T15:50:00.000Z · Discovered: 2026-12-01T10:15:32.012Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The full-year Apple Music Replay 2026 recap is now available . Starting today, you can view a Highlight Reel recapping your top artists, songs, albums, and more for 2026. You can view it on the Apple Music website and in the “Home” tab of the Music app. more… ]]>
+- **Apple reportedly moves away from unit replacements for cracked iPhone Duo displays** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays · Published: 2026-11-30T19:58:44.000Z · Discovered: 2026-12-01T10:15:31.810Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue. Here are the details. more… ]]>
+- **Report: Researchers uncover spyware disguised as a diagnostics app on the App Store** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store · Published: 2026-11-30T20:45:27.000Z · Discovered: 2026-12-01T10:15:31.791Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: 404 Media reports that Apple has removed an app from the App Store after security researchers discovered that it contained spyware capable of recording ambient audio, tracking users’ locations, and more. Here are the details. more… ]]>
+- **Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out · Published: 2026-11-30T21:41:38.000Z · Discovered: 2026-12-01T10:15:31.703Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third developer RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. Here are the details. more… ]]>
+- **macOS 27.3 beta 3 now available, here’s what&#8217;s coming** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming · Published: 2026-11-30T21:51:10.000Z · Discovered: 2026-12-01T10:15:31.683Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple is rolling out the third developer beta for macOS 27.3, ahead of next month’s official release. Here are the details. more… ]]>
+- **Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3 · Published: 2026-11-30T22:39:33.000Z · Discovered: 2026-12-01T10:15:31.663Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: With today’s release of iOS 27.3 beta 3 and audioOS 27.3 beta 3, Apple has finally enabled Siri AI support on the HomePod mini 2, just over a month after the device hit stores. Here are the details. more… ]]>
+- **MacBook Neo vs MacBook Air: Which should you buy right now?** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/macbook-air-vs-macbook-neo-buying-guide · Published: 2026-11-30T23:46:31.000Z · Discovered: 2026-12-01T10:15:31.563Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple’s Mac lineup is stronger than ever this year, largely thanks to the new MacBook Neo. If you’re deciding between the MacBook Neo and the MacBook Air this holiday season, here’s everything you need to know. MacBook Neo 256GB: $599 (Reg. $699) MacBook Neo 512GB with Touch ID: $699 (Reg. $799) 13-inch M5 MacBook Air: Up to $400 off 15-inch M5 MacBook Air: Up to $400 off more… ]]>
+- **Apple Plans Daily Limits for AI Features in iOS 27.3 - Tempo.co English** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXFPSEhUc0FOS1RHTkxBSXM2MzB2SHV2aFFuN1JGeHZNWlZzTkRxWGNwTmFCN3JBYzhrUUprUGFWM3ROMkphT1hrdXd6ZlcybWxyWnR1bjNiaXVEYm01N3FNY1ZGQUNncEVYRGg5NUUtX29ncVNsQ01XSktHQ21OS1pMZEVaVVNkRkJ4Q3RB?oc=5 · Published: 2026-12-01T03:12:10.000Z · Discovered: 2026-12-01T10:15:17.264Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXFPSEhUc0FOS1RHTkxBSXM2MzB2SHV2aFFuN1JGeHZNWlZzTkRxWGNwTmFCN3JBYzhrUUprUGFWM3ROMkphT1hrdXd6ZlcybWxyWnR1bjNiaXVEYm01N3FNY1ZGQUNncEVYRGg5NUUtX29ncVNsQ01XSktHQ21OS1pMZEVaVVNkRkJ4Q3RB?oc=5" target="_blank">Apple Plans Daily Limits for AI Features in iOS 27.3</a> <font color="#6f6f6f">Tempo.co English</font>
+- **Apple just brought back (RED), months after it vanished from the Apple Store - Notebookcheck** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWZZZm1lN09qNTlESGdEbVF1WUxKeGFDZ3JiN21JaG92eXZNM2R6N3hoZV9wOU9qcW9HWW5yaVdSTkVVVFFhUVR5TmdQY2hka2Z3b3BXZ3c4ZWt4eklrR3dTTlFqaXJ1OEhDYmlFbmRoWGFMSF9fMlNta0t5SWprM29rWlV6VlQ3VUhLaDRwenRwNlotcDd2UHRUZTZSTWZQRG02RGUzLWNDUHNYbnIzOGJhYV9taGV2Q2c?oc=5 · Published: 2026-11-30T18:14:00.000Z · Discovered: 2026-12-01T10:15:17.098Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWZZZm1lN09qNTlESGdEbVF1WUxKeGFDZ3JiN21JaG92eXZNM2R6N3hoZV9wOU9qcW9HWW5yaVdSTkVVVFFhUVR5TmdQY2hka2Z3b3BXZ3c4ZWt4eklrR3dTTlFqaXJ1OEhDYmlFbmRoWGFMSF9fMlNta0t5SWprM29rWlV6VlQ3VUhLaDRwenRwNlotcDd2UHRUZTZSTWZQRG02RGUzLWNDUHNYbnIzOGJhYV9taGV2Q2c?oc=5" target="_blank">Apple just brought back (RED), months after it vanished from the Apple Store
+- **Apple Calendar Users Are Getting Two New Features With iOS 27.3 - Engadget** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5uZnVXaWs4eWxtblN5c1VGcE1wUVRqZE1sdkl1cWtySEU3WGoycTFhVEtDdFJhSDdsdnNKamRZNHBvM2JVR3R4RlFWX2JXN0pQSVN4WExoUTN4YnRZdGFCc1VlUVlITHFBMmxGMWxJZkNaRkQ1QVVaOFh3?oc=5 · Published: 2026-11-30T21:00:00.000Z · Discovered: 2026-12-01T10:15:15.714Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5uZnVXaWs4eWxtblN5c1VGcE1wUVRqZE1sdkl1cWtySEU3WGoycTFhVEtDdFJhSDdsdnNKamRZNHBvM2JVR3R4RlFWX2JXN0pQSVN4WExoUTN4YnRZdGFCc1VlUVlITHFBMmxGMWxJZkNaRkQ1QVVaOFh3?oc=5" target="_blank">Apple Calendar Users Are Getting Two New Features With iOS 27.3</a> <font color="#6f6f6f">Engadget</font>
+- **Official Apple Support** — Apple Support
+  - Link: https://support.apple.com/ · Published: date not stated · Discovered: 2026-12-01T10:15:14.055Z
+  - Status: verified · Credibility 90 · Evidence 60
+  - Snippet: Apple Store Mac iPad iPhone Watch Vision AirPods Home Entertainment Accessories Support 0 + Apple Support Need help? Start here.
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/2027-product-launches-and-beyond-on-the-appleinsider-podcast · Published: 2026-11-27T12:04:04.000Z · Discovered: 2026-12-01T10:15:40.516Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple HomeView powered by a battery on display in the AppleInsider Podcast Jensen Huang is back as the CEO of Nvidia after the US President intervened with the board's decision. While it's a company completely divorced from Apple, all of these controversies will directly impact Apple. The iPhone 18, iPhone 18e, and iPhone Air 2 are coming in early 2027 alongside several other products. The new iPh
+- **macOS 27.3 adds three new Mac features, here&#8217;s what&#8217;s coming** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming · Published: 2026-11-27T16:53:06.000Z · Discovered: 2026-12-01T10:15:32.831Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: macOS 27.3 is launching next month alongside iOS 27.3 and more, and it includes a variety of new features for Mac users. Here are three macOS 27.3 features coming soon. more… ]]>
+- **Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile · Published: 2026-11-27T20:31:12.000Z · Discovered: 2026-12-01T10:15:32.651Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Chile’s national competition authority, Fiscalía Nacional Económica (FNE), has filed an antitrust lawsuit against Apple, accusing the company of abusing its dominant position in iOS app distribution and in-app purchases. Here are the details. more… ]]>
+- **WhatsApp will stop working on older iPhones and iPads from today, check full list here - India Today** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNczVXWXFmWGFKOEx0bTBRbllCbEhqWE9zcXZySERFRkxoYW84TEtqOGMzckt5dWJyN3RfTkFFT2RkMHRfWFFNcktJT1RqbEZqbTluSWFXdmZoQnplNFJ3VGM1UUxSRFVxcFBtWHdITHVXTjJMTGhrYVg1Y0xfaDJZTDNmeU1SSmIzSXZWR2NCaVFZQ0FqZkxyTmxySjJDX0NkbkhNYWxucVJiYWtMMGEtN3N4bm5VZXBpbTZVc1lsQnVPSTctc1hZZlVGaDd6ejBEUTVOV2NNR2NrcXlqc3RaQTNsc2pvTm_SAewBQVVfeXFMUHg2R01VS25nZ0psQ2JiZ29OMXhTLXhFdmtQSTBUWXM4Z1Z2eU95VEhpMnVfUkhMNVd6WFpITWNGbjRYamVydWtzU1lZcHg1QWhINGpVd3BVVXdwNktPbFpmWUZpUTh0Z3lfbDhtTEl2N2N2ZEtlZ3RQMU9DRDRNWW8tZVdCNmFWb09DaDV6ZXhvcldGWmpjM0J2Q19sbGx3ODFzYTl6LUE3bEdfX1YydVYzNHRMVFl1TFRpX0Vnc09zLTQzRUNOTmxLcHVnb2IwcVBrdF9TUVo3MGtzbk9LYWZ0WUxEZXp4VThYVlk?oc=5 · Published: 2026-11-30T09:27:33.000Z · Discovered: 2026-12-01T10:15:16.870Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNczVXWXFmWGFKOEx0bTBRbllCbEhqWE9zcXZySERFRkxoYW84TEtqOGMzckt5dWJyN3RfTkFFT2RkMHRfWFFNcktJT1RqbEZqbTluSWFXdmZoQnplNFJ3VGM1UUxSRFVxcFBtWHdITHVXTjJMTGhrYVg1Y0xfaDJZTDNmeU1SSmIzSXZWR2NCaVFZQ0FqZkxyTmxySjJDX0NkbkhNYWxucVJiYWtMMGEtN3N4bm5VZXBpbTZVc1lsQnVPSTctc1hZZlVGaDd6ejBEUTVOV2NNR2NrcXlqc3RaQTNsc2pvTm_SAewBQVVfeXFMUHg2R01VS25nZ0psQ2JiZ29OMX
+- **Apple FY26 Q4 Earnings Preview: iPhone 18, Margins and What to Watch - CoinDCX** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1CMDJqanlTaG9CM3lfY0MtZGhkUUt1RFd5WFBUWWxNSnFkMFBKTk55OF9xY044TE9qNDUtZDQ0cGdQVUIyai1JWmJETk5mbU5CeXFseWFBbWpSR1JMcnVkenpmeks4UFVvX3FkX1ZfTXN5Zw?oc=5 · Published: 2026-10-29T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.822Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1CMDJqanlTaG9CM3lfY0MtZGhkUUt1RFd5WFBUWWxNSnFkMFBKTk55OF9xY044TE9qNDUtZDQ0cGdQVUIyai1JWmJETk5mbU5CeXFseWFBbWpSR1JMcnVkenpmeks4UFVvX3FkX1ZfTXN5Zw?oc=5" target="_blank">Apple FY26 Q4 Earnings Preview: iPhone 18, Margins and What to Watch</a> <font color="#6f6f6f">CoinDCX</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/28/apples-15-inch-macbook-air-m5-is-still-discounted-to-1199-for-cyber-monday · Published: 2026-11-28T19:18:41.000Z · Discovered: 2026-12-01T10:15:40.330Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: standard 15-inch MacBook Air M5 heading into Cyber Monday, with upgraded models up to $399 off as well. Save up to $399.01 across M5 MacBook Air models. Black Friday may be over, but Amazon's M5 MacBook Air deals are still going strong. Pick up the standard 15-inch MacBook Air with 16GB of RAM and 512GB of storage for $1,199 in all four color options. The $300 discount delivers the lowest price we
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/12/01/narwal-flow-2-review-cleaning-your-apple-home-with-matter · Published: 2026-12-01T00:34:36.000Z · Discovered: 2026-12-01T10:15:39.919Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Home app, but its best feature is its ability to hop over tall thresholds. Narwal Flow 2 review Robot vacuum and mop combos come in all shapes and sizes. When I moved into my new home, I was excited to try out a new cleaning solution that could handle a large threshold between my living room and kitchen. I previously enjoyed the Narwal Freo 2 Ultra , but things have improved leaps and bounds
+- **OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/openai-apple-counterclaim · Published: 2026-11-30T20:31:46.000Z · Discovered: 2026-12-01T10:15:35.864Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: PDF ], accusing the Cupertino company of trade secret theft. OpenAI first mentioned the possibility of a counterclaim in October, and has now followed through. According to OpenAI, former Apple worker "Employee X" was hired at OpenAI then left after six months to return to Apple. He allegedly sent confidential files to personal accounts, including device designs and manufacturing results of at lea
+- **Ahmedabad customer receives Motorola phone instead of iPhone 16e ordered on Amazon; consumer commission h - The Times of India** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMivwNBVV95cUxQWTdHekp1dWNtRWZvM1o1UHpnbWVtSWEwWTlpUFZNZ3phc1JnSE9ZRG4xMlJDem94aVYyVlBWNm1HSXB0N1hhS3oxeFV5M2VadUJqOHdwM1NCMFZWZjdFR29fNFlIYnVCclM4aDVOWGhVbHN6Mm52bk9yb0VCYjg0bmU0TDN4cUEzQl9wdVFUOXo2Tm1xWHhLZFFTRGxmSlNMREc0VHRBSFRreDltWWZ2ckltS0tkaWlITnhqcVVNOEtRWXcyRW1sb3FmZjZSUV8ta1JIaUZqSmdyeHhUd3FQSTNaaEx6U0JBcFBGRzNGY28zT2J2aFNxVWx0cWd3Uk94RFBFUWZzeVZYUFVFVjVfajRwek00Ymk4M1J5dFo5N0RQQTdaTjZGNEs1b3hjWDIyY1BLLVFVc1d1dnR6ZUVBQ04wUDBldWZVUWRSMEdjN0JFQjFQbGw0T2Ezd2FDVEVtWF9FakNPT2RWYnJQNmZ0ak5RTmdNZWg4YUZIVjJiSUY0WURPTXZVQVBCb0RpVEQtZFoyaWtpSTFDUkFkWWwxcV80Z05GdXlpWnFSUVhJaFV0T2hXQWN3UEpoUWJXc0nSAcQDQVVfeXFMUHhzbk9GNHBqaEttcVBGektGOXp5TjRtRGxiQXRIRTNrczVxSWNFUFFvLVJCS0RJdFpMdkV2QjVod3JyZDRDRWQ1YUY0RW5nUmtRNG5WdmwyOEQyNnhRakZZT0hfSFM2aGRYSEZqenVFbkxUenBnUkFjYVBPdW85M1lYM2tFREpjbGRYd1FNWmphUU95RUQ1ejJaSVRYeWF5d0dGamVEU2lSUWtBcDZQYmlGZ3JnaXZXTi1xWmRYbkRKdlU4bElja1JVeUlaQzU1WDhlVV9IUEJIR0RZb2xjLUJsZlhwU0MxX0xjRG5XckY4Z2lqamxONlliVm1XZHZhdVI4cnBqa2VLWm5TS2tYUURhT0pISGtqdmxsOUthbnBfb3FFUHBiQS1GN0gwanFYYXJhQVBtOXhjT01wMS1sLS1oUW9CeWdfWDVxQnQyRlJSZFdlN1lMYXppcUN4MjVvS0p6NEdRN0NCYlkycGVrajM4NDdmVWdiQzgxSkE3MHNtaGd3VFEwVmh2UDk0NVlQSHlmOGtISkVyVU5RYUZEUHNXejFscDVFeXMxdXFvN3ZjekF4S011ZjVCanRpZzg3aUh2LWw?oc=5 · Published: 2026-12-01T06:08:00.000Z · Discovered: 2026-12-01T10:15:15.771Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivwNBVV95cUxQWTdHekp1dWNtRWZvM1o1UHpnbWVtSWEwWTlpUFZNZ3phc1JnSE9ZRG4xMlJDem94aVYyVlBWNm1HSXB0N1hhS3oxeFV5M2VadUJqOHdwM1NCMFZWZjdFR29fNFlIYnVCclM4aDVOWGhVbHN6Mm52bk9yb0VCYjg0bmU0TDN4cUEzQl9wdVFUOXo2Tm1xWHhLZFFTRGxmSlNMREc0VHRBSFRreDltWWZ2ckltS0tkaWlITnhqcVVNOEtRWXcyRW1sb3FmZjZSUV8ta1JIaUZqSmdyeHhUd3FQSTNaaEx6U0JBcFBGRzNGY28zT2J2aFNxVWx0cWd3Uk94RFBFUW
+- **Apple Reports 4Q 2026 Results: $30.7B Profit on $114.5B Revenue - MacRumors** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE10ak1yUjJUbzBNUnMwYm9fWDFxWkZFb0JhN3pjQWJXak05cndJNVFQN3JtNHlPRjR3NGFVMWtaX1ZpNVk4WldNWXJ0UHV3dER6WDctdmt2anB4cVBzSl9HS240emlYWFV0aHFiQw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.854Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE10ak1yUjJUbzBNUnMwYm9fWDFxWkZFb0JhN3pjQWJXak05cndJNVFQN3JtNHlPRjR3NGFVMWtaX1ZpNVk4WldNWXJ0UHV3dER6WDctdmt2anB4cVBzSl9HS240emlYWFV0aHFiQw?oc=5" target="_blank">Apple Reports 4Q 2026 Results: $30.7B Profit on $114.5B Revenue</a> <font color="#6f6f6f">MacRumors</font>
+- **Apple Earnings Preview: Can $113B Revenue Offset a Margin Squeeze? - EBC Financial Group** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFAxWWptMU9NWjl5TjFteTFtdzVocFdsTy14eGljZEVrYnE2UXNJRElCVi12eDgzR0JIZGY5OW9aRDZUWGpIbkxjbk1yMTZlWFpCRXlEYjBKT0g1TWFwSEtoM0lXSk1tbWVVaTR0aHRpOVRnWm5BLUx2VlNrV3c?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.144Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFAxWWptMU9NWjl5TjFteTFtdzVocFdsTy14eGljZEVrYnE2UXNJRElCVi12eDgzR0JIZGY5OW9aRDZUWGpIbkxjbk1yMTZlWFpCRXlEYjBKT0g1TWFwSEtoM0lXSk1tbWVVaTR0aHRpOVRnWm5BLUx2VlNrV3c?oc=5" target="_blank">Apple Earnings Preview: Can $113B Revenue Offset a Margin Squeeze?</a> <font color="#6f6f6f">EBC Financial Group</font>
+- **Apple earnings: iPhone sales lead revenue upward - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOQlBnNkN3QXJwWDBfLTB4ZFZPZEZGUEZNTWxYU09vMjhWSkNpbG9JQVRaWnk0MUl4Z1RwcDNCYU5Bc01Sbi10ZnJNZ3pJTTlMdUQzQngtMlhWdllnRU1GZHpaanpKUHg2azVPTWdJVk9ILUtHN3ZtM2dvZGpEcnIzVm9fN0ItVzVIVFNVOXFkc2tDOWlueS0wZzNOX2o4dw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.049Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOQlBnNkN3QXJwWDBfLTB4ZFZPZEZGUEZNTWxYU09vMjhWSkNpbG9JQVRaWnk0MUl4Z1RwcDNCYU5Bc01Sbi10ZnJNZ3pJTTlMdUQzQngtMlhWdllnRU1GZHpaanpKUHg2azVPTWdJVk9ILUtHN3ZtM2dvZGpEcnIzVm9fN0ItVzVIVFNVOXFkc2tDOWlueS0wZzNOX2o4dw?oc=5" target="_blank">Apple earnings: iPhone sales lead revenue upward</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **John Ternus’ first earnings as Apple CEO: iPhone sales are up, Mac has its best year ever, but ever-so ex - The Times of India** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMi1wJBVV95cUxPSHhtNUo1ZzgtbzB4N0JSa1dRTVk1cThzd3BxMXVxTlpRMUVfWGtWQUxYbFVqMjlOZm9KUUY1NkxQOFdOVm01c1JSV3gwRTFlOTRZLS1hMW1ER3lWdU1ncVJoZmVXSE9KUVVSMVRMMUw3dmNPOUs1SWRwTlBQTTdqWWRsZTFBM2NNZUEtamN6eGN5NDltSnkyS0JvQTQ1OWk3WE43bERRQTY3Qjg5d204a0w5TVBIcHBRdkdpRkdLS2NjRmZTYnFpV0w1ZmJ4UFlXSkRYX1dMa0hJUGdxQ1R1OVhwUTMxY1dUOHZac2NKLTJKVG9tY3duZmhwYnBoNmlFOFFDeVF5YUp5NnV1Z0thMFZyMWlOdUtKeEVCTjcwcWNOVTNRZVQ3MzNWWjMyOVp1STM3OHlQYUxiWkoxQnRaS29UcHNhSU5LNWFJWE8zQ0RMeW5Zckw40gHcAkFVX3lxTFA4YnpFVnBCbi0zUXVXRldJWkRObzBLN2dhTVItd19aUVpUS0pwcks0T3I3S1QxQTVQMHdYSGFzX3RTVG9hTUhkLXJ3R25WUVVlY2RmeDczZXJZclVidFJGczZaVjlBcDg2MmFTZkI1MVBoakRqRDBBQzgwaGRGUmF1eUQ5WE4wdDRqMjB6VmVKa3VGZ01tWEV4a1NNa19qbmtncUw4MUx3QXVoZFNqY1NMOWd0QUlxRktHQl9GaGoybmxtYmpaWlZEOGM0dmxwM2NVTWdKcE8xa3JteHJaemVSSGYyVDB5M1BGZTdpUGJwWjl2VkNBaVFEajk4UmdWaTR0b2RSV0UwZFFXempsUndGTUxfb002ZURDWF9qalRKcnhxVXp1LUMyT2NXaEU4d05ISTZrTUUzWkdPU2VBRTVpSFFZNnFxSWRBeUhsYjFQUk54Uy1ES1RQVlAzSg?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.919Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi1wJBVV95cUxPSHhtNUo1ZzgtbzB4N0JSa1dRTVk1cThzd3BxMXVxTlpRMUVfWGtWQUxYbFVqMjlOZm9KUUY1NkxQOFdOVm01c1JSV3gwRTFlOTRZLS1hMW1ER3lWdU1ncVJoZmVXSE9KUVVSMVRMMUw3dmNPOUs1SWRwTlBQTTdqWWRsZTFBM2NNZUEtamN6eGN5NDltSnkyS0JvQTQ1OWk3WE43bERRQTY3Qjg5d204a0w5TVBIcHBRdkdpRkdLS2NjRmZTYnFpV0w1ZmJ4UFlXSkRYX1dMa0hJUGdxQ1R1OVhwUTMxY1dUOHZac2NKLTJKVG9tY3duZmhwYnBoNmlFOFFDeV
+- **Qualcomm Earnings Preview: Can AI Data Centers Offset the Apple Cliff? - tastylive** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPTi1Ob0h6SUsyeTBtTVU5R0xYaHV0d2RfSXBFTlJUaF84eDBKUVBSVG1VTHlPUU9wa3VucHlSX09HczFFSWtPY2pBT09tQWVIV01DSHk0bC05Tk0wN05xb2d4Q29GeUFtZG9tU3h2Z0ZpM0lKV0tpcC1FSkJ1dTVBM3NjVXA3b0l5WWFLejVCRzhGOG1JNjNYRGhGbmZLdGhnb2xLRlUwc3l0M0ZqSmc?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.900Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPTi1Ob0h6SUsyeTBtTVU5R0xYaHV0d2RfSXBFTlJUaF84eDBKUVBSVG1VTHlPUU9wa3VucHlSX09HczFFSWtPY2pBT09tQWVIV01DSHk0bC05Tk0wN05xb2d4Q29GeUFtZG9tU3h2Z0ZpM0lKV0tpcC1FSkJ1dTVBM3NjVXA3b0l5WWFLejVCRzhGOG1JNjNYRGhGbmZLdGhnb2xLRlUwc3l0M0ZqSmc?oc=5" target="_blank">Qualcomm Earnings Preview: Can AI Data Centers Offset the Apple Cliff?</a> <font color="#6f6
+- **Apple Posts $57.6 Billion In iPhone Revenue, Beating Wall Street Estimates - Forbes** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGh4ME9hOVV0anYwUGVxUF9MMTRfdWJjeXNJc0J3QzN4R3ZtUi1LTzNhcll6NHdOLS1qYzU2OXRfVkJySExaS3NPZkRqUk9PRDlKaS0tS215aURlei1zbFJ5RlVpRW5TdjdXbnExY3otMjZFWTB0UFc4ak1BVlpNRW9LVDVJSUhpaER3SEJ2N1VVNUlKWjBoalJ3azFTbXhXajIwc3VVZ01hRUNqQ191SkpJeUhZSkE5cGJHUHRCYUU?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.783Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGh4ME9hOVV0anYwUGVxUF9MMTRfdWJjeXNJc0J3QzN4R3ZtUi1LTzNhcll6NHdOLS1qYzU2OXRfVkJySExaS3NPZkRqUk9PRDlKaS0tS215aURlei1zbFJ5RlVpRW5TdjdXbnExY3otMjZFWTB0UFc4ak1BVlpNRW9LVDVJSUhpaER3SEJ2N1VVNUlKWjBoalJ3azFTbXhXajIwc3VVZ01hRUNqQ191SkpJeUhZSkE5cGJHUHRCYUU?oc=5" target="_blank">Apple Posts $57.6 Billion In iPhone Revenue, Beating Wall Street Est
+- **Why Can’t Pricier iPhones Protect Apple’s Profit Machine? - Open Magazine** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNaE1lcFpaNTFDN3VkODZkQjJNNjFlZ2UwaDZ5ZUNVQy04MmtDV3E5dTdZUGdmSFY3eG5hR3hhcVRicTNvLWp1ektyVUZ4WlBGc0RTTWwzenJmY2NrWEdPME5zLTd5d25JNEQtQ2l6bUwxUHhueGJXeFVmb05UMEdSX2NCY214WVhhOWNKQnpnbklsUERENVE?oc=5 · Published: 2026-11-03T05:24:05.000Z · Discovered: 2026-12-01T10:15:45.743Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNaE1lcFpaNTFDN3VkODZkQjJNNjFlZ2UwaDZ5ZUNVQy04MmtDV3E5dTdZUGdmSFY3eG5hR3hhcVRicTNvLWp1ektyVUZ4WlBGc0RTTWwzenJmY2NrWEdPME5zLTd5d25JNEQtQ2l6bUwxUHhueGJXeFVmb05UMEdSX2NCY214WVhhOWNKQnpnbklsUERENVE?oc=5" target="_blank">Why Can’t Pricier iPhones Protect Apple’s Profit Machine?</a> <font color="#6f6f6f">Open Magazine</font>
+- **Apple Posts Fiscal Q4 Beat On Strong iPhone, Services Sales - Investor's Business Daily** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVFkV01YZnRtcVJERHpnS1piZVFreC1kRmNmQV85UWxTekN6UVRtT1hMT3hDRmJiTC0yajF6VUJRaFVibmhTamowNlBqa1R6a0hSTm8wRjdFb3FZdUZvMlhrenF0YmcyUnJIOGc1YTNVNzdMNkVSQkw2LVAtWmp3Y2h0dzVRMmlSX1pB?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.555Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVFkV01YZnRtcVJERHpnS1piZVFreC1kRmNmQV85UWxTekN6UVRtT1hMT3hDRmJiTC0yajF6VUJRaFVibmhTamowNlBqa1R6a0hSTm8wRjdFb3FZdUZvMlhrenF0YmcyUnJIOGc1YTNVNzdMNkVSQkw2LVAtWmp3Y2h0dzVRMmlSX1pB?oc=5" target="_blank">Apple Posts Fiscal Q4 Beat On Strong iPhone, Services Sales</a> <font color="#6f6f6f">Investor's Business Daily</font>
+- **Apple Earnings: iPhone Revenue Rises 18%, but Shares Look Expensive - Morningstar** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDZQazdUOGVMUGlRMzRaMHFzY2pKcFk4Um5kYkYzWmhSRG9jUHlVVmZOeFcyY0h4QnN2SzdCSW9vV2FFLVBlNnNuU3Z2dHBLZUhUR0xVMEZUY2x6WHh5X2FDYUxMbVZ3QllOclNXSllPd3BQYmFHajAzY3oyMWRKc3J4X3dITl8tUjJDSDhGQzY3QV9MTklkd1dLYw?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.492Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDZQazdUOGVMUGlRMzRaMHFzY2pKcFk4Um5kYkYzWmhSRG9jUHlVVmZOeFcyY0h4QnN2SzdCSW9vV2FFLVBlNnNuU3Z2dHBLZUhUR0xVMEZUY2x6WHh5X2FDYUxMbVZ3QllOclNXSllPd3BQYmFHajAzY3oyMWRKc3J4X3dITl8tUjJDSDhGQzY3QV9MTklkd1dLYw?oc=5" target="_blank">Apple Earnings: iPhone Revenue Rises 18%, but Shares Look Expensive</a> <font color="#6f6f6f">Morningstar</font>
+- **Watch Apple (AAPL) Earnings On Deck After $1 Trillion Rally: Preview - Bloomberg** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOTURnQk5TM1JLR2wxdzdoZFZqcUc0NHFIUGEzYlVDU0NwRFluOGs1dVNKWHVsa1Y3V1FKb01EWGJTS1J6b3p4ekhRUTktaVMzaE96Sk9YcGFvYnVWNmtTaUxfZHZ6WktZR1FhUWtkdkE0Zk9rU3hrbk9iMjBVaENDaWg0RkNvOEQwV3I3ZHVaNmlRX28yVDgzWE5HZTlXNDFCd2xUaUVfWWRvdjFX?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.416Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOTURnQk5TM1JLR2wxdzdoZFZqcUc0NHFIUGEzYlVDU0NwRFluOGs1dVNKWHVsa1Y3V1FKb01EWGJTS1J6b3p4ekhRUTktaVMzaE96Sk9YcGFvYnVWNmtTaUxfZHZ6WktZR1FhUWtkdkE0Zk9rU3hrbk9iMjBVaENDaWg0RkNvOEQwV3I3ZHVaNmlRX28yVDgzWE5HZTlXNDFCd2xUaUVfWWRvdjFX?oc=5" target="_blank">Watch Apple (AAPL) Earnings On Deck After $1 Trillion Rally: Preview</a> <font color="#6f6f6f">
+- **Apple's earnings grow 20% in 2026 with modest s... - Pluang** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1ZzT2FuZDVZcFJLblVhV0NCSVNXMTVMSTJ3dlhjeTVYMUN2dmtNaXVCS1ZocGlnNXd6YzQtTEtKeE9MZDJRNXAxc0dXdEh2Ymh3TC0xQ3NmWmE3VXdSWExaOUZLaFkxSGc5R2RiblpHLUlqNUVwZjVpQ3JwaXpTX1NhRG1XUUNBWGVRTm1iTC04WEF2MlE?oc=5 · Published: 2026-11-28T01:14:45.000Z · Discovered: 2026-12-01T10:15:45.397Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1ZzT2FuZDVZcFJLblVhV0NCSVNXMTVMSTJ3dlhjeTVYMUN2dmtNaXVCS1ZocGlnNXd6YzQtTEtKeE9MZDJRNXAxc0dXdEh2Ymh3TC0xQ3NmWmE3VXdSWExaOUZLaFkxSGc5R2RiblpHLUlqNUVwZjVpQ3JwaXpTX1NhRG1XUUNBWGVRTm1iTC04WEF2MlE?oc=5" target="_blank">Apple's earnings grow 20% in 2026 with modest s...</a> <font color="#6f6f6f">Pluang</font>
+- **Apple Earnings Review: Revenue Beats Estimates as Memory Crunch Threatens Margins - Morningstar** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVF4eXZaLS1EbzQ5N2x5QXVXeTV0YTluazBQLVFnbDJpWklYZjlSNEF0UnBzM2Rkd25yU2lDWU5iV1czd2JuX2lITFlVSXRVMEM3dzI3Y1BSQlhOeW5aVWd2c2hOcXhTaFJFODBXNGdEMXVpQktNMTZmYlVjcnZDeWk3ZV9zYmpZcHZ3ODRadl9LU01oSC0wU2FTaUpwTnRYUzU2MVgtMlB0TEpHbjk4dU1B?oc=5 · Published: 2026-11-12T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.316Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVF4eXZaLS1EbzQ5N2x5QXVXeTV0YTluazBQLVFnbDJpWklYZjlSNEF0UnBzM2Rkd25yU2lDWU5iV1czd2JuX2lITFlVSXRVMEM3dzI3Y1BSQlhOeW5aVWd2c2hOcXhTaFJFODBXNGdEMXVpQktNMTZmYlVjcnZDeWk3ZV9zYmpZcHZ3ODRadl9LU01oSC0wU2FTaUpwTnRYUzU2MVgtMlB0TEpHbjk4dU1B?oc=5" target="_blank">Apple Earnings Review: Revenue Beats Estimates as Memory Crunch Threatens Margins</a> <
+- **Will Rising AI Capex Alter the Free Cash Flow Outlook for Apple Stock? - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGpYSlZnQmQ3ckVHZ3BOckxIRnRGUVo4dEhLdDA0TXBzMHJsa29CeVRuWlE1ZTg0Zmd3al9BcXR1b19FWXNheXhtbVg4UkZTM191U3RrZXRreVlJX2pxRG9jNnBTMUpxTlQ0OFozaWlpdFIxYXJJTFh1WG0ycUpFZWtXRERPejFwY09NdHM4RVVuemJ0?oc=5 · Published: 2026-11-27T12:16:00.000Z · Discovered: 2026-12-01T10:15:45.192Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGpYSlZnQmQ3ckVHZ3BOckxIRnRGUVo4dEhLdDA0TXBzMHJsa29CeVRuWlE1ZTg0Zmd3al9BcXR1b19FWXNheXhtbVg4UkZTM191U3RrZXRreVlJX2pxRG9jNnBTMUpxTlQ0OFozaWlpdFIxYXJJTFh1WG0ycUpFZWtXRERPejFwY09NdHM4RVVuemJ0?oc=5" target="_blank">Will Rising AI Capex Alter the Free Cash Flow Outlook for Apple Stock?</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG1mT1lPYzVxQVFRVVdmNWRtQnlqUVZxc3BoU3hDeDB6TkFrcE1LUFVaTVBSSFVvcERsSlBNdFNDdHJzVTZrQmdoVTFUU0drVjNoLUxBNTM0RFkzd1lPZGswMWRjaGVpWmNRZWdyZFA3ZklBdnNULV9Od2F4M19RekpGNE1hckRUWDZqMWNFWG80ZVVMdkJtbWxra2UzbXpmaWFSSk9xMnpBN3M?oc=5 · Published: 2026-11-28T12:57:41.000Z · Discovered: 2026-12-01T10:15:45.130Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG1mT1lPYzVxQVFRVVdmNWRtQnlqUVZxc3BoU3hDeDB6TkFrcE1LUFVaTVBSSFVvcERsSlBNdFNDdHJzVTZrQmdoVTFUU0drVjNoLUxBNTM0RFkzd1lPZGswMWRjaGVpWmNRZWdyZFA3ZklBdnNULV9Od2F4M19RekpGNE1hckRUWDZqMWNFWG80ZVVMdkJtbWxra2UzbXpmaWFSSk9xMnpBN3M?oc=5" target="_blank">OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers</a> <font color="#
+- **Apple (AAPL) Earnings Dates, Reports & Conference Call - Moomoo** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMivgNBVV95cUxNMzlnV0wtNXlfT2QzVzU1Rjh4QUNZdzIzM25xR0pfTnZNRE9ZZGtULXFDN1hBdnc3Skw1cmRoT2t2Tkh1Q2hrYXNKMlBKZFNwdFVIeWJtVi1XOExabHlLNGk4ejFHdEJiaTNFX1MzUF9mdVNuMkFCRExpNUhmWWQ1elRnQWFLS0IzR2dxSjlFX2xCdlRFWTRibGtsNXFpZXN6VlNpaGgyMElTM3lGRWVqWGtLM0pZNTh1ZHpidmRtQWtqRHFUbm12TGRhbXExdG5nc0UyTVp1VFN6b09OYmp0LWphVzdBS0tsSGd3cDhLSl8zMFNVNGlscTA1ell3VE9LTXY5V2IxTS03SGk5cWRkNnVJS3BxZjdBMjlLMTNqV0J6X01UT0NCa25PWExVNEp2Wk9aZ2NDcDcyNXM2ZmVDTWw1dENfN0VCdi1kVnltakdCNTJzWjhsRXFERVFpMHN6bmxKWTRsWEljN01qUzFWNlNlRHhyd05PaU1DRlJpY1ZvRWdlajdUNDVpZlhXNTB1dDhRekJlZHk0b2ZGYVlGSC1GMC1sUWM0b1ZMdGloYUI2WG9qc0hhTEZyMTVHQQ?oc=5 · Published: 2026-11-30T07:16:00.000Z · Discovered: 2026-12-01T10:15:45.111Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivgNBVV95cUxNMzlnV0wtNXlfT2QzVzU1Rjh4QUNZdzIzM25xR0pfTnZNRE9ZZGtULXFDN1hBdnc3Skw1cmRoT2t2Tkh1Q2hrYXNKMlBKZFNwdFVIeWJtVi1XOExabHlLNGk4ejFHdEJiaTNFX1MzUF9mdVNuMkFCRExpNUhmWWQ1elRnQWFLS0IzR2dxSjlFX2xCdlRFWTRibGtsNXFpZXN6VlNpaGgyMElTM3lGRWVqWGtLM0pZNTh1ZHpidmRtQWtqRHFUbm12TGRhbXExdG5nc0UyTVp1VFN6b09OYmp0LWphVzdBS0tsSGd3cDhLSl8zMFNVNGlscTA1ell3VE9LTXY5V2
+- **Apple to report Q4 earnings Monday, with iPhone 18 sales in the spotlight - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0xOOWdDN2pXdGpnZnlHTzliX1ZST05ITXdYZXZ5WVN2WFI1eGYxYlcwVnZvWGFkMWNhcklYaXJYQkN1dlR2OHA4RzZSNDRQNjd2ejd2N0k5UW1QeGk1dVdQbHpjVmZaMWhoamc0Ml83bkZWRTBPc1B6aUVLRUUwVTJpM0JxYWpLYnhkc3Q1SXpwdnZpSkFuWEJrWVlyNzZjOXNOZG5CdHgwaEhReWM3SE9Dd09tT2h4SzFzQk0zTFcxR1BNT2oyRF9NMjU?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.878Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0xOOWdDN2pXdGpnZnlHTzliX1ZST05ITXdYZXZ5WVN2WFI1eGYxYlcwVnZvWGFkMWNhcklYaXJYQkN1dlR2OHA4RzZSNDRQNjd2ejd2N0k5UW1QeGk1dVdQbHpjVmZaMWhoamc0Ml83bkZWRTBPc1B6aUVLRUUwVTJpM0JxYWpLYnhkc3Q1SXpwdnZpSkFuWEJrWVlyNzZjOXNOZG5CdHgwaEhReWM3SE9Dd09tT2h4SzFzQk0zTFcxR1BNT2oyRF9NMjU?oc=5" target="_blank">Apple to report Q4 earnings Monday, with iPhone 18 s
+- **New CEO John Ternus delivers an Apple earnings beat — but China and iPad sales miss - Business Insider** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXR1cDdJZ1dyc1dhZGhOd3ZHVXA5MkJTbWFuUXlRRkZuQmxtQjl6dW9leGh5X1JXeXg0QUpiVWt5ekJ1M3htZmEwLTRMa0M5anQ1YnA0anpGdUdnR1BlRDdsQXVUMVliUmw2ekRjQXNWTFdMVXVPTWV6cUVXUUR6TUk2cGNxZw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.835Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXR1cDdJZ1dyc1dhZGhOd3ZHVXA5MkJTbWFuUXlRRkZuQmxtQjl6dW9leGh5X1JXeXg0QUpiVWt5ekJ1M3htZmEwLTRMa0M5anQ1YnA0anpGdUdnR1BlRDdsQXVUMVliUmw2ekRjQXNWTFdMVXVPTWV6cUVXUUR6TUk2cGNxZw?oc=5" target="_blank">New CEO John Ternus delivers an Apple earnings beat — but China and iPad sales miss</a> <font color="#6f6f6f">Business Insider</font>
+- **Developers Continue to Optimize iPhone Apps for the Duo** — Daring Fireball
+  - Link: https://x.com/gregjoz/status/2122393925080252469 · Published: 2026-11-16T23:09:05.000Z · Discovered: 2026-12-01T10:15:42.902Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Greg Joswiak on X: Over 200,000 apps are now optimized for iPhone Duo! That number DOUBLED in just over a week. I’m back on my Duo review unit to test the new face unlock feature, and I’ve already noticed more apps are Duo optimized. Oddly enough, the first one I checked that still isn’t Duo-optimized is Apple’s own Apple Store app , which was last updated 3 months ago. Weird. Update: The very nex
+- **★ Jon McCormack Retires From Apple** — Daring Fireball
+  - Link: https://daringfireball.net/2026/11/mccormack_retires_from_apple · Published: 2026-11-19T22:25:12.000Z · Discovered: 2026-12-01T10:15:42.692Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Mark Gurman, reporting for Bloomberg today (gift link): Jon McCormack retired at the end of October after more than eight years at the company, according to people with knowledge of the matter. He oversaw the Camera and Photos apps and the underlying technology that determines how users capture, view and edit their pictures and video. Apple hasn’t named a new vice president to take over McCormack’
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/28/last-call-for-amazons-599-macbook-neo-black-friday-deal · Published: 2026-11-28T02:14:18.000Z · Discovered: 2026-12-01T10:15:40.556Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Get a MacBook Neo for just $599. You can pick up the 256GB MacBook Neo for $599 at Amazon as Black Friday 2026 nears a close. This $100 markdown is available in all four colors, with units in stock and ready to ship. Buy 256GB MacBook Neo for $599 Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/iphone-18-production-will-start-months-behind-schedule-for-spring-2027-launch · Published: 2026-11-27T15:34:32.000Z · Discovered: 2026-12-01T10:15:40.455Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iPhone 18 and iPhone 18e are set to begin mass production in January 2027. This is months behind the expected October schedule still in time for a rumored February or March release. Apple still has time to make its spring 2027 release window. Apple already released the iPhone 18 Pro and iPhone 18 Pro Max alongside the iPhone Duo , but it isn't done yet. The iPhone 18 and iPhone 18e have long been 
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/29/crime-blotter-ipad-school-thefts-in-ontario-and-florida · Published: 2026-11-29T12:47:47.000Z · Discovered: 2026-12-01T10:15:40.306Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iPhones ahead of the international summit; while the Massachusetts Apple Store crash defendant seeks a change of venue, and more in the Apple crime blotter. The Hingham Apple Store The latest in an occasional AppleInsider series on the world of Apple-related crime. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **Cyber Monday isn’t over for Microsoft Office 2024 —still on sale for $39.97** — Macworld
+  - Link: https://www.macworld.com/article/3302253/cyber-monday-isnt-over-for-microsoft-office-2024-still-on-sale-for-39-97.html · Published: 2026-12-01T08:00:00.000Z · Discovered: 2026-12-01T10:15:38.063Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld TL;DR: Cyber Monday pricing is still on for Microsoft Office 2024 Professional Plus, so you can get lifetime access on one Windows PC for $39.97 with a single payment. If you mostly work on one Windows PC, a yearly Office subscription can feel like more than you need. Cyber Monday pricing is still around on a lifetime license for Microsoft Office 2024 Professional Plus, which you can get 
+- **Apple touts &#8216;longest battery life ever in an iPhone&#8217; in playful new 18 Pro Max ad** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/apple-touts-longest-battery-life-ever-in-an-iphone-in-playful-new-18-pro-max-ad · Published: 2026-11-25T18:11:34.000Z · Discovered: 2026-12-01T10:15:33.599Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple just dropped a playful new iPhone 18 Pro Max ad that touts the model’s “longest battery life ever in an iPhone.” more… ]]>
+- **Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns · Published: 2026-11-26T02:12:24.000Z · Discovered: 2026-12-01T10:15:33.396Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Following reports that its characters sent inappropriate messages to minors, Apple has removed the popular Chinese AI companion app Talkie from the App Store. Here are the details. more… ]]>
+- **Sketchy suggestion of ceramic iPhone 20 Pro** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/sketchy-suggestion-of-ceramic-iphone-20-pro · Published: 2026-11-26T14:00:25.000Z · Discovered: 2026-12-01T10:15:33.263Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: A sketchy rumor is doing the rounds suggesting that Apple is working on a ceramic edition of the iPhone 20 Pro . There are no details, and while one concept image shows a ceramic back, this seems a rather unlikely possibility … more… ]]>
+- **South Korea proceeds with case over allegedly misleading Apple Intelligence ads [U]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/south-korea-proceeds-with-case-over-allegedly-misleading-apple-intelligence-ads · Published: 2026-11-26T22:56:12.000Z · Discovered: 2026-12-01T10:15:33.101Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: South Korea’s Fair Trade Commission (KFTC) announced today that it has opened formal proceedings against Apple over its advertising of Apple Intelligence features for the iPhone 16 lineup. Here are the details. more… ]]>
+- **OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats · Published: 2026-11-27T18:42:21.000Z · Discovered: 2026-12-01T10:15:32.734Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: OpenAI has countersued Apple, accusing the iPhone maker of stealing trade secrets and threatening suppliers working on its upcoming devices. The filing escalates a legal fight that began with Apple’s lawsuit against OpenAI in July . more… ]]>
+- **BMW explains why it&#8217;s skipping CarPlay Ultra** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support · Published: 2026-11-28T23:42:46.000Z · Discovered: 2026-12-01T10:15:32.286Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “very secure.” 9to5Mac is supported by Twelve South: AirFly Drive converts wired CarPlay to wireless in thousands of cars. Now just $32, down fr
+- **Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare - WIRED** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE1qLXQtS2liSlFKMW51WkN5enJwLWs4aVQ5NC1TblphT3RxRmdWWEw5ZHZKVlpvZFh6cTR3Sm5TZF9teXZqeUxIaUhJWWkwOW5vLUN1OU5jRnh1Mjd4VzlqT2UybDFXb3ZRLWhwcEU1R3ZRSVdlaEczUnp3?oc=5 · Published: 2026-11-29T10:30:00.000Z · Discovered: 2026-12-01T10:15:16.800Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1qLXQtS2liSlFKMW51WkN5enJwLWs4aVQ5NC1TblphT3RxRmdWWEw5ZHZKVlpvZFh6cTR3Sm5TZF9teXZqeUxIaUhJWWkwOW5vLUN1OU5jRnh1Mjd4VzlqT2UybDFXb3ZRLWhwcEU1R3ZRSVdlaEczUnp3?oc=5" target="_blank">Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare</a> <font color="#6f6f6f">WIRED</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/government-malware-app-was-on-app-store-for-six-months · Published: 2026-11-30T19:47:07.000Z · Discovered: 2026-12-01T10:15:39.997Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: App Store before being taken down. It's an app that could've stolen a lot of data if you had it installed on your iPhone. Government spyware typically aims to eavesdrop, track your location, and access your device's data. Electronic surveillance of people has typically involved equipment like GrayKey to access the data on your device, with the App Store largely protected from such apps. However, s
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/third-developer-betas-of-ios-273-macos-273-are-out-now · Published: 2026-11-30T21:43:51.000Z · Discovered: 2026-12-01T10:15:39.980Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 27.3 , macOS 27.3, and others now available for testing. iOS 27 on an iPhone The second round of the current generation of developer betas has arrived, enabling developers to see what's coming to the public release in December. The third developer builds of iOS 27.3, iPadOS 27.3 , macOS 27.3 Golden Gate, watchOS 27.3 , visionOS 27.3 , and tvOS 27.3 appear after the second, which landed on Nove
+- **Spyware Disguised as Network Test App Hid in App Store for Months** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/app-store-spyware-issue · Published: 2026-11-30T23:24:56.000Z · Discovered: 2026-12-01T10:15:35.697Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: App Store app for six months, according to a report from 404 Media . The malware was developed by Robco, an Italian spyware vendor that reportedly sells to government clients. It was able to turn on an iPhone's microphone, track its location, access photos and videos, and on some devices, access WhatsApp chats. The "MySupport" app targeted Italians and was found by researchers from Italian digital
+- **WhatsApp drops support for older iOS and iPadOS versions starting today** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today · Published: 2026-12-01T01:11:41.000Z · Discovered: 2026-12-01T10:15:31.529Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: As WhatsApp announced in June , it is raising its minimum system requirements for iPhone and iPad users starting today. Here’s what you need to know. more… ]]>
+- **19 T-Mobile Cyber Monday Deals Worth Switching for, Including a Free iPhone 18 Pro and Galaxy Z Fold 8 - CNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE02N2tERl95TEVEald1S0tfLThQNTU4TFBpblJsYko4TFZ5RXRRTDc1dmFzWFpQcEVBSnRrX21mc0ZYVGphNV9neVJqM2tfWTUycWpkS1ktT3hNNzRyWkVTNGFRNE82QQ?oc=5 · Published: 2026-11-30T17:35:00.000Z · Discovered: 2026-12-01T10:15:17.280Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE02N2tERl95TEVEald1S0tfLThQNTU4TFBpblJsYko4TFZ5RXRRTDc1dmFzWFpQcEVBSnRrX21mc0ZYVGphNV9neVJqM2tfWTUycWpkS1ktT3hNNzRyWkVTNGFRNE82QQ?oc=5" target="_blank">19 T-Mobile Cyber Monday Deals Worth Switching for, Including a Free iPhone 18 Pro and Galaxy Z Fold 8</a> <font color="#6f6f6f">CNET</font>
+- **Best Cyber Monday iPhone deals live now — free iPhone 18 Pro Max with no trade-in, $300 off iPhone Air and more - Tom's Guide** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWNLbVZQb0VsN2pHR0IxSjlqbHFqdGNSUElZUE0tN0lySzBJdmNQU0pPNl9DSlhLRmViNFg4Ymh2ejVhQ3RJd29zYzVHZ0lRZVVlRDc0Mkx3cm9GUmE4Q1o2WUJ1NW1ycEdFdXhsNXFhd3hIdVVGbklYN3I4WW1hTHUtcTAyQ3ZnYlJWN2lCcVUwT2tOTndhTWlTcE1USW9YVnZyc0VvUVBKcVg4dmFReVhSeW9IOHJHRmVVQW1PQW9lc1RjZGFIQ2FqRHdOZnkwX0hiZU1aRlRXM3NFZm9MNUl6VUdTdw?oc=5 · Published: 2026-11-30T16:49:50.000Z · Discovered: 2026-12-01T10:15:17.252Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWNLbVZQb0VsN2pHR0IxSjlqbHFqdGNSUElZUE0tN0lySzBJdmNQU0pPNl9DSlhLRmViNFg4Ymh2ejVhQ3RJd29zYzVHZ0lRZVVlRDc0Mkx3cm9GUmE4Q1o2WUJ1NW1ycEdFdXhsNXFhd3hIdVVGbklYN3I4WW1hTHUtcTAyQ3ZnYlJWN2lCcVUwT2tOTndhTWlTcE1USW9YVnZyc0VvUVBKcVg4dmFReVhSeW9IOHJHRmVVQW1PQW9lc1RjZGFIQ2FqRHdOZnkwX0hiZU1aRlRXM3NFZm9MNUl6VUdTdw?oc=5" target="_blank">Best Cyber Monday
+- **A Spyware App Was Reportedly On The App Store For Six Months - Engadget** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3RhU1JpRDJSdC14MVlORko3UWVBSE1SVU9oNUNjRkktM1Q3M0dtVW4tWjNlNUJrLUtWeHZvNFEwNXpQdWVuOVVWbnFKUWlzTTNtWmdvNzBienpoM0U3ODZPVkYyYlJNWXdnLVk3d195WjBXUlFqTFlndU1VVUpUeHphMUV6bzB6d0VDMmZ0UnBuU29vWmt6cGVXb3pHSUNrR0NRYmZCMHA?oc=5 · Published: 2026-11-30T21:42:31.000Z · Discovered: 2026-12-01T10:15:17.168Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3RhU1JpRDJSdC14MVlORko3UWVBSE1SVU9oNUNjRkktM1Q3M0dtVW4tWjNlNUJrLUtWeHZvNFEwNXpQdWVuOVVWbnFKUWlzTTNtWmdvNzBienpoM0U3ODZPVkYyYlJNWXdnLVk3d195WjBXUlFqTFlndU1VVUpUeHphMUV6bzB6d0VDMmZ0UnBuU29vWmt6cGVXb3pHSUNrR0NRYmZCMHA?oc=5" target="_blank">A Spyware App Was Reportedly On The App Store For Six Months</a> <font color="#6f6f6f">Engadget</fon
+- **Verizon's Cyber Monday deal offers a free smartwatch and tablet when you buy an iPhone 18 Pro or Galaxy S26 Ultra - Business Insider** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFFrbi1RaHpTcWprTDJqM2dqYWpSYzBhcS15MlEzMThTcHBybEx4bWJrMWlVMHJGUmRNaTBiS1JtVU9QQUk4SEtES2RDeldrck5nTnBDaHVES3N2Y24wNWh5dEVJY2hyM2RqeFBOTmM2U2ZUSW9SMGlTOUFvRXcyUXdtemhjMXdlN2JkU2htbmJVWWNQS0VINQ?oc=5 · Published: 2026-11-30T17:24:00.000Z · Discovered: 2026-12-01T10:15:17.156Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFFrbi1RaHpTcWprTDJqM2dqYWpSYzBhcS15MlEzMThTcHBybEx4bWJrMWlVMHJGUmRNaTBiS1JtVU9QQUk4SEtES2RDeldrck5nTnBDaHVES3N2Y24wNWh5dEVJY2hyM2RqeFBOTmM2U2ZUSW9SMGlTOUFvRXcyUXdtemhjMXdlN2JkU2htbmJVWWNQS0VINQ?oc=5" target="_blank">Verizon's Cyber Monday deal offers a free smartwatch and tablet when you buy an iPhone 18 Pro or Galaxy S26 Ultra</a> <fo
+- **Make Your Old Phone Feel New Again for Less, Thanks to These Cyber Monday iPhone Case Deals - Popular Mechanics** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxQemp4SzMyNHpJdnVibTBVdm1rZnFGSjlEYXMyNElncUlJUkRDcTB0ck5oVGhaMHppMVhZSlJTNy1FSnpTdHZQUkNQdXl0Ym5VRDJXTDdwTllIczlDOXptTjZFZWVQd0Y5cGZKMTNhNWNKMzlXdjh0QjBib2V5V0ZIZ2lOR0FTSjVRTTdCT0FBc284SVlH?oc=5 · Published: 2026-11-30T20:32:00.000Z · Discovered: 2026-12-01T10:15:16.960Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQemp4SzMyNHpJdnVibTBVdm1rZnFGSjlEYXMyNElncUlJUkRDcTB0ck5oVGhaMHppMVhZSlJTNy1FSnpTdHZQUkNQdXl0Ym5VRDJXTDdwTllIczlDOXptTjZFZWVQd0Y5cGZKMTNhNWNKMzlXdjh0QjBib2V5V0ZIZ2lOR0FTSjVRTTdCT0FBc284SVlH?oc=5" target="_blank">Make Your Old Phone Feel New Again for Less, Thanks to These Cyber Monday iPhone Case Deals</a> <font color="#6f6f6f">Popular M
+- **4 Ways To Customize Your iPhone To Make It Look New Again - BGR** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1lcmZoN0IxbGNPYUNOQ2pKMC1ja01tYk8zUlJ0MG1WV3VWN2wydkx6X0ZjQVpBeGU3aW5vUjJQUEhoU1JvUkpFVUd5blVMTDliVHVaZnhYZF9VbEpJWGd6OUlkSjEtTGdBT2J2YlRCRGZEZw?oc=5 · Published: 2026-11-30T17:47:00.000Z · Discovered: 2026-12-01T10:15:16.829Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1lcmZoN0IxbGNPYUNOQ2pKMC1ja01tYk8zUlJ0MG1WV3VWN2wydkx6X0ZjQVpBeGU3aW5vUjJQUEhoU1JvUkpFVUd5blVMTDliVHVaZnhYZF9VbEpJWGd6OUlkSjEtTGdBT2J2YlRCRGZEZw?oc=5" target="_blank">4 Ways To Customize Your iPhone To Make It Look New Again</a> <font color="#6f6f6f">BGR</font>
+- **WhatsApp Stops Working on iPhones Running iOS 15.4 and Older from Today – Here's How to Fix It - Beebom Gadgets** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZwdXg2V25HM29FT2dqRC1ydjVXSGxHOFdKX0FDMGs4ZEJCQW9iTG1FbXlQa0xFdDQzNkRNVzVyYUZTYjdrWjk1NEdGTVlOYnZMVzktVUhwQVI0Q1pLVnYxQlVEc05JYU5yVXQ4YnhzZ09BZUM5a2gwY2ZPa0dYUnIxQUdqb05QdTNHSkVB?oc=5 · Published: 2026-11-30T10:49:41.000Z · Discovered: 2026-12-01T10:15:16.754Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZwdXg2V25HM29FT2dqRC1ydjVXSGxHOFdKX0FDMGs4ZEJCQW9iTG1FbXlQa0xFdDQzNkRNVzVyYUZTYjdrWjk1NEdGTVlOYnZMVzktVUhwQVI0Q1pLVnYxQlVEc05JYU5yVXQ4YnhzZ09BZUM5a2gwY2ZPa0dYUnIxQUdqb05QdTNHSkVB?oc=5" target="_blank">WhatsApp Stops Working on iPhones Running iOS 15.4 and Older from Today – Here's How to Fix It</a> <font color="#6f6f6f">Beebom Gadgets
+- **PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts - Android Authority** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGViOWdzdEpBSjdJbk9vOThRNV94SXdhR2ZFRENCQS1LMk5FVmdITUVtT05BWEQ3Y3NYYTM5T2J2c3dIdFkyTzJQSGFEZkVLNHFRc09GNktmMTlEU2ZXSVhOS0k0Tm9NLVYxT3RjUk1KNHRMOEVzN2lmSUNWa3hsSQ?oc=5 · Published: 2026-12-01T04:47:00.000Z · Discovered: 2026-12-01T10:15:16.732Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGViOWdzdEpBSjdJbk9vOThRNV94SXdhR2ZFRENCQS1LMk5FVmdITUVtT05BWEQ3Y3NYYTM5T2J2c3dIdFkyTzJQSGFEZkVLNHFRc09GNktmMTlEU2ZXSVhOS0k0Tm9NLVYxT3RjUk1KNHRMOEVzN2lmSUNWa3hsSQ?oc=5" target="_blank">PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts</a> <font color="#6f6f6f">Android Authority</font>
+- **Is someone spying on your iPhone? The 4 built-in settings you should check right now - Tom's Guide** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWZZOFBFRXVfdV9ONWgyc1c4Tjg3U1hzSnZoVWNJbm1IX3R0b0JKb1p0WDB3NjN2SG9jLTFQaWNYWDdqTWhyOFB6ZVMzRl9ZWEdJdEtldWx5VFB3Y2pYMzEwMHMzZGRiVktjWjVveER6X19raE9XOXpGWHBQeFRDbENtbFRSUDRLeDhoVVhFc090d1RPSTAyOFBjeUtMSU8wd0JsNlJHb0JUYVlYNE9DMjlkUGZNaGVyVjl0Z2FVcGI1Zw?oc=5 · Published: 2026-12-01T08:00:00.000Z · Discovered: 2026-12-01T10:15:16.718Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWZZOFBFRXVfdV9ONWgyc1c4Tjg3U1hzSnZoVWNJbm1IX3R0b0JKb1p0WDB3NjN2SG9jLTFQaWNYWDdqTWhyOFB6ZVMzRl9ZWEdJdEtldWx5VFB3Y2pYMzEwMHMzZGRiVktjWjVveER6X19raE9XOXpGWHBQeFRDbENtbFRSUDRLeDhoVVhFc090d1RPSTAyOFBjeUtMSU8wd0JsNlJHb0JUYVlYNE9DMjlkUGZNaGVyVjl0Z2FVcGI1Zw?oc=5" target="_blank">Is someone spying on your iPhone? The 4 built-in settings you sho
+- **WhatsApp drops support for older iPhones: Check if your device will still run the app - HT Tech** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzF4ak5uQUNpdlJPLWdGcDN6ZXFoS0tfODBwNUFDc2U0dC1uZ21XYXRoTGIxTVJZV0taNXJWeXdXTXd6TmlueWwzYjJZYTNKb1MzemU3NThrcWxwSklOUmQzRS1pZ3FrT1c4TTNrbDBRUHk0WkI2NmtqS0lJRkNZVGN1ZDJ0am9sVE91QWJDVWlUektxdjFTNGZZRUhvN21VN1NMa2xWaDAtemtXNXRwNjdDVVh3SFpWbGhTakVNLWJoSFRhLWhxeE9ZdEUwYUowYXBMOXNTNE03VXRKQVp3?oc=5 · Published: 2026-12-01T05:48:52.000Z · Discovered: 2026-12-01T10:15:16.670Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzF4ak5uQUNpdlJPLWdGcDN6ZXFoS0tfODBwNUFDc2U0dC1uZ21XYXRoTGIxTVJZV0taNXJWeXdXTXd6TmlueWwzYjJZYTNKb1MzemU3NThrcWxwSklOUmQzRS1pZ3FrT1c4TTNrbDBRUHk0WkI2NmtqS0lJRkNZVGN1ZDJ0am9sVE91QWJDVWlUektxdjFTNGZZRUhvN21VN1NMa2xWaDAtemtXNXRwNjdDVVh3SFpWbGhTakVNLWJoSFRhLWhxeE9ZdEUwYUowYXBMOXNTNE03VXRKQVp3?oc=5" target="_blank">WhatsApp drops support for 
+- **Leaked iPhone 18e Dummy Unit - Andro-News** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jSDY4NWt2cVVHVjNZMG5NckJmRGRKanhYZDZYSnJEd1JtNUVqbFRqSDFrMlVrWU1CX2hxcG5fZFhORVdyZGtxWi1VZE9YaUN6dzd3eGt3a1lFS2pMYlJpdFhpams2QQ?oc=5 · Published: 2026-12-01T09:39:05.000Z · Discovered: 2026-12-01T10:15:16.652Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jSDY4NWt2cVVHVjNZMG5NckJmRGRKanhYZDZYSnJEd1JtNUVqbFRqSDFrMlVrWU1CX2hxcG5fZFhORVdyZGtxWi1VZE9YaUN6dzd3eGt3a1lFS2pMYlJpdFhpams2QQ?oc=5" target="_blank">Leaked iPhone 18e Dummy Unit</a> <font color="#6f6f6f">Andro-News</font>
+- **Is Google Authenticator not working on iPhone? Version 5.2.2 crashes on iOS 27, so don't update yet - Nacionale** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0t5YlhBLVFnUWtDaGJNSDBIcDJOYklKQktCWlpJSFBkMV9YcllLYlZnVXBhQUNXLUFISmhLNzVRaktCdXBhOVhrelljNmZPdlFsYmM5NnltbEFZR05Fc0dUQnVBWlJ0Q2hnVDU4LWN4TWozN1BSRE1iNmFad3lWR1l1WUdmTm84eEwwRkVzd0UyU0piYjFNTGR5NUxJUThSMVF0M2hVaHpYc3JGaDU2bWlwQk9ySVEw?oc=5 · Published: 2026-12-01T03:27:27.000Z · Discovered: 2026-12-01T10:15:16.613Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0t5YlhBLVFnUWtDaGJNSDBIcDJOYklKQktCWlpJSFBkMV9YcllLYlZnVXBhQUNXLUFISmhLNzVRaktCdXBhOVhrelljNmZPdlFsYmM5NnltbEFZR05Fc0dUQnVBWlJ0Q2hnVDU4LWN4TWozN1BSRE1iNmFad3lWR1l1WUdmTm84eEwwRkVzd0UyU0piYjFNTGR5NUxJUThSMVF0M2hVaHpYc3JGaDU2bWlwQk9ySVEw?oc=5" target="_blank">Is Google Authenticator not working on iPhone? Version 5.2.2 crashes on iOS 27,
+- **iPhone Air 2 to get a second camera and a larger battery - mobidevices.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVEc2xqclpQNk1NYWZtcW1JUzBWNml0dnJrbXBwRllRT3FIcWtEVzNnX2l6NlRuSXZ4RmhCYlBIZ2Fsa3NCS2I5bHhxZ0lhUXNORTFEVC00cUYyVXh3V3NDazdnT19aRG84Zm1ZcEFtRjE5eklQaHp6emxMSEpQdXR3?oc=5 · Published: 2026-11-30T21:49:17.000Z · Discovered: 2026-12-01T10:15:16.562Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVEc2xqclpQNk1NYWZtcW1JUzBWNml0dnJrbXBwRllRT3FIcWtEVzNnX2l6NlRuSXZ4RmhCYlBIZ2Fsa3NCS2I5bHhxZ0lhUXNORTFEVC00cUYyVXh3V3NDazdnT19aRG84Zm1ZcEFtRjE5eklQaHp6emxMSEpQdXR3?oc=5" target="_blank">iPhone Air 2 to get a second camera and a larger battery</a> <font color="#6f6f6f">mobidevices.com</font>
+- **WhatsApp warns iPhone users: Visiting a malicious website could put your apps at risk - CNBC TV18 - LinkedIn** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkpIZlpscTItbndXWHZnczFUUDQtc3hiOWhqbWNwZXJIX00ya2FkQTZEX0ttakRUSDRrOWMwd21iWF9rTWhuUjdsQ2RJbV8yeGZ5YWhWQlRDQVVwUExOOXlfZzdVbllqZHpLSDRWaHB4MXVhTC1aYjRESnJWMUYwM1NpVF9xT24yUmRQdm8zb2M3cEE1Z1h2MHZyLVcyeVZuOWVscEc2RjJqUGNfT3poallmekFPNTE0UlhiNHJObWM?oc=5 · Published: 2026-11-30T18:24:39.000Z · Discovered: 2026-12-01T10:15:16.488Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkpIZlpscTItbndXWHZnczFUUDQtc3hiOWhqbWNwZXJIX00ya2FkQTZEX0ttakRUSDRrOWMwd21iWF9rTWhuUjdsQ2RJbV8yeGZ5YWhWQlRDQVVwUExOOXlfZzdVbllqZHpLSDRWaHB4MXVhTC1aYjRESnJWMUYwM1NpVF9xT24yUmRQdm8zb2M3cEE1Z1h2MHZyLVcyeVZuOWVscEc2RjJqUGNfT3poallmekFPNTE0UlhiNHJObWM?oc=5" target="_blank">WhatsApp warns iPhone users: Visiting a malicious website could put 
+- **WhatsApp Needs iOS 15.5 Now, Which iPhones Still Work - Meteora Web** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNNy1zZHp1Y1BzbXZUMzVjZHJmeWFtNFZrZFpvbnpxMDg5MElwTEpPR3NKSDFSTGlCRkx5eUhWX2J1T194UGs4d1BGLVFCT1NSRV9TLWlodFZ1SlpUS2F2Q2haTk8wclFySUFYbG5IMlVTUGVrcmNYWUxEa21NVGxIMHgwQmJReVNXMmgtczZWNXpCdGo0QWt0VENR?oc=5 · Published: 2026-11-30T18:46:43.000Z · Discovered: 2026-12-01T10:15:16.424Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNNy1zZHp1Y1BzbXZUMzVjZHJmeWFtNFZrZFpvbnpxMDg5MElwTEpPR3NKSDFSTGlCRkx5eUhWX2J1T194UGs4d1BGLVFCT1NSRV9TLWlodFZ1SlpUS2F2Q2haTk8wclFySUFYbG5IMlVTUGVrcmNYWUxEa21NVGxIMHgwQmJReVNXMmgtczZWNXpCdGo0QWt0VENR?oc=5" target="_blank">WhatsApp Needs iOS 15.5 Now, Which iPhones Still Work</a> <font color="#6f6f6f">Meteora Web</font>
+- **10 iPhone deals to shop this Cyber Monday, from the iPhone 18 to the Pro Max - The Independent** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3VOVEFCTzh2Z2pyeTRRTVRyTl9LenJLNm5NSWZFYlhYTHVYT0VrdE9rMThkcXVHUzE5Vkh3Z0UxcHZCTjJrLTlGWmZQdEczSzRBTTVLMHI3MUhnRHRtOS0tU3dWYzRHMmIxdnpXM0VBemxmUzR1dTBWQkRuUTZHOEY3MzNYV2pzelN0ZFdzczhUOTFSNzdvcU9mN2Q1MDkxSWI2bXJsVUs3UHBY?oc=5 · Published: 2026-11-30T17:56:00.000Z · Discovered: 2026-12-01T10:15:16.412Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3VOVEFCTzh2Z2pyeTRRTVRyTl9LenJLNm5NSWZFYlhYTHVYT0VrdE9rMThkcXVHUzE5Vkh3Z0UxcHZCTjJrLTlGWmZQdEczSzRBTTVLMHI3MUhnRHRtOS0tU3dWYzRHMmIxdnpXM0VBemxmUzR1dTBWQkRuUTZHOEY3MzNYV2pzelN0ZFdzczhUOTFSNzdvcU9mN2Q1MDkxSWI2bXJsVUs3UHBY?oc=5" target="_blank">10 iPhone deals to shop this Cyber Monday, from the iPhone 18 to the Pro Max</a> <font color="#
+- **iPhone 20 Pro Without Dynamic Island? Concept Video Offers Sneak Peek - Esquire India** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTdpMFpCSEJBOVVDaHZZNWlxNUhTeE5SSWxwNklMbTA3UnN2dXlNTEVEbGVLT1ZJMVJhLWMtNWc2djNnUWJic2RmUUJaRmlxOE4tZk1VdzJWckxxN0NJSWx3N3RvZmFtR3hDYk1tRFZxUUFQT3Y5YkUzX0lsZXhQeUFKQ1pBdjdEWUdKa1IxVDhZc1NnYmxvUXBoUTVyR3lnX250dWxra05MRHlzN05BREhEYlozcHY2Mnh6dTFB0gHLAUFVX3lxTE1EZjRFVjRvMVA2R0hDM3paRHNaQnp0SEQ5RUxMTHpWYW5kRnZCWjJLanYydjJWajUwWWE5X29WdlI1My1MZXROZG9YRkR4Nm9pencyY1JUMGNJODRRLWgyRUZnTExhOXNBX0xtQTVrVGFpbzBSV2poRHJUN05DU3V1X0Z2YXlLT2prdmhabF92eEZTYzNoQ3FXWU9IYV9veDRjaFNNVThhQUN0U28yOXV1bHY5RXJYWWV0TUdzVTY1RFV3ZkVRUVV0N3Rn?oc=5 · Published: 2026-12-01T06:23:33.000Z · Discovered: 2026-12-01T10:15:16.341Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTdpMFpCSEJBOVVDaHZZNWlxNUhTeE5SSWxwNklMbTA3UnN2dXlNTEVEbGVLT1ZJMVJhLWMtNWc2djNnUWJic2RmUUJaRmlxOE4tZk1VdzJWckxxN0NJSWx3N3RvZmFtR3hDYk1tRFZxUUFQT3Y5YkUzX0lsZXhQeUFKQ1pBdjdEWUdKa1IxVDhZc1NnYmxvUXBoUTVyR3lnX250dWxra05MRHlzN05BREhEYlozcHY2Mnh6dTFB0gHLAUFVX3lxTE1EZjRFVjRvMVA2R0hDM3paRHNaQnp0SEQ5RUxMTHpWYW5kRnZCWjJLanYydjJWajUwWWE5X29WdlI1My
+- **How To Make Your iPhone Easier To Use With One Hand - BGR** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMickFVX3lxTFBveUJSejlVaFNlbFloWTh6YVRHc0dHQVNzWjRhUGNxMVJrUUhRSFc0OFE2WVlhVkJ1ZnZnSVJmdndlckFhZHZZVUJfM2NNUnJ6Ym5CT3RaUXpXa2g5dWhJV3BwcWMwejdvdjF3YmhWb2NfUQ?oc=5 · Published: 2026-11-30T19:17:00.000Z · Discovered: 2026-12-01T10:15:16.326Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBveUJSejlVaFNlbFloWTh6YVRHc0dHQVNzWjRhUGNxMVJrUUhRSFc0OFE2WVlhVkJ1ZnZnSVJmdndlckFhZHZZVUJfM2NNUnJ6Ym5CT3RaUXpXa2g5dWhJV3BwcWMwejdvdjF3YmhWb2NfUQ?oc=5" target="_blank">How To Make Your iPhone Easier To Use With One Hand</a> <font color="#6f6f6f">BGR</font>
+- **WhatsApp warns iPhone users: Visiting a malicious website could put your apps at risk - CNBC TV18** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUwtZkFRZTJGTnRVanhTYWlDek9scHpxcWFtTVpsaHpfckpRWEJmX1NMUy15SmdnV3B5VkljUzZCc2JPQUdTajJTNl8wRDdwU3pFRUlBQmdoRHVYYi1nTmp5czVrdTBibGR6Qm9YWUY4bXhxeTFXb19Yc1RibFF3b0doVURqUlJiS2lhcXo2NU9OZnpwU3U0SVdvRG9kRXhwci11NDBrWkR2clRpaWRXeGRPQ0FUNW9GWnRyb19XNHNzRi1JUlRQcGlYb0Exd9IB0wFBVV95cUxON3RKeUZmTng2c3lxaFdUNE5DblE2c1BGOVRmNDFxZ2I5aWRiMVR5alhleHZfcnNOc19qQ3N0VHI4MUdXd29rNnRndjB1WjJvMlFvMVFGNHZSLVlHTzZmY2R2MVgxM3h3T3I2cHZkelFkTnJQT0oxeVdQVmVrc2E4ekJtQUsyV0ozdlJDLTZBQmltYi11blBzNFJNalZwZkktMXQydDNyVWhZaWxvb0dSLTExcFRCOERScTdsQmM0anJVZkozVzMwU1BQcnlIODd2al9Z?oc=5 · Published: 2026-11-30T18:04:54.000Z · Discovered: 2026-12-01T10:15:16.306Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUwtZkFRZTJGTnRVanhTYWlDek9scHpxcWFtTVpsaHpfckpRWEJmX1NMUy15SmdnV3B5VkljUzZCc2JPQUdTajJTNl8wRDdwU3pFRUlBQmdoRHVYYi1nTmp5czVrdTBibGR6Qm9YWUY4bXhxeTFXb19Yc1RibFF3b0doVURqUlJiS2lhcXo2NU9OZnpwU3U0SVdvRG9kRXhwci11NDBrWkR2clRpaWRXeGRPQ0FUNW9GWnRyb19XNHNzRi1JUlRQcGlYb0Exd9IB0wFBVV95cUxON3RKeUZmTng2c3lxaFdUNE5DblE2c1BGOVRmNDFxZ2I5aWRiMVR5alhleH
+- **iPhone 18 and iPhone 18e may share more of their build than expected - GSMArena.com news - GSMArena.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSlpnNzBmbEhzMFBROWc0cExIaTlVeEZiUlZwTDFNTmZMQlpPdXVfcmoxYVE2VThFUVFBVTZ4ZFl5SmF6UmJkd0kteFZKV2lYY0RVVWJOWFpmMnNmZQ?oc=5 · Published: 2026-11-30T22:59:02.000Z · Discovered: 2026-12-01T10:15:16.250Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSl
+- **36 best Black Friday phone deals: iPhone Air, Google Pixel 11 Pro, and more - Mashable** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRDJodV9sNDF1Qm42Uk14MkhiX25ZX2hUb01BTzQ0UHdNelBoR0dWX3VXaUxobW5VOG5tZVYzUzdCQ2VwRUlGWmZvUnNIMmUyNmlHYTFrUmVFTnE1U2FWRTJOU0psXzVVTlQxOUxtdDQwVThQRUJLeg?oc=5 · Published: 2026-12-01T00:32:03.000Z · Discovered: 2026-12-01T10:15:16.127Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRDJodV9sNDF1Qm42Uk14MkhiX25ZX2hUb01BTzQ0UHdNelBoR0dWX3VXaUxobW5VOG5tZVYzUzdCQ2VwRUlGWmZvUnNIMmUyNmlHYTFrUmVFTnE1U2FWRTJOU0psXzVVTlQxOUxtdDQwVThQRUJLeg?oc=5" target="_blank">36 best Black Friday phone deals: iPhone Air, Google Pixel 11 Pro, and more</a> <font color="#6f6f6f">Mashable</font>
+- **Can One Website Hack Your iPhone? WhatsApp Security Warning Raises Alarm - Howl.Link** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zSkFPZl9veDVSeHJsTkJDRV9RbjBvcWJ5SkJ5dlQwcnQ0MHEwc2NqTmlLYjJHUE5nR29r?oc=5 · Published: 2026-12-01T05:26:57.000Z · Discovered: 2026-12-01T10:15:15.964Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zSkFPZl9veDVSeHJsTkJDRV9RbjBvcWJ5SkJ5dlQwcnQ0MHEwc2NqTmlLYjJHUE5nR29r?oc=5" target="_blank">Can One Website Hack Your iPhone? WhatsApp Security Warning Raises Alarm</a> <font color="#6f6f6f">Howl.Link</font>
+- **Kunal Shah warns iPhone users of major security risk, urges them to update iOS immediately - IndulgExpress** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnp5OUljc0trb2EtN2J1SDIxVy1GUnNkbUpkbEc4ekRYZU5RWWxHcEFOdDNzbDZ1Z3FFTDBBNUtTaV9wbHJlenpwcHJHUnJPS0pCRDNZRkZvY3Q5Y1MybHZmbmJjb3VuSUd1N09qVlJfcmlKT2JEQS1qcW1WbUozQUVHTERfZDJ6NDAzUlVVbUxFdXc5dG5qa0hrQ0Y5TThfckcteGcwWUlsOU8xdkQ5TkFNR1RYaU5vcVI4QmxsbWd3NHVpQzM5Mkw5MzlQaFlsUUx6bjFPQdIB5AFBVV95cUxQc0RNQUVPUUVaTWN3SW04NUM2N1BsSGFub3dkcWE1c0JtUnlkc2pvb1ZfSmNnT0dYT0RCT1pES056Q3BUeVd0WWVYbTMyM0ZJX0pvRGZfQWFoamZIQVV6Wi1DS25UNjE2Q2NBY2FEYmdhUEw3N1VDX1c1aG94ckZJaUxIUmJvckYyVHVQWDRMYkpoMUdQODhGbk9qc01aanNFMUhYY256RDdSMDFkZERDQ2Z2LTBObDR6Wlc3ci1ITWJ0bjhrdHcyVHM4OUFzckRfbUJGR0N0d2ZJOElVUWstcnpab2s?oc=5 · Published: 2026-12-01T09:11:08.000Z · Discovered: 2026-12-01T10:15:15.887Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnp5OUljc0trb2EtN2J1SDIxVy1GUnNkbUpkbEc4ekRYZU5RWWxHcEFOdDNzbDZ1Z3FFTDBBNUtTaV9wbHJlenpwcHJHUnJPS0pCRDNZRkZvY3Q5Y1MybHZmbmJjb3VuSUd1N09qVlJfcmlKT2JEQS1qcW1WbUozQUVHTERfZDJ6NDAzUlVVbUxFdXc5dG5qa0hrQ0Y5TThfckcteGcwWUlsOU8xdkQ5TkFNR1RYaU5vcVI4QmxsbWd3NHVpQzM5Mkw5MzlQaFlsUUx6bjFPQdIB5AFBVV95cUxQc0RNQUVPUUVaTWN3SW04NUM2N1BsSGFub3dkcWE1c0JtUn
+- **Cyber Monday iPhone Deals Still Available: Up to $1,200 Off the iPhone Duo and iPhone 18 Pro Max - CNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNDl4UVRHQWd4b3FxRS1zdF85NVVnWks0bnk4OExaSlVwTEpraExfZ1FHWWVLYnVWUEtsM3hLUGdOM0pkYU56WVRTbFdxMno4OGpFTDJIQUNCUWQ3cXd6eW1SNHREX2FnWlE?oc=5 · Published: 2026-12-01T08:59:00.000Z · Discovered: 2026-12-01T10:15:15.860Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNDl4UVRHQWd4b3FxRS1zdF85NVVnWks0bnk4OExaSlVwTEpraExfZ1FHWWVLYnVWUEtsM3hLUGdOM0pkYU56WVRTbFdxMno4OGpFTDJIQUNCUWQ3cXd6eW1SNHREX2FnWlE?oc=5" target="_blank">Cyber Monday iPhone Deals Still Available: Up to $1,200 Off the iPhone Duo and iPhone 18 Pro Max</a> <font color="#6f6f6f">CNET</font>
+- **Best Cyber Monday phone deals 2026: Up to 33% off iPhones, Pixels and more - ZDNET** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROWdJTW43Z0VCcWl3OTVVUmU2dXJUVERkMUpyeFgyOGtaY0ZlZHJWX2pfTFdWRHN2Qkp0RlZJT2NhZjVBbmJCd0FWV1FHaUUydDFwSzAwXzEwNXlJbDNRQWFFMkNWTE5mdkZIcWJTOA?oc=5 · Published: 2026-11-30T16:09:00.000Z · Discovered: 2026-12-01T10:15:15.846Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROWdJTW43Z0VCcWl3OTVVUmU2dXJUVERkMUpyeFgyOGtaY0ZlZHJWX2pfTFdWRHN2Qkp0RlZJT2NhZjVBbmJCd0FWV1FHaUUydDFwSzAwXzEwNXlJbDNRQWFFMkNWTE5mdkZIcWJTOA?oc=5" target="_blank">Best Cyber Monday phone deals 2026: Up to 33% off iPhones, Pixels and more</a> <font color="#6f6f6f">ZDNET</font>
+- **Ternus’s First Apple Earnings: 47.9% Margin Company-Wide [2026] - shattered.io** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxPdEcwMHdEaWY5RzVFZ0piRkt0eUF3TW51eG5yZ0FxTmZfSUdCVWlCRjJHMWJodnZTZmlRcDdiZEJrTk1YVjkyUHUtNXNHOE9IMEgteUxfbVVMdVFSTVB0OUVjTnNEbmlKOTY5clBDZ3pOZHVSeTlqLUF3RXE4aXhHbllRZw?oc=5 · Published: 2026-11-02T00:59:24.000Z · Discovered: 2026-12-01T10:15:45.861Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPdEcwMHdEaWY5RzVFZ0piRkt0eUF3TW51eG5yZ0FxTmZfSUdCVWlCRjJHMWJodnZTZmlRcDdiZEJrTk1YVjkyUHUtNXNHOE9IMEgteUxfbVVMdVFSTVB0OUVjTnNEbmlKOTY5clBDZ3pOZHVSeTlqLUF3RXE4aXhHbllRZw?oc=5" target="_blank">Ternus’s First Apple Earnings: 47.9% Margin Company-Wide [2026]</a> <font color="#6f6f6f">shattered.io</font>
+- **Apple joins a parade of technology hiccups in recent days - Japan Today** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU9wQTJZSWZCVGk0UjZuVTZtSVhaVG1HTUQzMHRoemR4eDJ6T2pyenVXei1HVW9BYnFwMV93d2x2Y3l1SlFHRXdiWE9zMVBIQmE3cGFaWWRJOGdTeGNwNV93VTNDNXhXaW81TUR4RE1qLTItaFFfSHprdW9BZkR1a3l1WUgwMTNwT1RnOHo3aV9OX1JyMnlKazhn?oc=5 · Published: 2026-11-18T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.292Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOUU9wQTJZSWZCVGk0UjZuVTZtSVhaVG1HTUQzMHRoemR4eDJ6T2pyenVXei1HVW9BYnFwMV93d2x2Y3l1SlFHRXdiWE9zMVBIQmE3cGFaWWRJOGdTeGNwNV93VTNDNXhXaW81TUR4RE1qLTItaFFfSHprdW9BZkR1a3l1WUgwMTNwT1RnOHo3aV9OX1JyMnlKazhn?oc=5" target="_blank">Apple joins a parade of technology hiccups in recent days</a> <font color="#6f6f6f">Japan Today</font>
+- **Apple Documents Extra Apple Intelligence Usage Limits Per iCloud+ Paid Tier** — Daring Fireball
+  - Link: https://support.apple.com/en-us/127901 · Published: 2026-11-21T18:02:51.000Z · Discovered: 2026-12-01T10:15:42.650Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple Support: Starting with the 2027 software releases, Siri AI and Apple Intelligence features are available for free for users with a supported device set to a supported language. Some features rely on powerful server models and have limits where increased access is available with eligible iCloud+ plans, starting with the 27.3 release. These include, but aren’t limited to, features in these cat
+- **OpenAI Countersues Apple for Stealing Trade Secrets** — Daring Fireball
+  - Link: https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1 · Published: 2026-11-27T23:50:13.000Z · Discovered: 2026-12-01T10:15:42.182Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Tim Bradshaw and Michael Acton, reporting for the Financial Times: “Apple set quite a trap for employees,” the complaint said. “Bright young minds thought they would work in Cupertino. Instead they were joining Hotel California: you can check out any time you like, but you can never leave.” Apple said: “OpenAI’s counterclaims are a transparent attempt to distract from the substance of Apple’s laws
+- **Vocal Remover for Mac: How to Remove or Isolate Vocals From a Song** — Macworld
+  - Link: https://www.macworld.com/article/3286848/vocal-remover-for-mac-how-to-remove-or-isolate-vocals-from-a-song.html · Published: 2026-12-01T08:00:00.000Z · Discovered: 2026-12-01T10:15:38.076Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Vocal remover offers pro-level quality for everyone Full audio processing suite for professional and casual use See Plans Trying to learn a harmony that’s hard to hear over the band? Maybe you can follow the melody but can’t quite make out what the backing singers are doing in the chorus. Isolating the vocals lets you listen to the voices on their own. It’s also useful if you want to pull
+- **Apple Earnings: Supply and Memory Costs Cloud Immense iPhone Demand Picture - Morningstar** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTZtLVJzT0xzSnBkdi13QW4yZ0ItbTVSdGJSeDczaVBmeGlWZVZlU1VJV3pjb0t5aHIybHUtSXpfT3F4eTRiM0h0c0U1RlkwbmtkR0pvSFJia1FwSXdkNFlzb21FOVJaTTh0ZHZYSnhiQlhnR3V4bllSYUs2ZE9RU2xlbmFJUTRiOEhsVXpJSnpZZFlGS2pzeGF2cm13dkpS?oc=5 · Published: 2026-07-31T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.771Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTZtLVJzT0xzSnBkdi13QW4yZ0ItbTVSdGJSeDczaVBmeGlWZVZlU1VJV3pjb0t5aHIybHUtSXpfT3F4eTRiM0h0c0U1RlkwbmtkR0pvSFJia1FwSXdkNFlzb21FOVJaTTh0ZHZYSnhiQlhnR3V4bllSYUs2ZE9RU2xlbmFJUTRiOEhsVXpJSnpZZFlGS2pzeGF2cm13dkpS?oc=5" target="_blank">Apple Earnings: Supply and Memory Costs Cloud Immense iPhone Demand Picture</a> <font color="#6f6f6f">Morningst
+- **Apple Earnings Preview: Tim Cook's Last Report as CEO Meets a Near-Record Stock - tastylive** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNblE5aDd0WkM1TmladEtOM1dqb1IzMWl2M3hPTWx5dnZieUpBQjIzdTZsQ2wyU3Mwa00zYW1jWV9PcGdSbUZXQzdCalhBMFExRExFbGlrTlR4OWhibTI5TzFyZ3hFVllodW1kdFVTUk1UZkFwNTV5Vi0wcm05TktEcVRzQl91aWNYYmZxZ28taGJyZ051dDdKLWhXUGVYSk9lVUIxWDMzOWU2ZUxZeDdpV3kwdVZIQmZnanc?oc=5 · Published: 2026-07-27T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.687Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNblE5aDd0WkM1TmladEtOM1dqb1IzMWl2M3hPTWx5dnZieUpBQjIzdTZsQ2wyU3Mwa00zYW1jWV9PcGdSbUZXQzdCalhBMFExRExFbGlrTlR4OWhibTI5TzFyZ3hFVllodW1kdFVTUk1UZkFwNTV5Vi0wcm05TktEcVRzQl91aWNYYmZxZ28taGJyZ051dDdKLWhXUGVYSk9lVUIxWDMzOWU2ZUxZeDdpV3kwdVZIQmZnanc?oc=5" target="_blank">Apple Earnings Preview: Tim Cook's Last Report as CEO Meets a Near-Record St
+- **Apple revenue forecast lags Wall Street targets as iPhone maker struggles with supply chain - The Hindu** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZTJtcVdJR2RvdzZPRE9vYXR6enRVTUhIWXlRY09yUGNJVzhDOU9BcGdQVFUtYWZFOUJDRjlMNTVncU1za3RnU1VUQ1RWXzI2SkwzYjN2ZHFacE4zMksyOWdxcTFHWGxpWHlyenI1QURyeE5jNDc0TFVYMmZSdEhqUENnQzBHZWNTWVBWX1dkbXluY0w0bHo2cnZkWDhaOFNTeDNCNFowOFd1U01VeDZjZWpnY0dSZjNFbldTbm1sNHQ1d3VYN28zMHBYMjU0VEE1c3drWjRVTmZ5b2I4Y2NEUnN4VHVqLXI0RkIyMdIB8wFBVV95cUxOVTl2a1BYZ2ZPVFE2R2h4MWliTk85Vzh0N05XbnpTQ05kVUdRd3NwWER3cVlrV2F4dV9Wd3lCcXdyX0trcDNMM2t1VXNYZzBwQ1dJZlZqY0lXRG83UmFqQ0Y5SEF4d2NCSVdlNTU1VkNhX0g1eEJINFFHQ0NKbDNGRmJyUkdLZHpPN1ZvVE4xMmg2VnhGcTVwV2lnajJtT3NMYnI0aWpxSUZRZE9TdXJrOG90Vy1TaVJ3bzRlQXd0ZFMtMkZPQ3A5cTNnT2Y2aGdlWHlpbzVmdzE0RmNxZ2FFLXBQczdONHJTTUpTeVo1Zm9CSjQ?oc=5 · Published: 2026-07-31T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.594Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZTJtcVdJR2RvdzZPRE9vYXR6enRVTUhIWXlRY09yUGNJVzhDOU9BcGdQVFUtYWZFOUJDRjlMNTVncU1za3RnU1VUQ1RWXzI2SkwzYjN2ZHFacE4zMksyOWdxcTFHWGxpWHlyenI1QURyeE5jNDc0TFVYMmZSdEhqUENnQzBHZWNTWVBWX1dkbXluY0w0bHo2cnZkWDhaOFNTeDNCNFowOFd1U01VeDZjZWpnY0dSZjNFbldTbm1sNHQ1d3VYN28zMHBYMjU0VEE1c3drWjRVTmZ5b2I4Y2NEUnN4VHVqLXI0RkIyMdIB8wFBVV95cUxOVTl2a1BYZ2ZPVFE2R2
+- **Apple Q3 2026 earnings preview - IG** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmVEZFJiT0RvclRjZkFEZ2t2a0lsbmpsR1JvZkVWZFA2ZFFRdWhvbHNmUEZNS3lKTGNQenlINkxYcjQ5c1ZmYzFLNUY2cUMzbGZycDUwb0lXSkluOEhwb0hrNGFZenY4Q2VHQjI1bUJVUkdxZlZORlhFLUdjaHR0aUN6U3NhT3M?oc=5 · Published: 2026-07-22T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.355Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmVEZFJiT0RvclRjZkFEZ2t2a0lsbmpsR1JvZkVWZFA2ZFFRdWhvbHNmUEZNS3lKTGNQenlINkxYcjQ5c1ZmYzFLNUY2cUMzbGZycDUwb0lXSkluOEhwb0hrNGFZenY4Q2VHQjI1bUJVUkdxZlZORlhFLUdjaHR0aUN6U3NhT3M?oc=5" target="_blank">Apple Q3 2026 earnings preview</a> <font color="#6f6f6f">IG</font>
+- **Apple earnings preview: Q4 2026 - S&P Global** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmRlNV9UMjZBbU5LYzdBaGE3M1F0ME5qb1hWUm4wMHZCeUY3ZDZ3ZVgwUjg3QmU0NG5DNlVsTzJBWU8yQjV3OXZSbWRVTnBvYmstTDE4dU1uVDVWYWQ0SDVDU0ROelRUN2xxczFseU5WaVg4NS1xdXhLcTJzaE5aSTBkZWliT2lRZlhrbDdUT0dwZHYyUW9QSjZyR20zZDNielJGaEppREY3X2dCZnc?oc=5 · Published: 2026-10-29T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.092Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmRlNV9UMjZBbU5LYzdBaGE3M1F0ME5qb1hWUm4wMHZCeUY3ZDZ3ZVgwUjg3QmU0NG5DNlVsTzJBWU8yQjV3OXZSbWRVTnBvYmstTDE4dU1uVDVWYWQ0SDVDU0ROelRUN2xxczFseU5WaVg4NS1xdXhLcTJzaE5aSTBkZWliT2lRZlhrbDdUT0dwZHYyUW9QSjZyR20zZDNielJGaEppREY3X2dCZnc?oc=5" target="_blank">Apple earnings preview: Q4 2026</a> <font color="#6f6f6f">S&P Global</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/black-friday-nab-this-13-inch-macbook-air-with-m5-for-just-999 · Published: 2026-11-27T15:56:46.000Z · Discovered: 2026-12-01T10:15:40.443Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Black Friday discount , making the M5 13-inch MacBook Air just $999. M5 MacBook Air from $999 If you need a compact and portable workspace, the MacBook Air will fit the bill. This Black Friday, getting one won't weigh heavily on your wallet, either. The 13-inch MacBook Air with the M5 chip, 16GB of unified memory, and 512GB of storage is a decent deal for road warriors working away from the home o
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/27/the-redesigned-ipad-mini-8-is-already-100-off-for-black-friday · Published: 2026-11-27T17:19:39.000Z · Discovered: 2026-12-01T10:15:40.431Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Black Friday , making the compact OLED tablet available for $599 just three weeks after its release. iPad mini Amazon is offering a 14% discount on the eighth-generation iPad mini, bringing the 128GB Wi-Fi model in Midnight down from $699 to $599. The Black Friday deal matches the lowest price we've seen since the tablet arrived on November 6. Buy iPad mini 8 for $599 The discount was previously a
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/28/amazons-149-airpods-pro-3-deal-has-been-extended-to-cyber-monday · Published: 2026-11-28T14:38:58.000Z · Discovered: 2026-12-01T10:15:40.341Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Get Amazon's best AirPods Pro 3 deal for Cyber Monday. Update on Nov. 29 at 10:15 p.m. ET : The deal is currently sold out. We'll be checking back on Cyber Monday to see if it returns. If you missed out on Amazon's top Black Friday AirPods deal, don't worry, as the $149 AirPods Pro 3 special has been extended to Cyber Monday. This record-low price reflects a $100 discount off the premium earbuds, 
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/smarter-holiday-decor-our-2026-smart-home-gift-guide-on-smart-home-insider · Published: 2026-11-30T16:57:03.000Z · Discovered: 2026-12-01T10:15:40.088Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Smart Home Insider Podcast As we move into December, everyone is prepping for the holidays. Lights are being strung, decorations are being placed, and Christmas trees are being felled. To help, we've assembled our top tips for your holiday home. In the first half of the episode, we go over the essentials and some pro tips. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/cyber-monday-apple-deals-are-selling-out-fast-save-1000-before-time-runs-out · Published: 2026-11-30T22:56:30.000Z · Discovered: 2026-12-01T10:15:39.961Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Save up to $1,000 with Cyber Monday Apple deals - Image credit: Apple Many Cyber Monday Apple deals have already sold out, but we've rounded up the best offers still available to snap up before the shopping event ends. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing · Published: 2026-11-30T23:56:57.000Z · Discovered: 2026-12-01T10:15:39.948Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple and OpenAI continue their back and forth in a trade secret theft lawsuit Only three days after OpenAI accused Apple, again , of trade secret theft, Apple has fired back with what appears to be mountains of evidence against OpenAI. It seems OpenAI is pulling every legal lever it has to water down Apple's case, but the heap of evidence against it can't be waved away. According to the latest fi
+- **These are the best AirPods deals for Black Friday** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces · Published: 2026-11-29T14:40:00.000Z · Discovered: 2026-12-01T10:15:32.266Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Update November 29, 2026 : Amazon has now updated its Cyber Monday sale with an even better deal on AirPods Max 2 – all five colors are now $150 off to match the lowest price ever. The AirPods Pro 3 deal at $100 off is still live. The massive main event Amazon Black Friday sale is now flying with some of the best AirPods deals ever. Delivering what is quite possibly the very best deal we have trac
+- **Apple announces Siri AI upgrade to integrate news from many publishers** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers · Published: 2026-11-30T14:13:02.000Z · Discovered: 2026-12-01T10:15:32.094Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple announced today that it has struck deals with many news publishers to upgrade Siri AI with information from sources like Associated Press , The Atlantic , CNN , The Washington Post , and a lot more. Here are the details. more… ]]>
+- **Apple's new CEO faces earnings test as rising chip costs cloud outlook - Yahoo Finance UK** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnhYeTQ1c0MzSVhFUUtMc1hrcm5WX3lidkJGanF1eHU1YmNSZGFISHpVNUg3UllvMUZ0T3FfQ0pnZVFWRG9xRTgycHlxV2lfeE81MV9wa0FYd0JqVi0xY09nTFhsVnQxVXpHaE5HcGEwNk5hamdFdjZHR3pEbVJUT0hVZ01JZw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.934Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnhYeTQ1c0MzSVhFUUtMc1hrcm5WX3lidkJGanF1eHU1YmNSZGFISHpVNUg3UllvMUZ0T3FfQ0pnZVFWRG9xRTgycHlxV2lfeE81MV9wa0FYd0JqVi0xY09nTFhsVnQxVXpHaE5HcGEwNk5hamdFdjZHR3pEbVJUT0hVZ01JZw?oc=5" target="_blank">Apple's new CEO faces earnings test as rising chip costs cloud outlook</a> <font color="#6f6f6f">Yahoo Finance UK</font>
+- **Apple outpaces sales expectations as it continues to battle surging memory chip costs - Fortune** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUTN1YVBFT2lLTEhCXzJLZ2tpWkRBcExXSHlIdS04Y1pySjZCX2NQVi1GaFF0enJkMWZkTExNTWpnNmNzNk5uRXJzUElGM1dmaFh6ZUh6ajZxemhFOFJ5S1gzRFFUWlgxQXoxOHlUZ2JzM0dLVV9QSUFXblVWSlprRk1TSDhIYnNZUHlWaC1hZUJnN1BCcFYzYkNtbUV1cU14N21TejBLYkxWOTVCeXgzLUdfLVFnSmo3?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.811Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUTN1YVBFT2lLTEhCXzJLZ2tpWkRBcExXSHlIdS04Y1pySjZCX2NQVi1GaFF0enJkMWZkTExNTWpnNmNzNk5uRXJzUElGM1dmaFh6ZUh6ajZxemhFOFJ5S1gzRFFUWlgxQXoxOHlUZ2JzM0dLVV9QSUFXblVWSlprRk1TSDhIYnNZUHlWaC1hZUJnN1BCcFYzYkNtbUV1cU14N21TejBLYkxWOTVCeXgzLUdfLVFnSmo3?oc=5" target="_blank">Apple outpaces sales expectations as it continues to battle surging memory chip
+- **Apple earnings analysis: questions answered and next catalysts - Investing.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnpEalBZZU5kdE55NEo1UDhxZGctdVdITm4wNGx3bU5LS1I5dkhyRDRhd1hmMC1pT1BlWEJfM1Fzc2hmUXFBLXlBWldzNXgwMlhUb01JeFR1QVVxY19kbUxmbWszN3dDdzlmVmVhLTN5U1BzUWYzTS1FRFpDVWxfajZlc1FtM0FmeE96dk5jMnhvdE9ST1o4U2VIaldGNUZ6QzJwQmpjNmx4djluT2Zpc3F3NkpsSzV5VUtBcV9JTkk?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.751Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnpEalBZZU5kdE55NEo1UDhxZGctdVdITm4wNGx3bU5LS1I5dkhyRDRhd1hmMC1pT1BlWEJfM1Fzc2hmUXFBLXlBWldzNXgwMlhUb01JeFR1QVVxY19kbUxmbWszN3dDdzlmVmVhLTN5U1BzUWYzTS1FRFpDVWxfajZlc1FtM0FmeE96dk5jMnhvdE9ST1o4U2VIaldGNUZ6QzJwQmpjNmx4djluT2Zpc3F3NkpsSzV5VUtBcV9JTkk?oc=5" target="_blank">Apple earnings analysis: questions answered and next catalysts</a> <
+- **Apple Sales Rise 12%; Tariff Refunds Pad EPS: Rapid Earnings Reaction - The Motley Fool** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1lZbUxTVF80MkdSR1NYbmh5THZva0ExREZobUhXOExRYnFMN1RNUzhpckdnMFA1N21tWmNjZXpnQlhmMUR2QU0xSlhFeFlHM2ozbzRxaXEwbkZmZUcyd0NOdGJ6VklIb2xFNHU3bFdLd1h4WVR2aF9rRGI1LWpWaWFIUVNvWHZUdUNpU1pORGVfb3B5ZnNqM0J3V1RNdkZsQVVKSHR5ZmFxS0ZNUkE?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.705Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1lZbUxTVF80MkdSR1NYbmh5THZva0ExREZobUhXOExRYnFMN1RNUzhpckdnMFA1N21tWmNjZXpnQlhmMUR2QU0xSlhFeFlHM2ozbzRxaXEwbkZmZUcyd0NOdGJ6VklIb2xFNHU3bFdLd1h4WVR2aF9rRGI1LWpWaWFIUVNvWHZUdUNpU1pORGVfb3B5ZnNqM0J3V1RNdkZsQVVKSHR5ZmFxS0ZNUkE?oc=5" target="_blank">Apple Sales Rise 12%; Tariff Refunds Pad EPS: Rapid Earnings Reaction</a> <font color="#6f6f
+- **Live Take | Apple Beats Earnings, but Margin Guidance Raises a Bigger Question - Moomoo** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXZuNEFxUHk2RS04cGtHb1Iwb2RFR1JreG1TSnE2dXNwRjFVQ2pOODYwQnFPLXgxeEthLXZ1NXRES0pmRnpnYmozeThnVnp4dFBsT3JkbW40Q09jaTdlMktXN0E1UDhTSmk4ZFA5V2p3VDlzN3VtVF9aZngwdHBVbTBoR0RmTGY3b25yYTZzNDZDQlJKWXdGM0FxRzBObHQyYk9hZGVxVW16ZWQ2OHUw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.646Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXZuNEFxUHk2RS04cGtHb1Iwb2RFR1JreG1TSnE2dXNwRjFVQ2pOODYwQnFPLXgxeEthLXZ1NXRES0pmRnpnYmozeThnVnp4dFBsT3JkbW40Q09jaTdlMktXN0E1UDhTSmk4ZFA5V2p3VDlzN3VtVF9aZngwdHBVbTBoR0RmTGY3b25yYTZzNDZDQlJKWXdGM0FxRzBObHQyYk9hZGVxVW16ZWQ2OHUw?oc=5" target="_blank">Live Take | Apple Beats Earnings, but Margin Guidance Raises a Bigger Question</a> <font co
+- **Apple Q4 earnings on deck: What to expect - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNby1Yb1U2a0ExVk1VZWIzVUVHUnRHVDVyalB0b3c0bGxXbkJOOU03MkJud1VqQzVuYk1qQWhqVEN5dVg0bWpSWWhXMldmYnR0Y1pxLS1tdDdLVmFsNkpZdWdkOU5kZXVaMjU3bmhZQndMdnkyZjdoWEs2U0c5UGY3YXpVdmQ4TkRsM3VaWW9mOGY5QWZHcDZIZ2Zn?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.626Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNby1Yb1U2a0ExVk1VZWIzVUVHUnRHVDVyalB0b3c0bGxXbkJOOU03MkJud1VqQzVuYk1qQWhqVEN5dVg0bWpSWWhXMldmYnR0Y1pxLS1tdDdLVmFsNkpZdWdkOU5kZXVaMjU3bmhZQndMdnkyZjdoWEs2U0c5UGY3YXpVdmQ4TkRsM3VaWW9mOGY5QWZHcDZIZ2Zn?oc=5" target="_blank">Apple Q4 earnings on deck: What to expect</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **Earnings Results Wrap with Apple After the Close - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPYzZ0QjQ4WENXVlh1N3p4X2JOMHIwZFUtMEtTQ0hBcHZZb0tDSDN4bDN0VDkzbVhFU0o0ak5wVGdWMHgzZVljMTdHdTZSdldObEFDVWRrc1dmQ1BOamFKVjl6aWtwS0pMaS0tU0M1SGdtMy11MFhqT2tkSmp2QnF0UU9GdndldlUzejRlRkRRbExYYURfckM1c0F1bzF4Tzg?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.607Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPYzZ0QjQ4WENXVlh1N3p4X2JOMHIwZFUtMEtTQ0hBcHZZb0tDSDN4bDN0VDkzbVhFU0o0ak5wVGdWMHgzZVljMTdHdTZSdldObEFDVWRrc1dmQ1BOamFKVjl6aWtwS0pMaS0tU0M1SGdtMy11MFhqT2tkSmp2QnF0UU9GdndldlUzejRlRkRRbExYYURfckM1c0F1bzF4Tzg?oc=5" target="_blank">Earnings Results Wrap with Apple After the Close</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **Week Ahead: Midterms, NFP, the RBA rate decision and Apple earnings set the agenda - tmgm.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmx3V0tGdXhLZjFnT3pBakhMUXUxT1dxeUdrYU10NnlIQzN6d0Fkc2dtT1NWM1Bsb0U0Z0tGYnZ4eW5odnI1TjMzbVdvdVpfOW93SlFvNndyMW1JdHhJOThLc1ZSVXZrUUZHSHJ2T2VlLUVWTUdjaTVWY3RUY1poMklMa195bVFRVlpvMWdQb1ZIZGR1MFVHVE0xU1E?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.588Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmx3V0tGdXhLZjFnT3pBakhMUXUxT1dxeUdrYU10NnlIQzN6d0Fkc2dtT1NWM1Bsb0U0Z0tGYnZ4eW5odnI1TjMzbVdvdVpfOW93SlFvNndyMW1JdHhJOThLc1ZSVXZrUUZHSHJ2T2VlLUVWTUdjaTVWY3RUY1poMklMa195bVFRVlpvMWdQb1ZIZGR1MFVHVE0xU1E?oc=5" target="_blank">Week Ahead: Midterms, NFP, the RBA rate decision and Apple earnings set the agenda</a> <font color="#6f6f6f">tmgm.co
+- **Apple Beats Q4 Earnings Forecasts but Warns Rising Memory Costs Will Pressure Holiday Margins - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXIwa1FPcmJ2UjZtRHVNU1d5eXh4Y1BxeDhIZW50STJlQ3FVSFRGb2s3TGExVi1scWhTLWV2NV8wQkJVR05Oa0VnWmdKTExMSmNxMExQb25GZDE5VlNHUXZ0MDBvM0Q5YXBaTURiekFJX3lTUFlVLVBVbmRMSHJKcFZjTnFpamFiNzVyMzlqdEJ2UEJzOHhhR2xZWTdHdDg?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.499Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXIwa1FPcmJ2UjZtRHVNU1d5eXh4Y1BxeDhIZW50STJlQ3FVSFRGb2s3TGExVi1scWhTLWV2NV8wQkJVR05Oa0VnWmdKTExMSmNxMExQb25GZDE5VlNHUXZ0MDBvM0Q5YXBaTURiekFJX3lTUFlVLVBVbmRMSHJKcFZjTnFpamFiNzVyMzlqdEJ2UEJzOHhhR2xZWTdHdDg?oc=5" target="_blank">Apple Beats Q4 Earnings Forecasts but Warns Rising Memory Costs Will Pressure Holiday Margins</a> <font color="#
+- **LG Innotek's Apple Revenue Tops 14 Trillion Won... 80.4% of Total, 'Deepening Dependence' - BigGo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFB0SkxZMUdrOXBwX09fTlV0enExejB6YWNiRUlqSXFqcFBDbHk3Z213ZDlEXzUwUU45M3BEc05kZTFKV0NOeUgyREFodWlZOUJLZ1Bvci0wWVk5V01qOTF2WnVNVXJ0OEVxSUlRaENFRE5qOEh2OWc?oc=5 · Published: 2026-11-12T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.480Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFB0SkxZMUdrOXBwX09fTlV0enExejB6YWNiRUlqSXFqcFBDbHk3Z213ZDlEXzUwUU45M3BEc05kZTFKV0NOeUgyREFodWlZOUJLZ1Bvci0wWVk5V01qOTF2WnVNVXJ0OEVxSUlRaENFRE5qOEh2OWc?oc=5" target="_blank">LG Innotek's Apple Revenue Tops 14 Trillion Won... 80.4% of Total, 'Deepening Dependence'</a> <font color="#6f6f6f">BigGo Finance</font>
+- **Apple Just Had a Record Quarter While Everyone Else Is on an AI Spending Spree - Inc.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTlHYkVHTWNwajR4SkNyZEprYVQ4Wmdvc3paSmJ5UVQzWFVYc21mRHZUQlg0Q3ZyaVR1VFc2cmNVWlFVaUpBeDU0a25NZFpEMjRScG5PcEhPNU9uSkxyREdwMVdPbUgzRFpaT3R3cVRJR3FQMGdhVzV2TXNUd2c1Tzd4VmVjOEhUQ0l5eEhvbFJyZWQ5el9TM1VCQWZZWjg0V2ZqNkE1SjFFNldRNGVIZjg2aGhrYVpGalE?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.460Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTlHYkVHTWNwajR4SkNyZEprYVQ4Wmdvc3paSmJ5UVQzWFVYc21mRHZUQlg0Q3ZyaVR1VFc2cmNVWlFVaUpBeDU0a25NZFpEMjRScG5PcEhPNU9uSkxyREdwMVdPbUgzRFpaT3R3cVRJR3FQMGdhVzV2TXNUd2c1Tzd4VmVjOEhUQ0l5eEhvbFJyZWQ5el9TM1VCQWZZWjg0V2ZqNkE1SjFFNldRNGVIZjg2aGhrYVpGalE?oc=5" target="_blank">Apple Just Had a Record Quarter While Everyone Else Is on an AI Spending Spr
+- **What Monday's Futures Rebound Means as Midterms and Apple Earnings Near - Around Prague** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckV1b1FYcElmZE90ZDg4dUlfTzJRUlFUM1VQbzdCOTlBSzVpdWtUSmVGUUt6ZUlaeWhQWkVuUmZXYThod1Mxa25wSjVZWmpSMU9CRmN0dGdUazJqMkM1aG9YcjUxaVllUmdrblB0aUVUYkwtTk9WWk5aeEp0bkZhX0pGQXVHNmYtaGFGa3IwdlVVYXk4WFJPVzdETjJSdEFhWUgzWHJkV0pQQQ?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.421Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckV1b1FYcElmZE90ZDg4dUlfTzJRUlFUM1VQbzdCOTlBSzVpdWtUSmVGUUt6ZUlaeWhQWkVuUmZXYThod1Mxa25wSjVZWmpSMU9CRmN0dGdUazJqMkM1aG9YcjUxaVllUmdrblB0aUVUYkwtTk9WWk5aeEp0bkZhX0pGQXVHNmYtaGFGa3IwdlVVYXk4WFJPVzdETjJSdEFhWUgzWHJkV0pQQQ?oc=5" target="_blank">What Monday's Futures Rebound Means as Midterms and Apple Earnings Near</a> <font color="#6f6f6f"
+- **Apple's earnings beat expectations, but can its cash flow strength sustain this rally? - Moomoo** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0VKT1lMby00WUNVQkR1Z01EM09aWlktTDVwSXVxZ2dVM1p3OG9rWTRMRlVELTJNc3lhdW5CeXJxTVNvNFFXZGtKcUZ3YnNDdHEzRXAtWFQ3a0dNOWhhRk5UZnJ4d2tjeXJDdmRRMzBkTUF1eXhqeHRzYTNLZHBDVlZ1bk5UcXF4RHFlMTBPNU1TelJaVWZlQXhIVFRDQ0dDbVhpOWJjd0lhQjh6VDBUTw?oc=5 · Published: 2026-11-04T15:27:23.000Z · Discovered: 2026-12-01T10:15:46.382Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0VKT1lMby00WUNVQkR1Z01EM09aWlktTDVwSXVxZ2dVM1p3OG9rWTRMRlVELTJNc3lhdW5CeXJxTVNvNFFXZGtKcUZ3YnNDdHEzRXAtWFQ3a0dNOWhhRk5UZnJ4d2tjeXJDdmRRMzBkTUF1eXhqeHRzYTNLZHBDVlZ1bk5UcXF4RHFlMTBPNU1TelJaVWZlQXhIVFRDQ0dDbVhpOWJjd0lhQjh6VDBUTw?oc=5" target="_blank">Apple's earnings beat expectations, but can its cash flow strength sustain this rally?</a
+- **Apple Stock Falls After Q4 2026 Earnings Beat: Why Margins and Memory Costs Worry Investors - KuCoin** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBaMjNiWklWM3dNYjl5ZS1FWFFfbjhjVndOUFdzRi11VVFhcnlVUktKRE41bnhLd2ktc2lYckVXQ2JsMjM3clhnVktaM0JkZ0paV0ZsNG54azRUdWlSU3ZMNXZmeXprWnZoMVVIelRGM2tscWhNTHVsNg?oc=5 · Published: 2026-11-03T12:38:00.000Z · Discovered: 2026-12-01T10:15:46.364Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBaMjNiWklWM3dNYjl5ZS1FWFFfbjhjVndOUFdzRi11VVFhcnlVUktKRE41bnhLd2ktc2lYckVXQ2JsMjM3clhnVktaM0JkZ0paV0ZsNG54azRUdWlSU3ZMNXZmeXprWnZoMVVIelRGM2tscWhNTHVsNg?oc=5" target="_blank">Apple Stock Falls After Q4 2026 Earnings Beat: Why Margins and Memory Costs Worry Investors</a> <font color="#6f6f6f">KuCoin</font>
+- **Apple earnings beat expectations, but rising chip costs worry investors - Yahoo Finance Australia** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1FhdWJ0dmVhSk84ZGNEMmk4cXdxdlpkMTB4SHE2a2ZaN0tJcUhJdFV6VDlrRjFYT2lwS2lETFZZZ2JIUWxrTHNlbnJsbURlaFIydFhnQ0h2aWN2VGlMeVU3b3pOYzBqSWV3RlRxMTRfZ3VUM3RmRDZiQkRRbk50WFVYcHl3VUd5TjhURlBkVGNDcWs?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.311Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1FhdWJ0dmVhSk84ZGNEMmk4cXdxdlpkMTB4SHE2a2ZaN0tJcUhJdFV6VDlrRjFYT2lwS2lETFZZZ2JIUWxrTHNlbnJsbURlaFIydFhnQ0h2aWN2VGlMeVU3b3pOYzBqSWV3RlRxMTRfZ3VUM3RmRDZiQkRRbk50WFVYcHl3VUd5TjhURlBkVGNDcWs?oc=5" target="_blank">Apple earnings beat expectations, but rising chip costs worry investors</a> <font color="#6f6f6f">Yahoo Finance Australia</font>
+- **Apple Earnings, Valuation and Micron Opportunities: 5 Key Stories This Week - Apple (NASDAQ:AAPL) - Benzinga** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjRSUC1IRVkzZlJLVU5CYktVdnUwNzBGeHZMc1V0bElyclZubFplaS00VGphY05ybVp2M0F2QlNrd3RSVEJUcVR3NDlFTHc1d1VxUFl3ZmxoWVNxUWo2WUJpQlZsSkduMWtXOFlXR09hNEE3QlNHdmtIYXRVTHRMaHRPdmtlV2pveXdVaHVoZDJaeXQyYnRTTlNwcEJBSFdPdzJGcG9R?oc=5 · Published: 2026-11-08T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.226Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjRSUC1IRVkzZlJLVU5CYktVdnUwNzBGeHZMc1V0bElyclZubFplaS00VGphY05ybVp2M0F2QlNrd3RSVEJUcVR3NDlFTHc1d1VxUFl3ZmxoWVNxUWo2WUJpQlZsSkduMWtXOFlXR09hNEE3QlNHdmtIYXRVTHRMaHRPdmtlV2pveXdVaHVoZDJaeXQyYnRTTlNwcEJBSFdPdzJGcG9R?oc=5" target="_blank">Apple Earnings, Valuation and Micron Opportunities: 5 Key Stories This Week - Apple (NASDAQ:AAPL)</a> <
+- **What Does Apple's Q4 Earnings Reveal About the Future of XR? - UC Today** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnF6cmp5b0JoZS04S21udEJob0dQTzJKNEo0WnhNYzR4MzI5ZDU1N0VfcVFpTVdFd29mMm9YQWpzdUhCRW9wcElxeU4ycjUzZ3R6S2drMU03RTdrVGxQV2tDSE00TW9DUXUxUnJWSV81b052eWZxRVJvSDd1YTJqNUh4TkE?oc=5 · Published: 2026-11-05T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.204Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnF6cmp5b0JoZS04S21udEJob0dQTzJKNEo0WnhNYzR4MzI5ZDU1N0VfcVFpTVdFd29mMm9YQWpzdUhCRW9wcElxeU4ycjUzZ3R6S2drMU03RTdrVGxQV2tDSE00TW9DUXUxUnJWSV81b052eWZxRVJvSDd1YTJqNUh4TkE?oc=5" target="_blank">What Does Apple's Q4 Earnings Reveal About the Future of XR?</a> <font color="#6f6f6f">UC Today</font>
+- **Apple earnings beat by $0.11, revenue topped estimates - Investing.com India** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0NqbkRiMFlkRTNLd25xWGlBejB6YlI4S0o1ejR0TWEtRWhVNV9kT2lxa2k4ZEJfaERmbFJwR2hEUV9CNk5LenB6TG1ia3JZR2pTa3A5amtRSzBZTzVSQ0VyM2l0MVJPUDlTRjgweFE4ZTBwblA2LVFtaGRoRVhwbGpSV0FZQzVPNW1PVFRKNHllLTN1R2c3V1JVcVplYnc?oc=5 · Published: 2026-11-02T21:49:29.000Z · Discovered: 2026-12-01T10:15:46.185Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0NqbkRiMFlkRTNLd25xWGlBejB6YlI4S0o1ejR0TWEtRWhVNV9kT2lxa2k4ZEJfaERmbFJwR2hEUV9CNk5LenB6TG1ia3JZR2pTa3A5amtRSzBZTzVSQ0VyM2l0MVJPUDlTRjgweFE4ZTBwblA2LVFtaGRoRVhwbGpSV0FZQzVPNW1PVFRKNHllLTN1R2c3V1JVcVplYnc?oc=5" target="_blank">Apple earnings beat by $0.11, revenue topped estimates</a> <font color="#6f6f6f">Investing.com India</font>
+- **Apple earnings outlook: guidance, not the beat, is the key variable By Investing.com - Investing.com India** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9aekhMT1NvTl91anEtVDRZcTRJUjMxWldyQ3pmN2N5UHVWbTlsS3hLdVNyNl9UMWVPZDFXT3pCUEJaQVVQRlA1TDNRdUdnbm4tTVhROE56ay1wVURZNFpYeWdWaUllZkVka0pYWGRxeDlRQU9BRjBNamR3OEppNVFBY0Z2aGRkVTZYTXRWa1BvMEszamRSNnpWOGJ5MDdPR0c5cGh2MDlPMDhtNXhvM1VoQWozRG9BQ2VnRVFrenlGNkU?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:46.090Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9aekhMT1NvTl91anEtVDRZcTRJUjMxWldyQ3pmN2N5UHVWbTlsS3hLdVNyNl9UMWVPZDFXT3pCUEJaQVVQRlA1TDNRdUdnbm4tTVhROE56ay1wVURZNFpYeWdWaUllZkVka0pYWGRxeDlRQU9BRjBNamR3OEppNVFBY0Z2aGRkVTZYTXRWa1BvMEszamRSNnpWOGJ5MDdPR0c5cGh2MDlPMDhtNXhvM1VoQWozRG9BQ2VnRVFrenlGNkU?oc=5" target="_blank">Apple earnings outlook: guidance, not the beat, is the key varia
+- **Apple Earnings Put New CEO John Ternus in Focus - TradingView** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTl5T3lSTk56cENjRkptM1V5dFpDNE00dnBDLUExdTIwVlZBWGpvSURTN0FPODdwbEUzdUp3akhLYzZTODU5aTVHWFV4SS14YlVPbDh5d0pHYjhrWWkxdU5wbW11WHBNOHpnVEhJS2E0dkN4ZG9qQnEyaFdxblIwUktCQm9reUttR1Zka0RNQ1k1YmNEYm1EWHdWWmhnV0hEWDQtQTc4UmxVaVk?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.970Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTl5T3lSTk56cENjRkptM1V5dFpDNE00dnBDLUExdTIwVlZBWGpvSURTN0FPODdwbEUzdUp3akhLYzZTODU5aTVHWFV4SS14YlVPbDh5d0pHYjhrWWkxdU5wbW11WHBNOHpnVEhJS2E0dkN4ZG9qQnEyaFdxblIwUktCQm9reUttR1Zka0RNQ1k1YmNEYm1EWHdWWmhnV0hEWDQtQTc4UmxVaVk?oc=5" target="_blank">Apple Earnings Put New CEO John Ternus in Focus</a> <font color="#6f6f6f">TradingView</font>
+- **Video. Apple beats earnings forecasts but chip costs cloud outlook - Euronews** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxORHZIMVBNOEVST0NBZVRhV3I0aG5WWXlKM0RaOTV6VlJTd3RxMDlXcWhFazgxWkVTaUI0V2Q3NmtJeG45bW1LVGxHZXpFbGtKcWowMDhWUkVvU0VqYllFMkVUWE5wc0xQYjNFUEtZRWxGcDNtcGlOeDVzaWRDa3VQTTl3SklZaDJ3bk9MVm9tZmtZcXd4YnFPMVpnMXVSaVVkMUlMMlZmUm5YZExlMktMakNB?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.944Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxORHZIMVBNOEVST0NBZVRhV3I0aG5WWXlKM0RaOTV6VlJTd3RxMDlXcWhFazgxWkVTaUI0V2Q3NmtJeG45bW1LVGxHZXpFbGtKcWowMDhWUkVvU0VqYllFMkVUWE5wc0xQYjNFUEtZRWxGcDNtcGlOeDVzaWRDa3VQTTl3SklZaDJ3bk9MVm9tZmtZcXd4YnFPMVpnMXVSaVVkMUlMMlZmUm5YZExlMktMakNB?oc=5" target="_blank">Video. Apple beats earnings forecasts but chip costs cloud outlook</a> <font color="#6f
+- **Apple saves $2.7bn in taxes by booking profits in Singapore - Financial Times** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNMk0wbklCbUxlTjQzaDd2S1I0ZnhRbkpXUE5veG85TE5BNk5PVS16cmhZNm5oR0hocXV4RVNLTDdNUUxHZWNhMm9qNDRmbklIUVg2eGtmUGJveTRES3FiQm5FNkljSlNVMUtJNmh3WU5hckxtLUR1V2pWcVJhRVhxaTk2a0U?oc=5 · Published: 2026-11-07T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.841Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNMk0wbklCbUxlTjQzaDd2S1I0ZnhRbkpXUE5veG85TE5BNk5PVS16cmhZNm5oR0hocXV4RVNLTDdNUUxHZWNhMm9qNDRmbklIUVg2eGtmUGJveTRES3FiQm5FNkljSlNVMUtJNmh3WU5hckxtLUR1V2pWcVJhRVhxaTk2a0U?oc=5" target="_blank">Apple saves $2.7bn in taxes by booking profits in Singapore</a> <font color="#6f6f6f">Financial Times</font>
+- **IXIC: Nasdaq Futures Rebound with Apple Earnings, US Midterm Elections Ahead - TradingView** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVQ4WklneEhpM3VyQUNmMDF1eVpWWlZIYXJ3OWU2NlU3bnpuTG1jVnNGODJfeVVjUUhaRlN5b0p6Q3FfdTlienR0VTJiTUZ5MlJwc1ZtUVlJdmZYTHVhOW5LLUNualhicUlJQWJHTV94S3VOUUt5cGhpczZta1FpT0JQTV96SmJWYTNTZ1ViLTBMcTB4aG9EMzJUVTZmV2tmWnpyakF1dWlKVW5rZVg2YXh5WVN3aEw5QndJMXF2VDk0UDhIYWtwa1k0amlNXzREYmc?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.803Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVQ4WklneEhpM3VyQUNmMDF1eVpWWlZIYXJ3OWU2NlU3bnpuTG1jVnNGODJfeVVjUUhaRlN5b0p6Q3FfdTlienR0VTJiTUZ5MlJwc1ZtUVlJdmZYTHVhOW5LLUNualhicUlJQWJHTV94S3VOUUt5cGhpczZta1FpT0JQTV96SmJWYTNTZ1ViLTBMcTB4aG9EMzJUVTZmV2tmWnpyakF1dWlKVW5rZVg2YXh5WVN3aEw5QndJMXF2VDk0UDhIYWtwa1k0amlNXzREYmc?oc=5" target="_blank">IXIC: Nasdaq Futures Rebound with Apple Earn
+- **Apple upbeat despite chip churn, projects record festive revenue amid cost pressures - Telegraph India** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0hZMDNEVUtIUTdjVjMtRmdlcktkbmhsVl96WHNmSTJZNThmNU9TTkxMUnpMNHJCLUdjRmh4SGxnWGxidFN2RGdTOVNzMEVOSjhuU1JJOHZSX3ZNVm1pSXhGV00wbC1vbEpvOWhOQkVNMWtOMjRyUlZzQktnVk1iUHkxeG9TLXhELWVtckpUUnZYOXNySHhnc0ZyRE81RW5JaFdGbG5VQ0psYlQ2WG0zaVQ3elNQcGFKbUdFb252VUdlemVtOWFtTEg4U2MxTThzRTRtQUE0Q0lBaHfSAeABQVVfeXFMTTc0ZG13UGh0TEpHbmdJSy1IcV9CUXBMN3lFQXZFSkVRaWlSUmN2V0ZTalJJUS1XVTl0OEFzTU9veWxIemN0WEYydjhlV3EyNmJCNTZsTDhvV2FnSjFSeGNUN1c4dG1FbGFoajBCUjZnbUVDRloyenVEdGxLV2t3Qlo1SzY0U09xckZtWWdFUGlQMGtsTGxYWk5rcnpwTjdKRHhNWFVCOV9XNFptVHlSb3M4R0NZcE9DZVI5X0tQaE5OdFlkZ1FPUlpCN1RBWElHZzRrSkRtZmctdUsyeEpBUWI?oc=5 · Published: 2026-11-04T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.763Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0hZMDNEVUtIUTdjVjMtRmdlcktkbmhsVl96WHNmSTJZNThmNU9TTkxMUnpMNHJCLUdjRmh4SGxnWGxidFN2RGdTOVNzMEVOSjhuU1JJOHZSX3ZNVm1pSXhGV00wbC1vbEpvOWhOQkVNMWtOMjRyUlZzQktnVk1iUHkxeG9TLXhELWVtckpUUnZYOXNySHhnc0ZyRE81RW5JaFdGbG5VQ0psYlQ2WG0zaVQ3elNQcGFKbUdFb252VUdlemVtOWFtTEg4U2MxTThzRTRtQUE0Q0lBaHfSAeABQVVfeXFMTTc0ZG13UGh0TEpHbmdJSy1IcV9CUXBMN3lFQXZFSk
+- **John Ternus enthuses about Apple's future on his first earnings call - AppleInsider** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGMtOURmWXFnaFpEZHhKVHpISTQ0Nm0wOGhPM1JiLW9USkJrYzZKU0ZNUzJMc1FCdmdkRXBoMzJCTlIzNkZ4VmQ2WHZnMGpSM3dHc2hOSlZxNlNWcVBCSUgyeFc0OWRfb2VHeXpqbk9CaWp2dXF0UVVsS0g1N1JBcmFKTHd2bUQ4b3pKa3FjTGZ3X0p5MzNtVV9vUWx3SDIxNHBlaUd2YlE3SmRoRHgw?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.724Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGMtOURmWXFnaFpEZHhKVHpISTQ0Nm0wOGhPM1JiLW9USkJrYzZKU0ZNUzJMc1FCdmdkRXBoMzJCTlIzNkZ4VmQ2WHZnMGpSM3dHc2hOSlZxNlNWcVBCSUgyeFc0OWRfb2VHeXpqbk9CaWp2dXF0UVVsS0g1N1JBcmFKTHd2bUQ4b3pKa3FjTGZ3X0p5MzNtVV9vUWx3SDIxNHBlaUd2YlE3SmRoRHgw?oc=5" target="_blank">John Ternus enthuses about Apple's future on his first earnings call</a> <font color="#6f6f
+- **What to watch in Apple's earnings results as new CEO John Ternus faces first Wall Street test - CNBC** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmNqQnBPRXdwaG1SZlkwRFd5bDlrUGNSUFlfVTRscjJLeGV2LXp6ZHVWN1cyMF9ZcGRSTXlhbk1YaXU1ZV9weDFDRnV0cTZGWGZoNF9RQjltcEUxNUVGYUNQcjA5VGZyaFhhM2tiSnY4UmN2MEp6czl3bmFTMS1KTDNmV1ZBQTVZUkNxaExHSVA1UWxBNXdrMUxxY2VRaF9sZDJhelB5RFdWTjF0RzN0SE9iUHMzRXJvMzBjbDB5ZXlOWm5RbUpJMF9VQ0xRUUJI?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.702Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmNqQnBPRXdwaG1SZlkwRFd5bDlrUGNSUFlfVTRscjJLeGV2LXp6ZHVWN1cyMF9ZcGRSTXlhbk1YaXU1ZV9weDFDRnV0cTZGWGZoNF9RQjltcEUxNUVGYUNQcjA5VGZyaFhhM2tiSnY4UmN2MEp6czl3bmFTMS1KTDNmV1ZBQTVZUkNxaExHSVA1UWxBNXdrMUxxY2VRaF9sZDJhelB5RFdWTjF0RzN0SE9iUHMzRXJvMzBjbDB5ZXlOWm5RbUpJMF9VQ0xRUUJI?oc=5" target="_blank">What to watch in Apple's earnings results as ne
+- **Here’s How Much Traders Expect Apple Stock to Move After Earnings - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxNanVpek01ZGphUjh2TnM4dEtxZUVkVVFLYkxrcHRZbXZoWkkySTdGSXZ0aVB5T0d2S3hlQU1VVl9RLS1ncmhkUGc1NmFHX0VXTjhfZFlhTE85YmpfVFRKS0FWTnUtTm9uc1NrdE9FQU45MDI3d0RxaFRydnVPZjk4b3h5cl92eWN2cnNCa1c2eHNvVGo1eFdKQzJTSUU?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.635Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNanVpek01ZGphUjh2TnM4dEtxZUVkVVFLYkxrcHRZbXZoWkkySTdGSXZ0aVB5T0d2S3hlQU1VVl9RLS1ncmhkUGc1NmFHX0VXTjhfZFlhTE85YmpfVFRKS0FWTnUtTm9uc1NrdE9FQU45MDI3d0RxaFRydnVPZjk4b3h5cl92eWN2cnNCa1c2eHNvVGo1eFdKQzJTSUU?oc=5" target="_blank">Here’s How Much Traders Expect Apple Stock to Move After Earnings</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **Watch Michigan Midterms, Apple Earnings & the Tech Selloff - Bloomberg.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1LWGl3clVtV0wyV1Bmd1NMTDZtY2x2YWNRdGxPaTUwWUp2WEhadXhnOXRZLThxSUdaMWlNMldvOEx4LUpiZWVVZHh5TXUzTHpVVVVILU9rYmRRU3hjWE5XWVY0d042Qy1GbmN1d09oNm9KX1VZSUJ3bmp2b2d6YXM?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.615Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1LWGl3clVtV0wyV1Bmd1NMTDZtY2x2YWNRdGxPaTUwWUp2WEhadXhnOXRZLThxSUdaMWlNMldvOEx4LUpiZWVVZHh5TXUzTHpVVVVILU9rYmRRU3hjWE5XWVY0d042Qy1GbmN1d09oNm9KX1VZSUJ3bmp2b2d6YXM?oc=5" target="_blank">Watch Michigan Midterms, Apple Earnings & the Tech Selloff</a> <font color="#6f6f6f">Bloomberg.com</font>
+- **Apple beats earnings forecasts but chip costs cloud outlook - Euronews.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXdPQTBuT2V3b0YxRnNBWXpaTHowbkFZQWhxenNkTHVCNHVpNDA1c1dOaUc3RFZTODRSdTZxbzEzTFNQVWhuc0hOU2ExaEwwMVFqbXJEem56Z3hsNl95RjFiRDFrTEJ2UEFLXzBXMFZVTnUyT0o0cGZ3Zm9oSUVnLWFBNGgzSlFoNG9sc0Z0eEUzOF90SFhleG1fbS1oQ3BaWXNGQ3F6X1RsQQ?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.575Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXdPQTBuT2V3b0YxRnNBWXpaTHowbkFZQWhxenNkTHVCNHVpNDA1c1dOaUc3RFZTODRSdTZxbzEzTFNQVWhuc0hOU2ExaEwwMVFqbXJEem56Z3hsNl95RjFiRDFrTEJ2UEFLXzBXMFZVTnUyT0o0cGZ3Zm9oSUVnLWFBNGgzSlFoNG9sc0Z0eEUzOF90SFhleG1fbS1oQ3BaWXNGQ3F6X1RsQQ?oc=5" target="_blank">Apple beats earnings forecasts but chip costs cloud outlook</a> <font color="#6f6f6f">Euronews.co
+- **S&P 500 ends down; Apple dips ahead of quarterly report - Reuters** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnVDQzd0LTF3Vi1BMnJDLWpGaHNIMlJVTDNnVmplMzZnVjRxRTZUUTRsQkVvZ21EN3lXMzA4ZDJnOTQwc01ld2tqT1pGZVN6VmpuVWpzLVVMUU1qcDdnRFdEQUZoM0l6Ym9NYnhfWDctWkZnSC1fLUk0RGxtUmd3WU9zLXdhcTdGTkJvcUxaazZKZEliVjl3bVBfZldDajJMOXZtVkx0NVI4YWlwMkVFbXpMR0ZGQW9wOWxEcTM3QThSdk1fb2c?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.533Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnVDQzd0LTF3Vi1BMnJDLWpGaHNIMlJVTDNnVmplMzZnVjRxRTZUUTRsQkVvZ21EN3lXMzA4ZDJnOTQwc01ld2tqT1pGZVN6VmpuVWpzLVVMUU1qcDdnRFdEQUZoM0l6Ym9NYnhfWDctWkZnSC1fLUk0RGxtUmd3WU9zLXdhcTdGTkJvcUxaazZKZEliVjl3bVBfZldDajJMOXZtVkx0NVI4YWlwMkVFbXpMR0ZGQW9wOWxEcTM3QThSdk1fb2c?oc=5" target="_blank">S&P 500 ends down; Apple dips ahead of quarterly report</a> 
+- **Apple’s (NASDAQ:AAPL) Q3 CY2026 sales beat estimates - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxQSE5CdzZJSUNib0pJNnlFaWpqQjJfUkIxME9lNGdYZmZMWk5aTFotTldPY09Db2lNNEFKSzZqZl93YThIM0VZZjV0aFJaN2lPTDY5UEUyLVNPTlNyeGF6cGFEd05XZkVCRm9zYTNwSEEyazBYOW5veHhHWm9BOGllNkw2XzhPRk5WWEJaS3ZBclJoLXVaLTVV?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.512Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQSE5CdzZJSUNib0pJNnlFaWpqQjJfUkIxME9lNGdYZmZMWk5aTFotTldPY09Db2lNNEFKSzZqZl93YThIM0VZZjV0aFJaN2lPTDY5UEUyLVNPTlNyeGF6cGFEd05XZkVCRm9zYTNwSEEyazBYOW5veHhHWm9BOGllNkw2XzhPRk5WWEJaS3ZBclJoLXVaLTVV?oc=5" target="_blank">Apple’s (NASDAQ:AAPL) Q3 CY2026 sales beat estimates</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **3 Assets to Watch (Nov 2-6): Apple, GBPUSD+, and SP500 - Bybit** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VrS0w4eWxCVmUzc3N1RnJMNWwzSDM2cnhnVmtFaC1KOXVtRnVxbUtwQlJaYnBmNVRGX2FvT1ZIcDlkYkp2MU9kYkFJcllfTDJiZ1paZGY5NER4Ri1GN0lMT2JhWnd3NHdEYWtvYnc5S1VpN1hydElhZVBoS0pKWUNlZk1wbHVzbW5pSlJzemQ2Umg4cjhLaUhZbVRKaGJfSDBEU3JOdXJjX0p1MzlsX1VYTE9BMWc?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.469Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VrS0w4eWxCVmUzc3N1RnJMNWwzSDM2cnhnVmtFaC1KOXVtRnVxbUtwQlJaYnBmNVRGX2FvT1ZIcDlkYkp2MU9kYkFJcllfTDJiZ1paZGY5NER4Ri1GN0lMT2JhWnd3NHdEYWtvYnc5S1VpN1hydElhZVBoS0pKWUNlZk1wbHVzbW5pSlJzemQ2Umg4cjhLaUhZbVRKaGJfSDBEU3JOdXJjX0p1MzlsX1VYTE9BMWc?oc=5" target="_blank">3 Assets to Watch (Nov 2-6): Apple, GBPUSD+, and SP500</a> <font color="#6f6f6f"
+- **Watch Siri AI's Biggest Upgrade Yet + John Ternus's First Apple Earnings Call - Bloomberg.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHFWd0JHaWRTY0tPSHExX2R2cWVWeTVKNGpxRkM3Q05fY2I4bEZ0bGw5NWFFUTRrRC1RLWFyYTM5c2VuYk81VmVxOWpMYlBSZUpyQkVDdGRLZHdGQkNON0hZdV9RWDc3MDZXbG91SWMwSml6bHd2RG9WUEFXekllU0lITjlHOWR1b2hqeExRTzFtcDFKUjdvd1FpZWt3MDVUckUxeA?oc=5 · Published: 2026-11-05T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.269Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHFWd0JHaWRTY0tPSHExX2R2cWVWeTVKNGpxRkM3Q05fY2I4bEZ0bGw5NWFFUTRrRC1RLWFyYTM5c2VuYk81VmVxOWpMYlBSZUpyQkVDdGRLZHdGQkNON0hZdV9RWDc3MDZXbG91SWMwSml6bHd2RG9WUEFXekllU0lITjlHOWR1b2hqeExRTzFtcDFKUjdvd1FpZWt3MDVUckUxeA?oc=5" target="_blank">Watch Siri AI's Biggest Upgrade Yet + John Ternus's First Apple Earnings Call</a> <font color="#6f6f6f">B
+- **World in Brief: Anthropic’s big spending plans; Apple’s earnings beat estimates - The Economist** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JVWGhoVHlxek00Z0N0Zmh3cDBCT29zN040bjRhQmIxMkZqdVNGaU5NQ0JqdXJkZVhYVlFjTkJRRU5ZN05XNV91SkFkV1dtSGYzOGl0djk3bHVvWHZDZmJLZ1Z4U2g0LWFCNGxtMmhIcHpvNktpeWRUYnRUM1I5NlJQa2JtTnpLdUJlbFRKRURpNDc1UGE0?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.248Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JVWGhoVHlxek00Z0N0Zmh3cDBCT29zN040bjRhQmIxMkZqdVNGaU5NQ0JqdXJkZVhYVlFjTkJRRU5ZN05XNV91SkFkV1dtSGYzOGl0djk3bHVvWHZDZmJLZ1Z4U2g0LWFCNGxtMmhIcHpvNktpeWRUYnRUM1I5NlJQa2JtTnpLdUJlbFRKRURpNDc1UGE0?oc=5" target="_blank">World in Brief: Anthropic’s big spending plans; Apple’s earnings beat estimates</a> <font color="#6f6f6f">The Economist</fo
+- **Despite Apple's earnings beat, Wall Street has a big 'concern' about next quarter - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVNYel9tZy1lWUhULXUyT0d6ZXlkdS1HNjJ3SkpJVGRMNnh5a1dGLWhnTUlLUDc3YVg3empTcG8wZXNvVEpyV2lvTjNlVmJCMnFfUWZCRUd6WE16aDZJU0RBdkdKenQxaFNJdENtOEFQM2NDWEljZG5zQ0RMbmJ1YWpQemVScjNkbDVnTzJyeC1rV3hoVDJaRUhhNGlWNW1vOFh6Q1Y1R29EQ1duSF93R25LbXp1alVSVGNYUDE5U0FYUQ?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.221Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVNYel9tZy1lWUhULXUyT0d6ZXlkdS1HNjJ3SkpJVGRMNnh5a1dGLWhnTUlLUDc3YVg3empTcG8wZXNvVEpyV2lvTjNlVmJCMnFfUWZCRUd6WE16aDZJU0RBdkdKenQxaFNJdENtOEFQM2NDWEljZG5zQ0RMbmJ1YWpQemVScjNkbDVnTzJyeC1rV3hoVDJaRUhhNGlWNW1vOFh6Q1Y1R29EQ1duSF93R25LbXp1alVSVGNYUDE5U0FYUQ?oc=5" target="_blank">Despite Apple's earnings beat, Wall Street has a big 'concern' ab
+- **Options Action: Apple earnings anxiety - CNBC** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXNhNXdzY3FjYmpUR2V2QllCOFV0WU1mc2QycTN6X3R4ekY5R2FRMm92U3FLRFJLdm1xR2JuWkQtYXU1eVhHYWo1TVdfZWZMOW9rV0tTUHF2WGRPc25SSV9XZHFGUElCNDNoSkNSSHdXeFFFcmY2N2ZUXzJJeVRTM1BoSS0tcFE?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.151Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXNhNXdzY3FjYmpUR2V2QllCOFV0WU1mc2QycTN6X3R4ekY5R2FRMm92U3FLRFJLdm1xR2JuWkQtYXU1eVhHYWo1TVdfZWZMOW9rV0tTUHF2WGRPc25SSV9XZHFGUElCNDNoSkNSSHdXeFFFcmY2N2ZUXzJJeVRTM1BoSS0tcFE?oc=5" target="_blank">Options Action: Apple earnings anxiety</a> <font color="#6f6f6f">CNBC</font>
+- **Hello, everyone, it’s John: Apple’s Q4 2026 earnings call transcript - Six Colors** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxQRks4d0pOZ1Uza0h0Q0dRS2tBaFcxaHQwQWtWRWQ4MkZncGtXX2pHY3JNakpMMmdQS2ZvR2hGZTJDdGJRM29sOHhZckY1T1ZVSXZReVh6cmNsYTFMTVVkcVBrNEU1bkE3eUQ4bjU2TXZCVUlpbGpPX0hrdzlFY1BFbE1ZbUZJemxQcFBWYTRNUzV1SjBhLW9ycnNZVWpoTGNE?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.073Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQRks4d0pOZ1Uza0h0Q0dRS2tBaFcxaHQwQWtWRWQ4MkZncGtXX2pHY3JNakpMMmdQS2ZvR2hGZTJDdGJRM29sOHhZckY1T1ZVSXZReVh6cmNsYTFMTVVkcVBrNEU1bkE3eUQ4bjU2TXZCVUlpbGpPX0hrdzlFY1BFbE1ZbUZJemxQcFBWYTRNUzV1SjBhLW9ycnNZVWpoTGNE?oc=5" target="_blank">Hello, everyone, it’s John: Apple’s Q4 2026 earnings call transcript</a> <font color="#6f6f6f">Six Colors</font
+- **Apple forecasts margin drop in holiday quarter as rising memory costs bite - Reuters** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGFsc2NMYXRUbERoRkphY2hPVWNDM0ZRRmw3OHZzNnlfN0h1aEowUG9uaHZraTJPNlcyVFVYZGVjYmx2Ui01d09OTm9YejM3UGF1aUJKcHVUSUxxb0ZGNTktQmVuRVF0X0pKYTF2clJ6YnJpVmNmUEZESHc4ZWRqMkt1d0VyMEV2RVZlUkYtUE9EcW03ZXB5RzFmQk01endLRWtzNFpnVGd4el90TFUxLWhxaXRxYUsyT1lmbjIySjQ2NXcxdVE?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.050Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGFsc2NMYXRUbERoRkphY2hPVWNDM0ZRRmw3OHZzNnlfN0h1aEowUG9uaHZraTJPNlcyVFVYZGVjYmx2Ui01d09OTm9YejM3UGF1aUJKcHVUSUxxb0ZGNTktQmVuRVF0X0pKYTF2clJ6YnJpVmNmUEZESHc4ZWRqMkt1d0VyMEV2RVZlUkYtUE9EcW03ZXB5RzFmQk01endLRWtzNFpnVGd4el90TFUxLWhxaXRxYUsyT1lmbjIySjQ2NXcxdVE?oc=5" target="_blank">Apple forecasts margin drop in holiday quarter as rising mem
+- **Shares steady as Apple earnings near, oil eases - DD News** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBPZ2VwM21Bc2FrLVRvLTl3Y3h5RFJlYUo3bXNLRVdhT1NLR1hUVnUtaTk0aWxPckxuZUlOaWl5SHMyZjBZdWhCZ0NzTVc2RDRoVTU3dGM2a2dTVzFzQ3IxaXIwWFNfdFV5OWJiWFgyT25HaDliM0JVOERWakk?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.008Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBPZ2VwM21Bc2FrLVRvLTl3Y3h5RFJlYUo3bXNLRVdhT1NLR1hUVnUtaTk0aWxPckxuZUlOaWl5SHMyZjBZdWhCZ0NzTVc2RDRoVTU3dGM2a2dTVzFzQ3IxaXIwWFNfdFV5OWJiWFgyT25HaDliM0JVOERWakk?oc=5" target="_blank">Shares steady as Apple earnings near, oil eases</a> <font color="#6f6f6f">DD News</font>
+- **Apple’s $1 Trillion Rally Leaves No Room for Error on Earnings - Bloomberg.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjc5RkZlVlNFVy1jRUNDbnhCZGJLd3JWTWVMMnV6LUlWaUpxNWFNSmRrTFVWMmFwaDVmSERlTTlVdzZEVHJmVmViemgzMnB3dXBha01ZeXg2a2ZNNEQ5dzN3RWgyQktQVFRYZnRkWko4aTduQjliWTljSmQzYlBiSnJWSU5POVZtRVNtNnBGc2NEc3lFVEs1Y2l5QXpZa1p4bndfcUFaU1VIVVp0NFF0XzlB?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.918Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjc5RkZlVlNFVy1jRUNDbnhCZGJLd3JWTWVMMnV6LUlWaUpxNWFNSmRrTFVWMmFwaDVmSERlTTlVdzZEVHJmVmViemgzMnB3dXBha01ZeXg2a2ZNNEQ5dzN3RWgyQktQVFRYZnRkWko4aTduQjliWTljSmQzYlBiSnJWSU5POVZtRVNtNnBGc2NEc3lFVEs1Y2l5QXpZa1p4bndfcUFaU1VIVVp0NFF0XzlB?oc=5" target="_blank">Apple’s $1 Trillion Rally Leaves No Room for Error on Earnings</a> <font color="#6f6f6f
+- **Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test - CNBC** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxQOG8ybzVvQms0Y3hFQ1Jxb3hfZXRWQ2NITFJEM0d3Y2lRbm9GQmZmYmRkUGRqOGVISUNPQnZGZWduY3ZURzUzXzZUTnZaQXdMc0EwNkxNY2V2OEhDR2pwdU80RUVNRFY2VnBJbl9aYUlOUFRoU0VHV0t3b0JvSUwzRnNhcTlLQWlqWm9zNnNybEhUT2hvRWpRUlY1QUlqSExWa1NIVmZB0gGrAUFVX3lxTE9JbUJGbkowOTRYQm4xcWFJcHdGMnF2dGpjOF9IZ1NrcEdsTmRCbGlDcDRORDRQUGFJZE9sZGMxVzFxYXU4clhrUDd1YzEzdDJKcVlZX3E0c01UVUVTMng2N2Nvc0kxWnFYbFVjcXBPcGRrVjFlbUoxV082YWg3WjFNbmlxaVVRdlU1WW5jVF8wemJQQ1J0UU9zeXBrcUhqYXNhZzBHN1hvUUlVVQ?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.898Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQOG8ybzVvQms0Y3hFQ1Jxb3hfZXRWQ2NITFJEM0d3Y2lRbm9GQmZmYmRkUGRqOGVISUNPQnZGZWduY3ZURzUzXzZUTnZaQXdMc0EwNkxNY2V2OEhDR2pwdU80RUVNRFY2VnBJbl9aYUlOUFRoU0VHV0t3b0JvSUwzRnNhcTlLQWlqWm9zNnNybEhUT2hvRWpRUlY1QUlqSExWa1NIVmZB0gGrAUFVX3lxTE9JbUJGbkowOTRYQm4xcWFJcHdGMnF2dGpjOF9IZ1NrcEdsTmRCbGlDcDRORDRQUGFJZE9sZGMxVzFxYXU4clhrUDd1YzEzdDJKcVlZX3E0c01UVU
+- **Apple earnings send the stock lower. Here's what investors need to know - MarketWatch** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXF2YXljd1RpMV9CR19zaGlFNTNGNTVSdEZnMkZyUTM3dTZRcl8xX0gzdG9JQTVBOHc5VGVhbnFoNDU0akREbGNQQWNUT3ZTeU5DcU1nRDRsU2FkcU5aQ1VDVXJTdHQ0NFJ4MnJaalY3VjNtSHc2dG9FVHhhX0JOckJfSnY5QzJU?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.815Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXF2YXljd1RpMV9CR19zaGlFNTNGNTVSdEZnMkZyUTM3dTZRcl8xX0gzdG9JQTVBOHc5VGVhbnFoNDU0akREbGNQQWNUT3ZTeU5DcU1nRDRsU2FkcU5aQ1VDVXJTdHQ0NFJ4MnJaalY3VjNtSHc2dG9FVHhhX0JOckJfSnY5QzJU?oc=5" target="_blank">Apple earnings send the stock lower. Here's what investors need to know</a> <font color="#6f6f6f">MarketWatch</font>
+- **Apple Fourth-Quarter Earnings Live Coverage - Bloomberg.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxOSXBtZmNsU3ZZT3plMThWZkd3WllGdXFQVE85R2ZFWGVndnlnVTJkblVpTUl0ejBKUnpxNjZ0aHJsbTBMUlU4UlhhUFpER3kxTFVlWWhWNFNBS3ZTZlhNRFB2NklxelV1R214a0N3cjYzRmF2NFZBYXVMakNtWGU0YmZKaXYzbFg5dXU5aWc4dkdCY1ZFUXIyWi1B?oc=5 · Published: 2026-11-02T08:00:00.000Z · Discovered: 2026-12-01T10:15:44.793Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOSXBtZmNsU3ZZT3plMThWZkd3WllGdXFQVE85R2ZFWGVndnlnVTJkblVpTUl0ejBKUnpxNjZ0aHJsbTBMUlU4UlhhUFpER3kxTFVlWWhWNFNBS3ZTZlhNRFB2NklxelV1R214a0N3cjYzRmF2NFZBYXVMakNtWGU0YmZKaXYzbFg5dXU5aWc4dkdCY1ZFUXIyWi1B?oc=5" target="_blank">Apple Fourth-Quarter Earnings Live Coverage</a> <font color="#6f6f6f">Bloomberg.com</font>
+- **Apple Support Document on the New ‘Full Disk Access’ and ‘System & App Protection Override’ Settings in MacOS 27.3 Beta 2** — Daring Fireball
+  - Link: https://support.apple.com/en-us/149699 · Published: 2026-11-17T02:00:11.000Z · Discovered: 2026-12-01T10:15:42.864Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: I’m seeing some people object to these settings as being scarier “scare sheets”, and while I disagree, I think that’s a reasonable debate. But I think it’s indisputable that Apple put a lot of thought into these new settings and permissions. Again, you might disagree with their intentions and assumptions here, but given their stated intentions and assumptions — to wit: that many Mac users were gra
+- **Apple’s Cloud Services Are Having a Bad Day, Including Their Status Page** — Daring Fireball
+  - Link: https://www.macrumors.com/2026/11/17/apple-accounts-experiencing-issues · Published: 2026-11-17T18:21:23.000Z · Discovered: 2026-12-01T10:15:42.844Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Juli Clover, MacRumors: Apple Accounts and iCloud sign-ins appear to be experiencing issues, according to multiple social media reports and Apple’s System Status page . I’ve been seeing weird problems in multiple apps (Photos, Notes, and System Settings) on one of my Macs, on which I’m trying to install the 27.3 beta. Photos was reporting that it had just completed syncing, but it was missing a bu
+- **★ A Week With the New Privacy Controls in MacOS 27.3 Beta 2** — Daring Fireball
+  - Link: https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273 · Published: 2026-11-21T20:09:57.000Z · Discovered: 2026-12-01T10:15:42.606Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: On Monday, when the second betas of the v27.3 OSes came out, I posted about Apple adding the new privacy controls they had promised a month prior , in the wake of Meta’s Muse app surprising some users with what information it had access to (e.g., incoming iMessages) after being granted Full Disk Access — which authorization some users just clicked right through. I also posted a link to Apple’s cor
+- **Finalist** — Daring Fireball
+  - Link: https://www.finalist.works/iphone-duo-planner · Published: 2026-11-29T22:07:57.000Z · Discovered: 2026-12-01T10:15:42.151Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: My thanks to Finalist for sponsoring last week at Daring Fireball. Finalist is a remarkable, ambitious, and novel app for iPhone, iPad, and the Mac from indie developer Slaven Radic. It’s always been an app inspired by paper planners, and now, with the iPhone Duo, there’s a perfect iPhone for that metaphor. With Finalist, you can customize each Duo pose: Closed: agenda with outstanding habits. Ope
+- **Report: Apple gains ground as Latin American smartphone shipments plunge 24% in Q3** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/report-apple-gains-ground-as-latin-american-smartphone-shipments-plunge-24-in-q3 · Published: 2026-11-25T20:22:28.000Z · Discovered: 2026-12-01T10:15:33.540Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: According to a new Counterpoint Research report, Apple increased its share of Latin America’s smartphone shipments in Q3 2026, recording the smallest decline among the region’s top five brands. Here are the details. more… ]]>
+- **Screens can now turn iPhone Duo into a tiny MacBook** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/screens-can-now-turn-iphone-duo-into-a-tiny-macbook · Published: 2026-11-25T22:10:00.000Z · Discovered: 2026-12-01T10:15:33.499Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Screens 5.10 delivered two highly-requested desktop features to users earlier this month. Now the app is back with a fun update for iPhone Duo users: tiny laptop mode. more… ]]>
+- **Wispr Flow improves dictation accuracy with new Canto-2 speech-to-text model** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/wispr-flow-improves-dictation-accuracy-with-new-canto-2-speech-to-text-model · Published: 2026-11-26T00:35:52.000Z · Discovered: 2026-12-01T10:15:33.416Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Popular AI dictation app Wispr Flow is rolling out a new speech-to-text model for Mac, iPhone, and other platforms, promising fewer transcription errors and better recognition of names and technical terms. Here are the details. more… ]]>
+- **Readdle’s Documents app adds voice recording with transcripts, summaries, more** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/readdles-documents-app-adds-voice-recording-with-transcripts-summaries-more · Published: 2026-11-26T20:30:32.000Z · Discovered: 2026-12-01T10:15:33.143Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Readdle updated its Documents app for iPhone and iPad this week with Voice Notes, a new AI-powered feature that lets users record conversations and automatically generate transcripts, summaries, and follow-up notes. Here are the details. more… ]]>
+- **Report: Apple accounted for 57% of US smartphone shipments in Q3** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/report-apple-accounted-for-57-of-us-smartphone-shipments-in-q3 · Published: 2026-11-26T21:09:36.000Z · Discovered: 2026-12-01T10:15:33.123Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple’s share of US smartphone shipments jumped from 50% to 57% year over year last quarter, with the company being the only major smartphone maker to buck the broader trend of declining shipments. Here are the details. more… ]]>
+- **Cyber Monday Deals: Your Last Shot At A Cheaper iPhone 18 Pro, iPhone 17 Pro Max, iPhone 17 And iPhone 16 - Esquire India** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2dPN2ZyNnFDLWJEM09tbkRPQTlvYmJhWnM3UnNOVG53dWR3c0VLZVZtMld4TFd2Rll2VGZwemEtUy1UZURXaFJaOGVNWWhpeTAxQ1VzR3otUWZsbmNjRXlDeGJRSmI2bE41WlVFTkxRbzFfVmlvdmhkT3dXQ2EtUDVELVdrR3dBX2dLbEdlV2RVcVo5Z0ROa1FyN1d5Ym0zZVJfbndrM1NYNXptaTJmeUk1TWhDSWwzSDAwS0JZY2l2MFhwcjZzUHhFWFlVZU3SAdwBQVVfeXFMTm1XUUNGR0pxQVVqeENmVVJvZExGQ01Ja2NmenduUDZvQkV0Q08tY2lxLV81b0pZQ25QNFlxUTVmZnZ0YmlINjBHYzlOVWxDaGhFdlkwcnJQbTd2Y2NVbUZuZ2cySm5UZXp3SDFpVnNCd3RfRGxJejAyRDRRSllkanVCRkJXNjZLaTNORllLWnAxZzNJallFX21qTGNNLXFBMUdVTHdBaHAyYno0U1FkeWM4cEtZbmNVcXZqaEVwRWRQd1Vnd0prZnBPVkVrbFBxdzlyTktHZ2VJa1pnWQ?oc=5 · Published: 2026-11-30T08:37:23.000Z · Discovered: 2026-12-01T10:15:17.238Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2dPN2ZyNnFDLWJEM09tbkRPQTlvYmJhWnM3UnNOVG53dWR3c0VLZVZtMld4TFd2Rll2VGZwemEtUy1UZURXaFJaOGVNWWhpeTAxQ1VzR3otUWZsbmNjRXlDeGJRSmI2bE41WlVFTkxRbzFfVmlvdmhkT3dXQ2EtUDVELVdrR3dBX2dLbEdlV2RVcVo5Z0ROa1FyN1d5Ym0zZVJfbndrM1NYNXptaTJmeUk1TWhDSWwzSDAwS0JZY2l2MFhwcjZzUHhFWFlVZU3SAdwBQVVfeXFMTm1XUUNGR0pxQVVqeENmVVJvZExGQ01Ja2NmenduUDZvQkV0Q08tY2lxLV
+- **Remember the iPod nano? It can now run iOS and work like a mini iPhone - India Today** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnpfTWNUWEktSHdGVHBjWFVrTGtXMkZSMEJ2aWFFcUFieVpOamp1VVd6V0pwTzVXRk1kbnQzWExQbWR5VWpnVXNYWF9ES2RJZ2dFYm9wblk1LWhFaWhQNG9NLUVZOWxFMVpXbE1kWEEwZl9DZjNlYl9qVU5kODlfXzZxQWdsbXhyMFBjQ3E4bDNGQXVQbXZtLTlhT0UzWkgtNzlCMDRkQkFaRjBmdHRwdGVWUjNFLVRRQzVTbEJDdUhlUlpsNVZoeHVvLTU3TXBpNkHSAdcBQVVfeXFMT0wxQWtTWDFPVzJpb2d2S3pKVTBVWkZRTzRMQk96U05FdlJQd2lsTDVWZlhSblQwbGJCWDV0U1UxblR4d0JKdnUxZllzMlI4Um1Sd2tRazNiNi1nUm1LYm9ySnY3ZVJLcGVqZ3N4UmJnT19nTm1Vd2ZKd1Y5TDliYzR4Rl9xcEk1bmVLQmwwazdzVVFKZTJxQ0pRdkVibXpKNnBreE1VTUl5blo3UjhKUXRnUDdVbURHTGRDUzJ0X1Z6TUxfLU5YYnFXX3hjUkZmYVdrZG9JSWs?oc=5 · Published: 2026-11-30T05:36:50.000Z · Discovered: 2026-12-01T10:15:16.885Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnpfTWNUWEktSHdGVHBjWFVrTGtXMkZSMEJ2aWFFcUFieVpOamp1VVd6V0pwTzVXRk1kbnQzWExQbWR5VWpnVXNYWF9ES2RJZ2dFYm9wblk1LWhFaWhQNG9NLUVZOWxFMVpXbE1kWEEwZl9DZjNlYl9qVU5kODlfXzZxQWdsbXhyMFBjQ3E4bDNGQXVQbXZtLTlhT0UzWkgtNzlCMDRkQkFaRjBmdHRwdGVWUjNFLVRRQzVTbEJDdUhlUlpsNVZoeHVvLTU3TXBpNkHSAdcBQVVfeXFMT0wxQWtTWDFPVzJpb2d2S3pKVTBVWkZRTzRMQk96U05FdlJQd2lsTD
+- **As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro - Android Authority** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWhad3BxUVk2Q19yRENqMHQ0TDBHaU9EUmc5YjVudlRfNnBZakpGRm1YUlBFVXIteXE5WTRrSm95MWpieHZEd1dPVFdVU1NWYWVfN1dLUXA5RHd2QnVzaFA1MUJ2X2RQRWNpbVQtVUdEaDNCRlNvU3ZNRE5MM2w4aks2U2R2MmJfSXc?oc=5 · Published: 2026-11-28T12:00:00.000Z · Discovered: 2026-12-01T10:15:16.598Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWhad3BxUVk2Q19yRENqMHQ0TDBHaU9EUmc5YjVudlRfNnBZakpGRm1YUlBFVXIteXE5WTRrSm95MWpieHZEd1dPVFdVU1NWYWVfN1dLUXA5RHd2QnVzaFA1MUJ2X2RQRWNpbVQtVUdEaDNCRlNvU3ZNRE5MM2w4aks2U2R2MmJfSXc?oc=5" target="_blank">As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro</a> <font color="#6f6f6f">Android Authority</font>
+- **CEO, founder of social media platform, warns iPhone users that they are getting massively hacked - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzREa0ZTY1RYblZpelhjSS1wLXpJM0xrazNoZGtGaXhubGs1ZWdCMThfRC1Kb1dZZ3lHdVM2akFvQXByanpoa3Byc0NVcXRDakxmQ1NwYjNTRG44SGlwc0NLa3M1RVFLNkZmMzlRdkRVMm1DM2ZQX3RTSW1xeXU4M2dMNVRXUlUwaURtZGFrcE5hSU1BTVBxOER3?oc=5 · Published: 2026-11-29T22:22:53.000Z · Discovered: 2026-12-01T10:15:16.581Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzREa0ZTY1RYblZpelhjSS1wLXpJM0xrazNoZGtGaXhubGs1ZWdCMThfRC1Kb1dZZ3lHdVM2akFvQXByanpoa3Byc0NVcXRDakxmQ1NwYjNTRG44SGlwc0NLa3M1RVFLNkZmMzlRdkRVMm1DM2ZQX3RTSW1xeXU4M2dMNVRXUlUwaURtZGFrcE5hSU1BTVBxOER3?oc=5" target="_blank">CEO, founder of social media platform, warns iPhone users that they are getting massively hacked</a> <font color="#6f6f
+- **T-Mobile is giving away the iPhone 18 Pro for free over Black Friday — how to qualify this weekend - Mashable** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9PdE5qUHBiRlp1dTdJcHJUQzdTZUplbFJXdFY1aVBsRy1vSmkyZzM2b1hlaFBfUE1xQldFaFBPbEQwZmJkU05yMVRGcFI2dXUtRFRiNUpFQ3dkWDBsS1ZzR2Ruc1owX05vRlJWRTg1SHBKX05NS2Fv?oc=5 · Published: 2026-11-28T08:26:05.000Z · Discovered: 2026-12-01T10:15:16.397Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9PdE5qUHBiRlp1dTdJcHJUQzdTZUplbFJXdFY1aVBsRy1vSmkyZzM2b1hlaFBfUE1xQldFaFBPbEQwZmJkU05yMVRGcFI2dXUtRFRiNUpFQ3dkWDBsS1ZzR2Ruc1owX05vRlJWRTg1SHBKX05NS2Fv?oc=5" target="_blank">T-Mobile is giving away the iPhone 18 Pro for free over Black Friday — how to qualify this weekend</a> <font color="#6f6f6f">Mashable</font>
+- **iPhone Duo buyer gets a nasty out-of-box surprise - PhoneArena** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGNSNUIweWRsU2NYUGxOREk2dXAxZzZpdmIyLUZFb3RqMnNXWDUtcy1ydFNJN3pKbXNnMkFVLXZ1ckRpWmV5NTlKQ3gtODdPZTJndnNKSU1ReVNVSmZZQkF5WFhPaTNVNjhGMDhOdVNqaHM4N1VyWVRSSzgteTZPWVl5UQ?oc=5 · Published: 2026-11-28T21:19:51.000Z · Discovered: 2026-12-01T10:15:16.206Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGNSNUIweWRsU2NYUGxOREk2dXAxZzZpdmIyLUZFb3RqMnNXWDUtcy1ydFNJN3pKbXNnMkFVLXZ1ckRpWmV5NTlKQ3gtODdPZTJndnNKSU1ReVNVSmZZQkF5WFhPaTNVNjhGMDhOdVNqaHM4N1VyWVRSSzgteTZPWVl5UQ?oc=5" target="_blank">iPhone Duo buyer gets a nasty out-of-box surprise</a> <font color="#6f6f6f">PhoneArena</font>
+- **iPhone 18 and iPhone 18e production reportedly delayed again - GSMArena.com news - GSMArena.com** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtsS1YwcDgtVVVXazRBODJkcW5aZWNDTWRLYTA1YTI4VDhPLWVoYnFZX1BManJaRjFKMGRDZjM3WFBtZUZBTGUwYXhQR3M5UE1TVWtYRVRBbW0xckNDemsyV1hmejI1MnIzNjRYcUNiNGFscVl0ZUdnVnltVFpZWVBwQ2pBaFdGUWxIQ0paaDZJOXRNV2NCWmU3YjNRajU0WmfSAZ4BQVVfeXFMUENGeUgyalJVYXhJU0h2b3RmNndjQ1pkWERtTl9ueEpFTVV6Y0c2WGpBMzR5eDl4UXlCOHZqWklTZFBIWUxHWTFVUGFtQ3JZb1hSdkNKckpMSXlDUV9ZUW0wdnp4aEFqX2RyV0tRN2tqNDgtdEVkTDVVTXUtTWUyY2tMamR2cnprbDctOG4zSTZpMVhEMTd4NW03VndjWkE?oc=5 · Published: 2026-11-27T22:39:02.000Z · Discovered: 2026-12-01T10:15:16.147Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtsS1YwcDgtVVVXazRBODJkcW5aZWNDTWRLYTA1YTI4VDhPLWVoYnFZX1BManJaRjFKMGRDZjM3WFBtZUZBTGUwYXhQR3M5UE1TVWtYRVRBbW0xckNDemsyV1hmejI1MnIzNjRYcUNiNGFscVl0ZUdnVnltVFpZWVBwQ2pBaFdGUWxIQ0paaDZJOXRNV2NCWmU3YjNRajU0WmfSAZ4BQVVfeXFMUENGeUgyalJVYXhJU0h2b3RmNndjQ1pkWERtTl9ueEpFTVV6Y0c2WGpBMzR5eDl4UXlCOHZqWklTZFBIWUxHWTFVUGFtQ3JZb1hSdkNKckpMSXlDUV9ZUW
+- **Tim Cook's Final Apple Earnings Call Showed the Company Made More Quarterly Revenue Than It Booked in All of Fiscal 2011, the Year He Became CEO. What Does That Growth Curve Mean for Apple Under John Ternus? - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXh4QXg2QklxVVBZc0tGSFUwbE9GeEZaTllPdjlMZ2VPWkMzVEVZcTM4c09TU2d4akhyR0JKc1dESXVlcHQ0aUpmQlZFdi1vMEl5OTdzSzVveTdCc254WWV4LUFOVWoyTElyX01SaWxZQkk3MF90a1R4WmlHb3FhcnphSmhaLV9SQVBmSFJyNzBqZDN1bDdoZld6WQ?oc=5 · Published: 2026-10-10T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.831Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXh4QXg2QklxVVBZc0tGSFUwbE9GeEZaTllPdjlMZ2VPWkMzVEVZcTM4c09TU2d4akhyR0JKc1dESXVlcHQ0aUpmQlZFdi1vMEl5OTdzSzVveTdCc254WWV4LUFOVWoyTElyX01SaWxZQkk3MF90a1R4WmlHb3FhcnphSmhaLV9SQVBmSFJyNzBqZDN1bDdoZld6WQ?oc=5" target="_blank">Tim Cook's Final Apple Earnings Call Showed the Company Made More Quarterly Revenue Than It Booked in All of Fiscal 2
+- **Best iPad Cyber Monday deals: Black Friday Savings on iPad, Pro, Air and mini** — Macworld
+  - Link: https://www.macworld.com/article/1374180/best-ipad-black-friday-deals-2026-cyber-monday.html · Published: 2026-11-30T13:30:32.000Z · Discovered: 2026-12-01T10:15:38.220Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Best Black Friday iPad deals so far U.S. iPad Pro (M5, 11-inch, 256GB) · Wi-Fi: $1,049 ($150 off at Amazon, MSRP $1,199) iPad Air (M4, 11-inch, 128GB) · Wi-Fi : $599 ($150 off at Amazon, MSRP $749)* iPad Air (M4, 13-inch, 128GB) · Wi-Fi : $799 ($150 off at Amazon, MSRP $949) iPad mini (A20 Pro, 256GB) : $749 ($50 off at Amazon, MSRP $799)* iPad (A16, 128GB) : $399 ($50 off at Amazon, MSRP
+- **★ Obvious Affordances Are Due for a Comeback** — Daring Fireball
+  - Link: https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback · Published: 2026-11-26T15:11:46.000Z · Discovered: 2026-12-01T10:15:42.207Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Speaking of Marcin Wichary, like me, he’s a big user of Apple Notes. Unlike me, he’s such a big user of Notes that he (somehow) uses Notes as the CMS for the whole Unsung blog. In a post this week , he wrote about how Notes — like file systems and most other notes apps — keeps two dates for each note: created and modified. You can sort your list of notes in Notes by either date; the default is by 
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/get-a-15-amazon-gift-card-with-100-in-apple-gift-cards · Published: 2026-11-30T02:19:56.000Z · Discovered: 2026-12-01T10:15:40.317Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Get a free $15 Amazon gift card with $100 or more in Apple gift cards. Update on Nov. 30 : The deal has expired. Make your money stretch further with Amazon's limited-time deal that delivers a $15 Amazon gift card when you spend $100 or more on Apple gift cards. Continue Reading on AppleInsider | Discuss on our Forums ]]>
+- **Major developers, legal experts, and 32 states back Epic in Apple’s SCOTUS appeal** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/major-developers-legal-experts-and-32-states-back-epic-in-apples-scotus-appeal · Published: 2026-11-25T22:16:14.000Z · Discovered: 2026-12-01T10:15:33.479Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: In a significant development in Apple’s Supreme Court appeal of a civil contempt ruling, Epic Games has received backing from 32 states and the District of Columbia, along with major developers, legal experts, former federal judges, and more. Here are the details. more… ]]>
+- **Apple Black Friday, Siri AI usage limits, more on HomeView** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/happy-hour-618 · Published: 2026-11-27T13:26:05.000Z · Discovered: 2026-12-01T10:15:33.013Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Happy Thanksgiving! Benjamin and Chance talk about Apple’s typically underwhelming Black Friday shopping event, the apparent return of PRODUCT(RED), and Apple’s confusing ambitions for the future of the HomeView. Also, Apple starts enforcing limits on Siri AI and other Apple Intelligence features, without telling users exactly what those limits are. And in Happy Hour Plus, the duo speculate on wha
+- **HomeKit Weekly: Meross’s new presence sensor splits a room into three zones for Apple Home** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/meross-ms605 · Published: 2026-11-27T19:30:00.000Z · Discovered: 2026-12-01T10:15:32.694Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Presence sensors tell Apple Home when someone is in a particular room, which is awesome for running automations based on that. They don’t tell it where in the room you are, though. That’s why these types of automations end up being all-or-nothing type things: you walk into a room, and every light comes on at full brightness, whether you came in to read at your desk or to grab something off the cou
+- **Apple claims six of China’s 10 bestselling smartphones during Singles’ Day** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day · Published: 2026-11-27T21:49:17.000Z · Discovered: 2026-12-01T10:15:32.572Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Counterpoint Research says Apple led smartphone sales in China during this year’s Double 11 shopping festival (also known as Singles’ Day), despite a broader slump in smartphone demand. Here are the details. more… ]]>
+- **Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate · Published: 2026-11-28T14:33:00.000Z · Discovered: 2026-12-01T10:15:32.463Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordab
+- **Apple Beats Earnings but Services, China Disappoint. How Should Stock Traders Position? - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjF4UDAtTXpDS09obHVVdDNQVVNyXzZSRm1URHV3SUhSN1IyUE1sV1lnSkNLSm9HYWpDQ1FGWXZ0dWJUZzFTcnR2RC1PMTB6dUlXbzNpdlBDZ25odDhqZm9WTW9EMVdYZkc2a1Q0VHRza0p6ZjNCWGRnWVZtMWFkY1NQeDZtZ3JYUnQ1U3owM3JmZ1pDU1Y0QS1SZzVUdDZ1R0E?oc=5 · Published: 2026-07-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.915Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjF4UDAtTXpDS09obHVVdDNQVVNyXzZSRm1URHV3SUhSN1IyUE1sV1lnSkNLSm9HYWpDQ1FGWXZ0dWJUZzFTcnR2RC1PMTB6dUlXbzNpdlBDZ25odDhqZm9WTW9EMVdYZkc2a1Q0VHRza0p6ZjNCWGRnWVZtMWFkY1NQeDZtZ3JYUnQ1U3owM3JmZ1pDU1Y0QS1SZzVUdDZ1R0E?oc=5" target="_blank">Apple Beats Earnings but Services, China Disappoint. How Should Stock Traders Position?</a> <font color="#6f
+- **Watch IDC’s Popal on Apple’s Earnings, Smartphone Competitors - Bloomberg.com** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2FRWGZCanFLMFNpRWdyaVVnZGszaHJEOTNNTG5SMUFtOGFsY05JdU50Q3lwWUpJN1hMY0M5N0tRVU9OaTN5M3NQU2FZbmRKSWsyNmRka3F4R3NDWDFCQmNMTldNUUFyN3oxNDhDUXhHSFpLRFVjazluN3B4ekMzOWRrcXdHWWJOaHNUN3YwclBERzQzRWFmeDQ3VmJaWDFjS3dnRHdTRDBCcENHRnc?oc=5 · Published: 2026-07-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.730Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2FRWGZCanFLMFNpRWdyaVVnZGszaHJEOTNNTG5SMUFtOGFsY05JdU50Q3lwWUpJN1hMY0M5N0tRVU9OaTN5M3NQU2FZbmRKSWsyNmRka3F4R3NDWDFCQmNMTldNUUFyN3oxNDhDUXhHSFpLRFVjazluN3B4ekMzOWRrcXdHWWJOaHNUN3YwclBERzQzRWFmeDQ3VmJaWDFjS3dnRHdTRDBCcENHRnc?oc=5" target="_blank">Watch IDC’s Popal on Apple’s Earnings, Smartphone Competitors</a> <font color="#6f6f6f">Bloo
+- **Apple (AAPL) Q3 2026 Earnings Call Transcript - The Motley Fool** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkZwX0l2QUF5VnhjTl84UW5hemhac3ZwUENhMFM3eTBiVVJYMk9ZVW5oLXItYXotS3BaeDZMODFDQW5yR3Q2VDVxNF9Gb29tZ3B5TjJUYV9lUGQtOFotWjN6OVhwMlUyTDJSRUwybW9IM19BMjJSM2NCSjc5OS05a2oxN1hZRjJHNGhhRmoyM3VMSFNvWks3U3lSd202NmgwVFFwVg?oc=5 · Published: 2026-08-07T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.666Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkZwX0l2QUF5VnhjTl84UW5hemhac3ZwUENhMFM3eTBiVVJYMk9ZVW5oLXItYXotS3BaeDZMODFDQW5yR3Q2VDVxNF9Gb29tZ3B5TjJUYV9lUGQtOFotWjN6OVhwMlUyTDJSRUwybW9IM19BMjJSM2NCSjc5OS05a2oxN1hZRjJHNGhhRmoyM3VMSFNvWks3U3lSd202NmgwVFFwVg?oc=5" target="_blank">Apple (AAPL) Q3 2026 Earnings Call Transcript</a> <font color="#6f6f6f">The Motley Fool</font>
+- **Shares steady as Apple earnings near, oil eases - TradingView** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0NNNU1RY0VvbGlxb3hOV0hObXI5ZEJieV9BbTB1WUVoalV2ZEdMVXd4QVZsaHFHd0xIbm9xd1JUemFWeUFRazVVVmVOd19ZSDBqZ2M3dWc2dEx0SjRQVlNfOHlOWnZsQ1RWUXdzcGcyR3NYM3pMMm5EOHUtU1d6dWpYdXdmbzdXUE5xeTJGb0p4UEJWOGZYN0ttR3pKVThUbW11YmJlR2dHTXgxd0RWQ3MtUEtvY0E?oc=5 · Published: 2026-11-01T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.565Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0NNNU1RY0VvbGlxb3hOV0hObXI5ZEJieV9BbTB1WUVoalV2ZEdMVXd4QVZsaHFHd0xIbm9xd1JUemFWeUFRazVVVmVOd19ZSDBqZ2M3dWc2dEx0SjRQVlNfOHlOWnZsQ1RWUXdzcGcyR3NYM3pMMm5EOHUtU1d6dWpYdXdmbzdXUE5xeTJGb0p4UEJWOGZYN0ttR3pKVThUbW11YmJlR2dHTXgxd0RWQ3MtUEtvY0E?oc=5" target="_blank">Shares steady as Apple earnings near, oil eases</a> <font color="#6f6f6f">Tradin
+- **US Stocks Rise in Pre-Market as Tech Shares Climb; Apple Earnings and South Korea's SK Hynix Lead Memory Sector - BigGo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE13VkRWQUItUjItbU9maEdIU0ZuVGFtTE1SbXk2bTBLemRtSlZMYTNQbmx3eThyWlRoODdtRU1hZk1KbWoxZTU1WjBPck9MRFNCbWtOYU1FZmxvTkE4TkZ0aG5xS3VuSng2RWxGbS11aVRILThTTmc?oc=5 · Published: 2026-11-01T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.541Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE13VkRWQUItUjItbU9maEdIU0ZuVGFtTE1SbXk2bTBLemRtSlZMYTNQbmx3eThyWlRoODdtRU1hZk1KbWoxZTU1WjBPck9MRFNCbWtOYU1FZmxvTkE4TkZ0aG5xS3VuSng2RWxGbS11aVRILThTTmc?oc=5" target="_blank">US Stocks Rise in Pre-Market as Tech Shares Climb; Apple Earnings and South Korea's SK Hynix Lead Memory Sector</a> <font color="#6f6f6f">BigGo Finance</font>
+- **'Fast Money' traders react to Apple earnings - CNBC** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHBRUFEzWm0tZlBWYjdQVjJSVGxSR2EzcHZUazc5SVFGeUhvR0N1dEpHX1hMQllRbEZKQWgtX2ZyMFZNN1hwcWNIVWZYZUdGSmNiWHA4UEtRTENIOEtZbnpMMjJ0czBZOE42b05xX3g0Wl9fQlpNdEZKU1JlekZHdnpVUFgwY0pUN1pnNnVR?oc=5 · Published: 2026-07-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.402Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHBRUFEzWm0tZlBWYjdQVjJSVGxSR2EzcHZUazc5SVFGeUhvR0N1dEpHX1hMQllRbEZKQWgtX2ZyMFZNN1hwcWNIVWZYZUdGSmNiWHA4UEtRTENIOEtZbnpMMjJ0czBZOE42b05xX3g0Wl9fQlpNdEZKU1JlekZHdnpVUFgwY0pUN1pnNnVR?oc=5" target="_blank">'Fast Money' traders react to Apple earnings</a> <font color="#6f6f6f">CNBC</font>
+- **Stocks bounce as Apple earnings near, oil falls - TradingView** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbklPZGJ0VFFtOVBsUUh1VE1DQlpLdGVKVHhTUUljRXlDaFNkNVE2c0JhdVlzZjVJN1pfSzZvTF9fdnRQR3RuZnZESFk3dVVGYlRYdXJZVjRLSXBmeS1aQnc3c29JMlctZ09QOTc2S1c5aDBrRTZNQXBPNVgwaWFnZFRHbnQ4MVUxV0YxbzBHRm5XaU10SlZteUI2eFliMFVsMFl4ZS1IV0FUYlBxS3o3VGVUOVBFR0E?oc=5 · Published: 2026-11-01T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.342Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQbklPZGJ0VFFtOVBsUUh1VE1DQlpLdGVKVHhTUUljRXlDaFNkNVE2c0JhdVlzZjVJN1pfSzZvTF9fdnRQR3RuZnZESFk3dVVGYlRYdXJZVjRLSXBmeS1aQnc3c29JMlctZ09QOTc2S1c5aDBrRTZNQXBPNVgwaWFnZFRHbnQ4MVUxV0YxbzBHRm5XaU10SlZteUI2eFliMFVsMFl4ZS1IV0FUYlBxS3o3VGVUOVBFR0E?oc=5" target="_blank">Stocks bounce as Apple earnings near, oil falls</a> <font color="#6f6f6f">Tradin
+- **Apple earnings: what to look for from AAPL - TradingView** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPRVZ0cGgxRXNJVjJhTWpOYmdMcW8tZGl0c0h4VGRfVF9yZHZ2Q3B3cGgtb2w4TVJkN0RjRHZ5cFdsTTdBTkJHa3QxV05jNVFOZ3JzWHp5LVZvLUt2WFktVE03VGtvRTQxRzJNbUZOcHR4YVNvY2JBOFdjcV9EcmRVLW51aTQwUUtUOUszMmNnQ3hIM1p4bnIyUW5JdDRlQll5VGtKeA?oc=5 · Published: 2026-10-31T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.289Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPRVZ0cGgxRXNJVjJhTWpOYmdMcW8tZGl0c0h4VGRfVF9yZHZ2Q3B3cGgtb2w4TVJkN0RjRHZ5cFdsTTdBTkJHa3QxV05jNVFOZ3JzWHp5LVZvLUt2WFktVE03VGtvRTQxRzJNbUZOcHR4YVNvY2JBOFdjcV9EcmRVLW51aTQwUUtUOUszMmNnQ3hIM1p4bnIyUW5JdDRlQll5VGtKeA?oc=5" target="_blank">Apple earnings: what to look for from AAPL</a> <font color="#6f6f6f">TradingView</font>
+- **Asia shares bend under AI stress; Apple earnings loom - TradingView** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlVMal9ITHhhSHFsck1iak9JWThrdGR2ak5IQU9NTE1WanRYdDRvRExRQ0F5OERoNmJiSk0wTGc3THVac0Z2LXFTSlBkOG8xcnI1czlEbGtRNWFCdEpISGZoU2pGQ3kxZTZiOUlzMVBkMVdOYW9hS05mSHBMSklqV09rT2VDMXVMcm1tdVd6aE56MDFDY1VTelk3UU9LY1JFWHd0X3JFUFJYMUdLMk5nUk51MUlOYVdpTGJERmU1TQ?oc=5 · Published: 2026-11-01T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.269Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlVMal9ITHhhSHFsck1iak9JWThrdGR2ak5IQU9NTE1WanRYdDRvRExRQ0F5OERoNmJiSk0wTGc3THVac0Z2LXFTSlBkOG8xcnI1czlEbGtRNWFCdEpISGZoU2pGQ3kxZTZiOUlzMVBkMVdOYW9hS05mSHBMSklqV09rT2VDMXVMcm1tdVd6aE56MDFDY1VTelk3UU9LY1JFWHd0X3JFUFJYMUdLMk5nUk51MUlOYVdpTGJERmU1TQ?oc=5" target="_blank">Asia shares bend under AI stress; Apple earnings loom</a> <font color
+- **Apple falls 6% post earnings report: Here's what spooked investors - Business Standard** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxObjZKbjk2RDY3N0tMYzhaQkFNOTBrSmxHUGgzUUt4SFkyRzhrM01UVWQ4RWxEZm93aEhKelNVNVc1aXRqSXQ4VHNzZWRzVDMxX2xfQTh5WDhZQ0RNNDBWZEN6bjd4MThYdGxLMUtkMlJjdzFrZ2FXd2U4SC1yRHpXUFhGTEpQR0Nha0lzZE16dFZkdHhselZFSkozNTdxbjgxcDg1cnBvQ3FGSXNfenZuakR6Y0JLbWhqQWtpb3NONmM2aEtHSExCRWJzd9IB0AFBVV95cUxNVk9pU0FITFdoYld6WXh2OEh2YU9XN3huczIySklrNWh2ZzlBMm95bVl0cHNUM25PNGdHUEhoNWxXSDNfSi14a2lZeUlUZi1wQUw3RHpNQW1pR3VLUzIyOXNaWW9YMFZ0NnFCMUpVbEhMUzRFMnc1bnZoQXVSQzFoYTZjRFlqVnpZVWs2UGtvUExsdFdFZmJfVWNaVjB0WWZWVFlLSVJJWHBtbm9JTUR2VjhKMHNXVEczbUxlVU9tWVRNOXQ4X3RuTEdiaTVkYmZj?oc=5 · Published: 2026-07-31T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.249Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxObjZKbjk2RDY3N0tMYzhaQkFNOTBrSmxHUGgzUUt4SFkyRzhrM01UVWQ4RWxEZm93aEhKelNVNVc1aXRqSXQ4VHNzZWRzVDMxX2xfQTh5WDhZQ0RNNDBWZEN6bjd4MThYdGxLMUtkMlJjdzFrZ2FXd2U4SC1yRHpXUFhGTEpQR0Nha0lzZE16dFZkdHhselZFSkozNTdxbjgxcDg1cnBvQ3FGSXNfenZuakR6Y0JLbWhqQWtpb3NONmM2aEtHSExCRWJzd9IB0AFBVV95cUxNVk9pU0FITFdoYld6WXh2OEh2YU9XN3huczIySklrNWh2ZzlBMm95bVl0cHNUM2
+- **Apple shares slip in extended trading despite earnings beat - CNBC** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUtBc1ZxX1d4ZEcxWjU5UnlUbFVCOHZ6bmR6dEl6ekU5TmVjM3BJN1ZqWGdVVHc0aXFXMXpwdXFPU3FkSHpjMDRvVkdkTWRxblVadE4wS1djSWNWZ2dQeTNpdWJVb1daYTNIVlRNQjlIdnJ5b0RGVFlETnVGd2xsbmdtSzZzdUlYek05bUJWcjBIR1ZiaWxycXhlS2hobEFqR1plSg?oc=5 · Published: 2026-07-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.164Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUtBc1ZxX1d4ZEcxWjU5UnlUbFVCOHZ6bmR6dEl6ekU5TmVjM3BJN1ZqWGdVVHc0aXFXMXpwdXFPU3FkSHpjMDRvVkdkTWRxblVadE4wS1djSWNWZ2dQeTNpdWJVb1daYTNIVlRNQjlIdnJ5b0RGVFlETnVGd2xsbmdtSzZzdUlYek05bUJWcjBIR1ZiaWxycXhlS2hobEFqR1plSg?oc=5" target="_blank">Apple shares slip in extended trading despite earnings beat</a> <font color="#6f6f6f">CNBC</font>
+- **Amazon Surges and Apple Falls on Latest Earnings - WSJ** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPOV95bUpPWXM0QVZNQ1ZBN2c2Z2VnOU9FOHQ5S2tTTzhITWlNa0JYYTNxT090NUdDMGpYdVpxYTBPVzMzMFpKakp3YXF4bVdPVUF0NkxIU3lRcjFmbHFobkwtWEJaeUdta3VZZVFxNFd3d2x5bXdVX2dVNU11b2E5ZUtfb3lvdVAtbmdxXzcyQzVCbDBnTk1N?oc=5 · Published: 2026-07-31T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.029Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPOV95bUpPWXM0QVZNQ1ZBN2c2Z2VnOU9FOHQ5S2tTTzhITWlNa0JYYTNxT090NUdDMGpYdVpxYTBPVzMzMFpKakp3YXF4bVdPVUF0NkxIU3lRcjFmbHFobkwtWEJaeUdta3VZZVFxNFd3d2x5bXdVX2dVNU11b2E5ZUtfb3lvdVAtbmdxXzcyQzVCbDBnTk1N?oc=5" target="_blank">Amazon Surges and Apple Falls on Latest Earnings</a> <font color="#6f6f6f">WSJ</font>
+- **Apple’s Valuation Faces High-Stakes Earnings Test - TradingPedia** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2ZZUTBCYXFBdmFBRTRMMHVUd3BwNlhEOUJxTFJ2bjcxQlhKN2ZHYmdxaE9sYTBoT01wV29ha1F1RUNYZDVqejNndnIyRGp4NllVd2pNTXlyYTRwWmN5S3RYMkFHSXpxTFZIT1hNZlRPRy11RHZWTHZqRDlWajlRR3pQQUI3ekF0dDRJZU9YTzVaOTQ?oc=5 · Published: 2026-10-06T07:00:00.000Z · Discovered: 2026-12-01T10:15:46.009Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2ZZUTBCYXFBdmFBRTRMMHVUd3BwNlhEOUJxTFJ2bjcxQlhKN2ZHYmdxaE9sYTBoT01wV29ha1F1RUNYZDVqejNndnIyRGp4NllVd2pNTXlyYTRwWmN5S3RYMkFHSXpxTFZIT1hNZlRPRy11RHZWTHZqRDlWajlRR3pQQUI3ekF0dDRJZU9YTzVaOTQ?oc=5" target="_blank">Apple’s Valuation Faces High-Stakes Earnings Test</a> <font color="#6f6f6f">TradingPedia</font>
+- **The Week Ahead: ISM PMI reports, US jobs report, Apple earnings - CMC Markets** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDJYdWdyUUNXaU51YTVZdU0xVDlKNFJiSGV6QzgycVNmRmtSazJfanlKakFwV0NwUEV2RTdVM2pwME1hbDdEVlBmQWFHM1Z3U2RYamxPVzlvRHhzSXpnQXAwZWxFZHpOQjd3R29hN1prMmRDQmw4SHdiZzFlYU9DaDItZldFRHNOY3VESEZuRHA5UVRtWFh3b1VsSExCZHVBQnFkd3BtaG51TTdWYkc2Vw?oc=5 · Published: 2026-10-30T12:31:45.000Z · Discovered: 2026-12-01T10:15:45.881Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDJYdWdyUUNXaU51YTVZdU0xVDlKNFJiSGV6QzgycVNmRmtSazJfanlKakFwV0NwUEV2RTdVM2pwME1hbDdEVlBmQWFHM1Z3U2RYamxPVzlvRHhzSXpnQXAwZWxFZHpOQjd3R29hN1prMmRDQmw4SHdiZzFlYU9DaDItZldFRHNOY3VESEZuRHA5UVRtWFh3b1VsSExCZHVBQnFkd3BtaG51TTdWYkc2Vw?oc=5" target="_blank">The Week Ahead: ISM PMI reports, US jobs report, Apple earnings</a> <font color="#6f6f6f"
+- **Apple Reports Fourth Straight Quarter of $100 Billion+ Revenue - Counterpoint Research** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZ2b3FFVV9sckIzdEVGNW96dkM5Mk0xLThNbW40MVpzbmFhUjY3Ul9lSUVQMFVEbUU4TmFra2pLRzl3QmpCYWo3N3FRNjdCbUg4cVZrZTBnVVBTU0pJMUloZmZjMnZKaGF5NU8tdE05eUFrYWpsaDRydURsVUdHU1NMbWlOOVJkZWpTLU9WU0pmS1E?oc=5 · Published: 2026-07-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.435Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZ2b3FFVV9sckIzdEVGNW96dkM5Mk0xLThNbW40MVpzbmFhUjY3Ul9lSUVQMFVEbUU4TmFra2pLRzl3QmpCYWo3N3FRNjdCbUg4cVZrZTBnVVBTU0pJMUloZmZjMnZKaGF5NU8tdE05eUFrYWpsaDRydURsVUdHU1NMbWlOOVJkZWpTLU9WU0pmS1E?oc=5" target="_blank">Apple Reports Fourth Straight Quarter of $100 Billion+ Revenue</a> <font color="#6f6f6f">Counterpoint Research</font>
+- **Apple Inc. (AAPL) Q3 FY2026 earnings call transcript - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUE5VWFTUS1jN3VTVTZtUmZpNEFQSHRxZngxVjFZMTY4WXdHcGJUb2VtLWZLbDRnNEZYRkEtYW1Xc0xJVHYyR2gxTUVjeUlHWER3eXpDaHpWdnZnNm1xMEFyYlhheDR2YnRobWNzdVRQUDY4SG9CTWxJbk43RzFScVZnVGdkTlcwUWQ2T1d3?oc=5 · Published: 2026-07-30T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.376Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUE5VWFTUS1jN3VTVTZtUmZpNEFQSHRxZngxVjFZMTY4WXdHcGJUb2VtLWZLbDRnNEZYRkEtYW1Xc0xJVHYyR2gxTUVjeUlHWER3eXpDaHpWdnZnNm1xMEFyYlhheDR2YnRobWNzdVRQUDY4SG9CTWxJbk43RzFScVZnVGdkTlcwUWQ2T1d3?oc=5" target="_blank">Apple Inc. (AAPL) Q3 FY2026 earnings call transcript</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **Apple earnings: what to look for from AAPL - Yahoo Finance** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3V6RXl6SHNubWhMUUxacmlLdG1QSElHSGczOWRWYk9ibE9WRG1oTGZiMEFxTmhwWHd1VXJKeUxKRWE2OG9fbzBYQ1pwSWtyYk1XS3pGNjQ2by0wbG1lNDJEaC1kMXlXb3FXdVlPUndMVGRPVHVHdEN6SXdUSHNpRTh0VFp6c2hjSk5UeVFwNkMzWnM?oc=5 · Published: 2026-11-01T07:00:00.000Z · Discovered: 2026-12-01T10:15:45.171Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3V6RXl6SHNubWhMUUxacmlLdG1QSElHSGczOWRWYk9ibE9WRG1oTGZiMEFxTmhwWHd1VXJKeUxKRWE2OG9fbzBYQ1pwSWtyYk1XS3pGNjQ2by0wbG1lNDJEaC1kMXlXb3FXdVlPUndMVGRPVHVHdEN6SXdUSHNpRTh0VFp6c2hjSk5UeVFwNkMzWnM?oc=5" target="_blank">Apple earnings: what to look for from AAPL</a> <font color="#6f6f6f">Yahoo Finance</font>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/inside/macos/tips/how-to-set-up-your-own-hotline-server-for-macos-in-2026 · Published: 2026-12-01T04:02:34.000Z · Discovered: 2026-12-01T10:15:39.904Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Mac users, and it has been resurrected by a series of new projects. Here's how to set up a server on your Mac, and keep the service running safely. Hotline was a community file-sharing ecosystem of yesteryear Social media is an ever-evolving landscape, with services quickly coming to life and just as quickly disappearing once better options become available. However, before everyone got infatuated
+- **WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones · Published: 2026-11-30T18:31:33.000Z · Discovered: 2026-12-01T10:15:35.887Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: All iPhones that can run iOS 15.1 can also run iOS 15.5, so WhatsApp users on iOS 15.1 just need to update to iOS 15.5. The change affects the iPhone 6s, the iPhone 6s Plus, the first-generation iPhone Se, the iPhone 7, and the iPhone 7 Plus, all of which can't be upgraded past iOS 15.8.8. WhatsApp first announced plans to phase out some versions of iOS in June, so users have had time to prepare. 
+- **Google Adding AI Training Opt-Out for Search History** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out · Published: 2026-12-01T01:48:09.000Z · Discovered: 2026-12-01T10:15:35.654Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: today said users can leave Search Services History turned on while also opting out of having their search activity used to train generative AI models. Google says the change is rolling out to the Search Services History page globally "over the coming months." Earlier this year, Google started including media like images, files, and audio and video recordings "from interactions with Search services
+- **New Google Authenticator update locks iOS 27 users out of accounts - BleepingComputer** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkFYS2ZGaHprY3Zfd1QwcW9ZMjByM3cweHlkd0piQk5kbzFVc1gzc3FOTU5hR2JzbmFiaGthOFdqYTl0dzhfejdKWjFNZ1d2NS1PbHJ2bnBqNXhWLVMwTmFQX0hkd2tTYklWeU4zREw0Y2ZNSl9mdGhwZk5NVjljb24zbTd1MmpsdU53S3A4Uk5mRWFNYXJ5WVpiTE5YU1pIY1FhcC1pMWY3WFJ4RnY4NTVmckE?oc=5 · Published: 2026-11-30T23:16:29.000Z · Discovered: 2026-12-01T10:15:17.141Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkFYS2ZGaHprY3Zfd1QwcW9ZMjByM3cweHlkd0piQk5kbzFVc1gzc3FOTU5hR2JzbmFiaGthOFdqYTl0dzhfejdKWjFNZ1d2NS1PbHJ2bnBqNXhWLVMwTmFQX0hkd2tTYklWeU4zREw0Y2ZNSl9mdGhwZk5NVjljb24zbTd1MmpsdU53S3A4Uk5mRWFNYXJ5WVpiTE5YU1pIY1FhcC1pMWY3WFJ4RnY4NTVmckE?oc=5" target="_blank">New Google Authenticator update locks iOS 27 users out of accounts</a> <font color="
+- **Are my Google Authenticator codes lost? Not if they synced, and here is how to get them on another phone - Nacionale** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQMExkZk0zaVZjTEVqc3BxSnNvSTJ1QU5tVVM0YVNpWmtudm54cGtqSzRxVmYweE91c1g2Q1VWRGZ6ZUNKUVR6cGJOdHFhQlBjSDBXUjNCQ3RlelpyX0dBX0laTmNYUzJhUG03LXMxd2FsZDZ3MVRuRlVYTGNiTHRIVjluMW1xY1BlNWtCOGQ5cUE2YVVsb0h5bEs3NHVpRmV4aGxvWk55ZjYyM3NmRFdMTnJUMWx3VVU?oc=5 · Published: 2026-12-01T04:30:46.000Z · Discovered: 2026-12-01T10:15:16.766Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQMExkZk0zaVZjTEVqc3BxSnNvSTJ1QU5tVVM0YVNpWmtudm54cGtqSzRxVmYweE91c1g2Q1VWRGZ6ZUNKUVR6cGJOdHFhQlBjSDBXUjNCQ3RlelpyX0dBX0laTmNYUzJhUG03LXMxd2FsZDZ3MVRuRlVYTGNiTHRIVjluMW1xY1BlNWtCOGQ5cUE2YVVsb0h5bEs3NHVpRmV4aGxvWk55ZjYyM3NmRFdMTnJUMWx3VVU?oc=5" target="_blank">Are my Google Authenticator codes lost? Not if they synced, and here is how to g
+- **Android 18 needs to steal these 4 features from iOS 27 - MakeUseOf** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFB6d1dTY3ZVYm1hdjdySkZBMXF5S0VJOHNqdjRHajV1dVNiUGhHb2pwMDlKbHN0UFNZbHhDcFRFQ3ZGTTZSQ29tOUpoSGhGeTZ0dkYtNEVUYVpScmw4aDZBajYyX3pYa0dHc19n?oc=5 · Published: 2026-11-30T22:30:16.000Z · Discovered: 2026-12-01T10:15:16.706Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB6d1dTY3ZVYm1hdjdySkZBMXF5S0VJOHNqdjRHajV1dVNiUGhHb2pwMDlKbHN0UFNZbHhDcFRFQ3ZGTTZSQ29tOUpoSGhGeTZ0dkYtNEVUYVpScmw4aDZBajYyX3pYa0dHc19n?oc=5" target="_blank">Android 18 needs to steal these 4 features from iOS 27</a> <font color="#6f6f6f">MakeUseOf</font>
+- **WhatsApp Discontinues Support for iOS 15.4 and Older Devices - India News Network** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxNOU9mOTR2dU4zUlFRcGdqXzNoeF9yYy1HakdmSWhJcDNJVnVoaFBWYVNmVjc2Vmp4WnlfMko4ckVJbDEyY2pjb0RydkNfUktaeWxEYmtoTjB1MC1fT3ZxSE1md1NrRlp3dzBUTHZoVmZHM2xaQkdpR1l2S3F1N1FiLWNSMXVLRDZ1VFE4dzNlaHV4cnZJdGRwMFFiZVlSUQ?oc=5 · Published: 2026-12-01T05:55:51.000Z · Discovered: 2026-12-01T10:15:16.437Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNOU9mOTR2dU4zUlFRcGdqXzNoeF9yYy1HakdmSWhJcDNJVnVoaFBWYVNmVjc2Vmp4WnlfMko4ckVJbDEyY2pjb0RydkNfUktaeWxEYmtoTjB1MC1fT3ZxSE1md1NrRlp3dzBUTHZoVmZHM2xaQkdpR1l2S3F1N1FiLWNSMXVLRDZ1VFE4dzNlaHV4cnZJdGRwMFFiZVlSUQ?oc=5" target="_blank">WhatsApp Discontinues Support for iOS 15.4 and Older Devices</a> <font color="#6f6f6f">India News Network</font>
+- **The Talk Show: ‘A Whoopsie Treason’** — Daring Fireball
+  - Link: https://daringfireball.net/thetalkshow/2026/11/20/ep-457 · Published: 2026-11-20T23:28:51.000Z · Discovered: 2026-12-01T10:15:42.670Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Christina Warren returns for a jam-packed show: Jensen Huang-gate at Nvidia, the HomeView, the new iPad Mini, more on the iPhone Duo, and Robert “R-Patz” Pattinson taking the role of James Bond. Sponsored by: Uncommon Goods : Out of the ordinary gifts, great for the holidays. Save 15% off your next purchase after following that link. WorkOS : Let agents sign up for your app without a browser. ★ ]]
+- **iOS 27.3 release date: Here’s when new iPhone features are coming** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features · Published: 2026-11-25T19:38:33.000Z · Discovered: 2026-12-01T10:15:33.560Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 27.3 is coming soon, packed with new features for iPhone users. Here’s when to expect the next big iPhone software update. more… ]]>
+- **Telegram issues security warning to iPhone users running older iOS versions** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions · Published: 2026-11-28T14:40:57.000Z · Discovered: 2026-12-01T10:15:32.443Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Messaging platform Telegram is sending out alerts to users running outdated versions of iOS, urging them to install the latest available software update. Here are the details. more… ]]>
+- **macOS Golden Gate 27.3 Beta 3 Now Available for Developers** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3 · Published: 2026-11-30T21:51:12.000Z · Discovered: 2026-12-01T10:15:35.790Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: macOS Golden Gate 27.3, with the software coming two weeks after the second beta . Registered developers can download &zwnj;macOS Golden Gate&zwnj; 27.3 by opening up the System Settings app, clicking on General, selecting Software Update, and opting in to &zwnj;macOS Golden Gate&zwnj; betas. macOS 27.3 includes Vertical Tabs and an Adaptive Dark Mode for Safari, along with a more capable version 
+- **‘The Economy Is a Hostage Situation’** — Daring Fireball
+  - Link: https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/?gift=aQyUJR7AIw1mJWdQ6Ed6yMQrokNaYAmgr0aVusAzQCY · Published: 2026-11-24T19:16:24.000Z · Discovered: 2026-12-01T10:15:42.340Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Charlie Warzel, writing for The Atlantic (gift link): The rationale for this rally is that Huang is the central figure of the AI boom — that Nvidia, which powers the AI economy and props it up with the company’s investments, is basically an exoskeleton around Huang. With him, AI progress and U.S. tech leadership can continue apace; without him, the music stops, investor confidence falters, and the
+- **MacWhisper now remembers speakers’ voices across recordings** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings · Published: 2026-11-27T21:08:01.000Z · Discovered: 2026-12-01T10:15:32.597Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Dutch developer Jordi Bruin rolled out an update to his excellent transcription app MacWhisper this week with a much-requested feature: the ability to automatically identify previously named speakers in new recordings. Here are the details. more… ]]>
+- **Android phones just can’t stop copying iOS as Motorola is the latest to succumb - 9to5Google** — Google News: Apple iPhone
+  - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE5nMmRfNTV5cERrMFZZSkN1eVNXYy0xQmdwbTktRW54LUJILVpfRUJPZGJIaG9teEtobElGWkNSR2l6MFdNTHpTOE9kRGFxTm1jTFl5SVcwSkQwVzNDX211S1dGS1ZhNmEzLUtJXw?oc=5 · Published: 2026-11-29T14:00:00.000Z · Discovered: 2026-12-01T10:15:17.078Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5nMmRfNTV5cERrMFZZSkN1eVNXYy0xQmdwbTktRW54LUJILVpfRUJPZGJIaG9teEtobElGWkNSR2l6MFdNTHpTOE9kRGFxTm1jTFl5SVcwSkQwVzNDX211S1dGS1ZhNmEzLUtJXw?oc=5" target="_blank">Android phones just can’t stop copying iOS as Motorola is the latest to succumb</a> <font color="#6f6f6f">9to5Google</font>
+- **A Closer Look at Claude’s Mac ‘Apps’** — Daring Fireball
+  - Link: https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps · Published: 2026-11-30T22:29:19.000Z · Discovered: 2026-12-01T10:15:42.138Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Federico Viticci, writing at MacStories: Now, the way Anthropic made this happen can be debated, but I think the system is based on some clever engineering and savvy lock-in strategy. First, for these apps to work, you need the main Claude app to be installed and logged in with your account. These apps require the main Claude process to be running because every action they perform is actually hand
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/30/mac-gamers-can-save-up-to-75-on-crossover-this-cyber-monday · Published: 2026-11-30T12:00:15.000Z · Discovered: 2026-12-01T10:15:40.232Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Cyber Monday for as low as $18.50 for a year, a 75% savings! CrossOver gets 30-hour Cyber Monday sale CodeWeavers is holding a 30-hour Cyber Monday sale on CrossOver, its Windows compatibility tool for Mac and Linux. The sale begins November 30 at 1:30 a.m. Eastern and ends December 1 at 7:30 a.m. Eastern. CrossOver allows Mac users to run many Windows-exclusive games and applications without a fu
+- **Best Black Friday & Cyber Monday MacBook and Mac deals 2026: Air, Pro, mini & iMac** — Macworld
+  - Link: https://www.macworld.com/article/1373543/best-macbook-mac-black-friday-deals-2026-cyber-monday.html · Published: 2026-11-30T12:44:07.000Z · Discovered: 2026-12-01T10:15:38.274Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Macworld Best Black Friday Mac deals: U.S. MacBook Neo (256GB, 8GB RAM) : $599 ($100 off at Amazon, MSRP $699) MacBook Air (13-inch, M5, 512GB, 16GB RAM): $999 ($300 off at Amazon, MSRP $1,299) MacBook Air (13-inch, M5, 1TB, 10-core) : $1,199 ($400 off at Amazon, MSRP $1,599) MacBook Air (15-inch, M5, 1TB) : $1,322 ($477 off at Amazon, MSRP $1,799)* MacBook Pro (14-inch, M5 Pro, 1TB, 24GB RAM) : $
+- **[Sponsor] Finalist Daily Planner Meets iPhone Duo** — Daring Fireball
+  - Link: https://www.finalist.works/iphone-duo-planner · Published: 2026-11-24T00:03:56.000Z · Discovered: 2026-12-01T10:15:42.422Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Finalist has always been a paper planner in software, and now iPhone Duo is the perfect iPhone for it. Customize each Duo pose: Closed: agenda with outstanding habits. Opened: timeline on the left and the tasks on the right, drag across to pencil in your day. Propped like a laptop: keep an eye on time left before your next task, with agenda below. It’s as flexible as your iPhone Duo, with Markdown
+- **Government Regulation and Demand** — Daring Fireball
+  - Link: https://stratechery.com/2026/obituaries · Published: 2026-11-23T15:31:50.000Z · Discovered: 2026-12-01T10:15:42.477Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Last week I linked to a column from Ben Thompson on Nvidia and Jensen Huang. A week later that whole situation has changed. But there was another bit in the same column I’ve been thinking about. Thompson wrote about the argument that it’s good for the U.S. to keep China hooked on chips from a U.S. company like Nvidia: Specifically, the Chinese government can only control the supply side, by spendi
+- **Palantir sinks after earnings as analysts point to slowdown in total contract value - CNBC** — Google News: Apple earnings
+  - Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM0xLUm9BNk80ZHdXVFdMX2RJUmtQV3NpNTBoQ0FtRTBQSmhfb1Qxem4xUHJicVUtWlFrNjF5dlhkTXNJblhpbzNqVHl4V1BBN01ORWFSZVF2Qi1rNUV4NmRHUHZpbGVhZXZkMUI5aFMyN3lX0gF6QVVfeXFMUExvb1ZsZk9fQTZvMjltVTBwblFFclFHcHJPOTdlbURXZFQ1UUJpV2daYTVDSVk3dTVyVGtiSGoyMEtMSGVJN2dtVzFFbENwMG1ZNTM5M1ZhbWNIbE5qMkw4OEVONTZUNnpDbVJfUU54c1FIbDBxd29yOUE?oc=5 · Published: 2026-11-03T08:00:00.000Z · Discovered: 2026-12-01T10:15:45.676Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM0xLUm9BNk80ZHdXVFdMX2RJUmtQV3NpNTBoQ0FtRTBQSmhfb1Qxem4xUHJicVUtWlFrNjF5dlhkTXNJblhpbzNqVHl4V1BBN01ORWFSZVF2Qi1rNUV4NmRHUHZpbGVhZXZkMUI5aFMyN3lX0gF6QVVfeXFMUExvb1ZsZk9fQTZvMjltVTBwblFFclFHcHJPOTdlbURXZFQ1UUJpV2daYTVDSVk3dTVyVGtiSGoyMEtMSGVJN2dtVzFFbENwMG1ZNTM5M1ZhbWNIbE5qMkw4OEVONTZUNnpDbVJfUU54c1FIbDBxd29yOUE?oc=5" target="_blank">Pala
+- **SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)** — Daring Fireball
+  - Link: https://tidbits.com/2026/11/13/setshot-1-0-tracks-even-more-macos-settings · Published: 2026-11-17T18:41:12.000Z · Discovered: 2026-12-01T10:15:42.825Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Adam Engst, writing at TidBITS: This past August, I did something I had never done before: released a full-fledged Mac app. Prompted by tech ghost stories about settings mysteriously changing during operating system updates, I spent months working with Claude Code to create a utility called SetShot that would reveal what settings change during macOS updates (see “ SetShot Tracks macOS Settings Cha
+- **Google’s Spark AI Agent Becomes ‘Tasks’** — Daring Fireball
+  - Link: https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IksyWGFvWkdyWVIiLCJwIjoiL3RlY2gvMTAzNTc1Ni9nb29nbGUtc3BhcmstYWktdGFza3MtZnJlZSIsImV4cCI6MTc5NTU1MzQxMiwiaWF0IjoxNzk1MTIxNDEyfQ.GdsUKdRXeGBskw7-FDgCXEmIYhdLPPexImzdWhJqA-c · Published: 2026-11-19T20:54:10.000Z · Discovered: 2026-12-01T10:15:42.716Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Emma Roth, The Verge (gift link): Google is rebranding its Spark AI agent as “Tasks” and making it free to use. The feature, which is powered by Google’s new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring expenses you might not need. Users in the US will get access to a few other features, including the ability 
+- **Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed** — Daring Fireball
+  - Link: https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting · Published: 2026-11-27T23:41:26.000Z · Discovered: 2026-12-01T10:15:42.195Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Andy Lin, Mackenzie Hawkins, and Kari Soo Lindberg, reporting for Bloomberg: * A pair of Chinese firms installed Nvidia Corp.’s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker. The gear installed at the Yangtze River Delta Project included a GB300 NVL72 rack, among Nvidia’s most powerful product
+- **Ladybird Is Now in Alpha** — Daring Fireball
+  - Link: https://ladybird.org/posts/alpha · Published: 2026-11-29T18:00:05.000Z · Discovered: 2026-12-01T10:15:42.169Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Andreas Kling: Hello friends! Ladybird is now in alpha. You can download it for macOS and Linux. I’ve been looking forward to writing this post for a long time. :^) Ladybird is a browser with a new engine. The engine is our own, built from the ground up, and not a fork. The browser around it is modest, but functional. This is an alpha, so some websites won’t work, and it will crash sometimes. When
+- **CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more · Published: 2026-11-28T16:51:03.000Z · Discovered: 2026-12-01T10:15:32.402Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: November 28, 2026 : CardPointers is on sale for Black Friday right now. That brings the annual subscription to $50 per year (Reg. $100) and the lifetime purchase to $150 (Reg. $300) . I’ve covered CardPointers before at 9to5Mac, highlighting how helpful it is for maximizing credit card rewards and offers. Now, CardPointers 8 has been released with Siri AI integration, new widgets, and much more. m
+- **Indie App Spotlight: &#8216;Misma&#8217; is a gamified savings app that helps you reach your goals** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals · Published: 2026-11-28T20:30:00.000Z · Discovered: 2026-12-01T10:15:32.326Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Everyone ideally wants to save more of their hard earned money, but it isn’t always easy to. Misma takes a gamified approach, where rather than following streaks, you can build up a little in game farm ba
+- **[Sponsor] WorkOS: Internal Apps, Protected From Day One** — Daring Fireball
+  - Link: http://www.workos.com/atlas · Published: 2026-12-01T01:46:56.000Z · Discovered: 2026-12-01T10:15:42.122Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Anyone can vibe-code an internal app now. But how is it protected? That’s what WorkOS solved with Atlas: company sign-in and access controls baked into every app from the first deploy, so you never rebuild auth app by app. It extends to every connection, API and integration. Admins approve which tools your apps can reach, and builders use them without putting an API key in the app. Keys live in on
+- **Explore the Google Pixel 11 Phones Family** — Google Store phones
+  - Link: https://store.google.com/category/phones · Published: date not stated · Discovered: 2026-12-01T10:15:23.108Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Explore the Google Pixel 11 phone lineup. Find the right smartphone for you, from our helpful A-series Pixels to the advanced Pro versions.
+- **Jensen Huang Tweets** — Daring Fireball
+  - Link: https://x.com/JensenHuang/status/2122726005219737649 · Published: 2026-11-18T15:39:16.000Z · Discovered: 2026-12-01T10:15:42.806Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Jensen Huang, on X yesterday, hours before Nvidia’s quarterly earnings report: Since my departure, I’ve seen an outpouring of calls from NVIDIA’s employees, investors, business partners, and customers for me to return as CEO. Many continue to reach out to me directly as the company navigates complex technology, market, competitive, and geopolitical dynamics. NVIDIA is a once-in-a-generation compan
+- **Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online** — Spotify
+  - Link: https://www.spotify.com/ · Published: date not stated · Discovered: 2026-12-01T10:15:28.386Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Spotify is a digital music service that gives you access to millions of songs, podcasts, and audiobooks. Listen to your favorites online now.
+- **Xiaomi United States | Xiaomi Official Website** — Xiaomi
+  - Link: https://www.mi.com/ · Published: date not stated · Discovered: 2026-12-01T10:15:26.101Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using mi.com/us.
+- **Samsung India | Mobile | Tablets | TV | Home Appliances** — Samsung India
+  - Link: https://www.samsung.com/in · Published: date not stated · Discovered: 2026-12-01T10:15:19.285Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: This site uses cookies. By clicking ACCEPT or continuing to browse the site you are agreeing to our use of cookies. Find out more here
+- **Anthropic IPOs, Topping SpaceX for the Largest Ever** — Daring Fireball
+  - Link: https://www.techmeme.com/261118/p34 · Published: 2026-11-19T16:33:16.000Z · Discovered: 2026-12-01T10:15:42.758Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: My skepticism remains twofold: (a) there is no permanent moat around LLM technology, only a temporary one at the frontier that’s fueled by an enormous bubble pumped up by Jensen Huang at Nvidia ; (b) even if I’m wrong on the first part, this particular cult of religious freaks and weirdos isn’t fit to lead a public company. ★ ]]>
+- **Semafor: ‘Hours Before Huang’s Reinstatement, Trump Called Nvidia’s Board to Argue for His Return’** — Daring Fireball
+  - Link: https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvidia-ceo · Published: 2026-11-23T16:00:29.000Z · Discovered: 2026-12-01T10:15:42.465Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Rohan Goswami and Shelby Talcott, reporting for Semafor this morning: US President Donald Trump had dialed into Nvidia’s board meeting to argue for Jensen Huang’s return, hours before the company reinstated the ousted CEO, according to people familiar with the matter. [...] “President Trump was totally involved and this is a great decision by the NVIDIA board. We have to protect our geniuses,” Whi
+- **WhatsApp launches highly requested new feature for sending messages later** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/whatsapp-launches-highly-requested-new-feature-for-sending-messages-later · Published: 2026-11-25T18:32:29.000Z · Discovered: 2026-12-01T10:15:33.579Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: WhatsApp just announced that it is rolling out scheduled messages, which it says is one of users’ most requested features. Here are the details. more… ]]>
+- **iOS 27.3 adds limits for these advanced features, details here** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/ios-27-3-adds-limits-for-these-advanced-features-details-here · Published: 2026-11-27T14:50:41.000Z · Discovered: 2026-12-01T10:15:32.972Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: iOS 27.3 launches soon with a key change: certain advanced AI features will have daily usage limits. In an article posted on X , leaker pdfu details how this new system works. more… ]]>
+- **Trump Made Up to $15M on Nvidia Stock After Huang’s Return** — Daring Fireball
+  - Link: https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market · Published: 2026-11-24T23:07:02.000Z · Discovered: 2026-12-01T10:15:42.294Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The Guardian: Donald Trump made up to $15m (£11.5m) on his holdings of Nvidia stock after the US chipmaker’s share price soared on the surprise return of Jensen Huang as chief executive. [...] The US president’s financial disclosures to the Office of Government Ethics indicate he might have owned as many as 370,000 shares in Nvidia as of 30 September, the latest available data, in news first repor
+- **Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term** — Daring Fireball
+  - Link: https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident · Published: 2026-11-26T00:16:54.000Z · Discovered: 2026-12-01T10:15:42.220Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Fred Lambert, writing for Electrek: On August 7, 2018, Musk tweeted that he was “considering taking Tesla private at $420. Funding secured.” It wasn’t. Saudi Arabia’s Public Investment Fund had shown interest, but no deal or price had been agreed, and the take-private plan was dead within three weeks. The SEC sued Musk for securities fraud on September 27, 2018. The agency didn’t only ask for a fi
+- **Review: Aqara W200 supports Adaptive Temperature in HomeKit at a great price** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/aqara-w200-adaptive-temperature-thermostat-review · Published: 2026-11-27T18:26:36.000Z · Discovered: 2026-12-01T10:15:32.753Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Earlier this year, my wife and I bought our first house. Along with all the other exciting things, it’s also let me spend a lot of time testing new smart home gear. One of the most important and useful smart home accessories is a smart thermostat. Six months ago, I installed the Aqara Smart Thermostat W200 , and it’s been a fantastic addition to our smart home setup … especially because it support
+- **Anker&#8217;s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday · Published: 2026-11-28T22:42:16.000Z · Discovered: 2026-12-01T10:15:32.305Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Anker’s new MagGo Pro 2 power bank offers active cooling, 25W MagSafe fast charging, 10,000mAh of capacity, and a smart display – all in one package. Anker touts it as the fastest and coolest wireless power bank on the market. For Black Friday weekend, it’s on sale for 22% off, bringing it down to just $85.99 on Amazon . more… ]]>
+- **Nvidia and Trump’s State Capitalism** — Daring Fireball
+  - Link: https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c · Published: 2026-11-24T22:15:54.000Z · Discovered: 2026-12-01T10:15:42.309Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The Wall Street Journal Editorial Board: That doesn’t eliminate the heavy cost that Mr. Trump’s intervention will exact on the rule of law and national security. Mr. Trump is signaling that export controls are notional, and national security is subordinate to his political wishes. Recall how in 2025 he refused to follow a law passed by bipartisan majorities of Congress that banned TikTok based on 
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products · Published: 2026-11-30T12:59:11.580Z · Discovered: 2026-12-01T10:15:29.764Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses · Published: 2026-11-30T13:59:02.871Z · Discovered: 2026-12-01T10:15:29.743Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view · Published: 2026-11-30T15:29:05.869Z · Discovered: 2026-12-01T10:15:29.729Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay · Published: 2026-11-30T15:59:04.228Z · Discovered: 2026-12-01T10:15:29.712Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **The Talk Show: ‘Lick Fewer Things’** — Daring Fireball
+  - Link: https://daringfireball.net/thetalkshow/2026/11/30/ep-458 · Published: 2026-12-01T03:30:38.000Z · Discovered: 2026-12-01T10:15:42.106Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: David Pierce joins the show to discuss whether X marks the spot, or is just a stain on the social media carpet. Also: the ongoing soap opera at Nvidia. Sponsored by: Uncommon Goods : Out of the ordinary gifts, great for the holidays. Save 15% off your next purchase with this link. ★ ]]>
+- **** — AppleInsider
+  - Link: https://appleinsider.com/articles/26/11/18/adobe-black-friday-deals-slash-up-to-77-off-creative-cloud-pro-firefly-ai-tools · Published: 2026-11-30T14:06:30.000Z · Discovered: 2026-12-01T10:15:40.269Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Get Adobe Cyber Monday deals from $29.99 per month - Image credit: Adobe Everyone from hobbyists to creative professionals can benefit from an Adobe Creative Cloud subscription. It is filled with access to 20+ apps, plus there's Adobe Firefly for AI image and video creation. Adobe Cyber Monday sales make these products even more affordable and worthwhile. Don't wait around, the sale starts now and
+- **Anthropic Delays Next Claude Model, Wants Rivals to Follow** — MacRumors
+  - Link: https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay · Published: 2026-11-30T23:53:14.000Z · Discovered: 2026-12-01T10:15:35.676Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: announced today . Training will be pushed from November to January to tighten security and to give Anthropic time to make sure the model behaves as intended. Amodei says a six-week delay is "substantial" given the competition in the AI industry, but Anthropic is doing it proactively in the name of safety. There was no safety or security incident triggering the delay, and Amodei says new model trai
+- **SpaceX gives Cursor a new name and faster interface** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface · Published: 2026-11-30T18:56:06.000Z · Discovered: 2026-12-01T10:15:31.869Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app. more… ]]>
+- **MagSafe Monday: Anker’s MagStand puts three chargers into a stand that&#8217;s the size of a Coke can** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/30/anker-magstand · Published: 2026-11-30T19:30:00.000Z · Discovered: 2026-12-01T10:15:31.830Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Getting everything charged on your nightstand can be tricky without having a bunch of cables dangling around. The Anker MagStand Charging Station puts all of it into one stand about the size of a Coke can, with a Qi2.2 MagSave pad on top, a retractable USB-C cable, and a hidden USB-C port on the back. more… ]]>
+- **Strava’s 2026 fitness report reveals the year’s biggest workout trends** — 9to5Mac
+  - Link: https://9to5mac.com/2026/12/01/stravas-2026-fitness-report-reveals-the-years-biggest-workout-trends · Published: 2026-12-01T08:00:00.000Z · Discovered: 2026-12-01T10:15:31.489Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Strava today published its 13th Year in Sport Trend Report, offering an interesting look at the workout habits and fitness preferences of its global community of more than 250 million users. Here are the highlights. more… ]]>
+- **Jason Zengerle Profiles Treasury Secretary Scott Bessent for The New Yorker** — Daring Fireball
+  - Link: https://www.newyorker.com/magazine/2026/11/30/scott-bessent-profile · Published: 2026-11-24T15:43:21.000Z · Discovered: 2026-12-01T10:15:42.408Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Bessent comes across as a far more interesting man than I gave him credit for: But, in the past two years, Bessent has become one of the most consequential figures in the Trump Administration. A former White House official called him “the smartest person in the Administration, by far.” Jason Miller, a longtime Trump adviser, said, of the Treasury Secretary, “There’s no other person whose name come
+- **David Sacks’s Pool Boy Is Cocky** — Daring Fireball
+  - Link: https://www.threads.com/@karaswisher/post/DgGBe_XI147 · Published: 2026-11-24T16:30:58.000Z · Discovered: 2026-12-01T10:15:42.393Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Kara Swisher, linking to a clip of Jason Calacanis almost getting kicked off a panel on MS NOW: Jason Calacanis has been an unctuous toady and billionaire fellator for so long that it’s hard to imagine him being anything else. Nilay Patel was on the same panel, and here’s a smart clip of him handing Calacanis his bootlicking hat . Calacanis’s central argument is — no exaggeration — that the fate n
+- **Enron Employees Give Kenneth Lay a Standing Ovation Upon His Return as CEO in 2001** — Daring Fireball
+  - Link: https://www.threads.com/@meidastouch/post/DgGKhbTAka5 · Published: 2026-11-24T17:00:41.000Z · Discovered: 2026-12-01T10:15:42.379Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The big difference from the scene at Nvidia (“Jenron”) yesterday is the quality of the video. Here’s the Enron backstory if you’ve forgotten it or are too young to remember it. ★ ]]>
+- **Restoring a 1982 ‘Star Wars’ Poster From Japan** — Daring Fireball
+  - Link: https://www.instagram.com/p/DcUk0WjBwVI · Published: 2026-11-24T17:29:01.000Z · Discovered: 2026-12-01T10:15:42.367Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Speaking of Nilay Patel, he sent me this video with the comment “Some of the most Gruber shit I’ve ever seen.” It’s good to have friends who get you. ★ ]]>
+- **I Told You to Bet the Over** — Daring Fireball
+  - Link: https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?st=HzeUyV · Published: 2026-11-24T19:12:09.000Z · Discovered: 2026-12-01T10:15:42.355Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The Wall Street Journal, “The Frantic White House Push to Get Jensen Huang Back” (gift link): What followed were a frantic 48 hours in which the president, the vice president and other top administration officials relayed Blanche’s assurances to board members as they rushed to rescue a leader Trump hadn’t even heard of when he began his second term. “The response from the market has been very posi
+- **Patriotism, Trump-Style** — Daring Fireball
+  - Link: https://nypost.com/2026/11/23/us-news/trump-suggests-jensen-huang-could-have-moved-to-china-if-not-reinstated-as-nvidia-ceo-sex-sells-fellas · Published: 2026-11-24T22:06:56.000Z · Discovered: 2026-12-01T10:15:42.322Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Steven Nelson, writing for The New York Post: President Trump claimed Monday that Nvidia CEO Jensen Huang could have become a leader in China’s artificial intelligence industry if he hadn’t been reinstated to the US firm — telling CNBC in a phone interview that the 63-year-old has “got a little blood there” despite being born in Taiwan. “If we didn’t do this, I could see China coming in and saying
+- **20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain** — Daring Fireball
+  - Link: https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP · Published: 2026-11-25T16:22:27.000Z · Discovered: 2026-12-01T10:15:42.270Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Damian Paletta, writing for The Wall Street Journal (gift link): Trump disclosed in a Monday CNBC interview that he had “protected” Elon Musk in his first term, though he didn’t detail how. “I protected Elon in my first term, very big. Elon was protected. I talk about it, and I’m proud of Elon. I love Elon. I think he’s great. You know, 80% super genius, 20% he has other problems, but I tell him t
+- **‘The Life of a Composer’** — Daring Fireball
+  - Link: https://composer.pablostanley.com/ · Published: 2026-11-25T17:04:06.000Z · Discovered: 2026-12-01T10:15:42.257Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Via Marcin Wichary , who writes: Designer Pablo Stanley created a really fun interactive exploration of what it takes to create a seemingly simple “composer” (industry’s jargon for a more sophisticated input field or things like it). [...] Also, I am burying the lede: it’s a really enjoyable and well-crafted experience — don’t miss the sound and music! — and this unique way of talking about interf
+- **‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’** — Daring Fireball
+  - Link: https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html · Published: 2026-11-25T22:31:10.000Z · Discovered: 2026-12-01T10:15:42.244Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: CNBC: But Trump’s jubilation stands in stark contrast to the reaction from even his staunchest allies on Capitol Hill, who recoiled after the reinstatement and vowed to continue their investigations into Huang — whose relationship with a potential Chinese intelligence asset they fear may have jeopardized U.S. national security. “The risk remains that there could be information that a Chinese spy k
+- **1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata** — Daring Fireball
+  - Link: https://1password.com/blog/update-on-nov-2026-security-incident · Published: 2026-11-25T22:52:37.000Z · Discovered: 2026-12-01T10:15:42.232Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: 1Password: An attacker gained access to some of our backend systems and copied a limited amount of customer account information from a subset of our customers, including the names and email addresses that customers use to sign into 1Password. Your vault data, the items in them, and the keys that protect them are safe and were not affected. 1Password does not have access to your password or secret 
+- **1Password confirms security incident, here’s what you need to know** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/25/1password-confirms-security-incident-heres-what-you-need-to-know · Published: 2026-11-25T23:30:05.000Z · Discovered: 2026-12-01T10:15:33.456Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Password management platform 1Password today disclosed a security incident in which an attacker gained access to internal systems and stole select customer account information. Here are the details. more… ]]>
+- **Proton Pass is up to 60% off for Black Friday, and it does way more than just store your passwords** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/proton-pass-is-up-to-60-off-for-black-friday-and-it-does-way-more-than-just-store-your-passwords-sponsored · Published: 2026-11-26T12:00:00.000Z · Discovered: 2026-12-01T10:15:33.373Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: There’s a familiar interruption that comes with shopping online: you’ve found what you want, you’re ready to check out, and the store asks you to sign in. Was this the account with your usual password? Did you change it last time? Is it easier to reset it again? Proton Pass is designed to take that friction out of your day. It creates strong, unique passwords, remembers them for you, and fills the
+- **X finally gets six parental controls for teen accounts, but kids must consent** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/26/x-finally-gets-six-parental-controls-for-teen-accounts-but-kids-must-consent · Published: 2026-11-26T12:19:54.000Z · Discovered: 2026-12-01T10:15:33.330Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Most social media platforms have long had parental controls to give oversight into the ways teens are using the service and to ensure they get appropriate content in their feeds. X has finally joined the party. A parent or guardian now has control over six different aspects of the teen account, though the teenager does have to agree to permit it … more… ]]>
+- **WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface** — 9to5Mac
+  - Link: https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface · Published: 2026-11-27T22:30:06.000Z · Discovered: 2026-12-01T10:15:32.550Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: In addition to officially announcing support for in-app travel eSIM purchases, WhatsApp is now reportedly testing two new features on iOS. Here are the details. more… ]]>
+- **In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves** — 9to5Mac
+  - Link: https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals · Published: 2026-11-27T23:58:36.000Z · Discovered: 2026-12-01T10:15:32.529Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The main event Amazon Black Friday sale is flying , and, much like some of you, we didn’t quite finish up our shopping during yesterday’s wild sale. For Black Friday edition of In My cart we are sharing with everyone the deals we are about to or have already checked out with today. From Amazon’s new Echo Time and Aulumu’s G05 Pro to a brick built Statue of Liberty and the LEGO Icons Project Hail M
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results · Published: 2026-11-02T21:30:04.319Z · Discovered: 2026-12-01T10:15:29.928Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/redesigned-health-app-expands-language-support · Published: 2026-11-03T18:24:58.012Z · Discovered: 2026-12-01T10:15:29.916Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026 · Published: 2026-11-09T15:59:09.485Z · Discovered: 2026-12-01T10:15:29.905Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup · Published: 2026-11-10T14:59:45.256Z · Discovered: 2026-12-01T10:15:29.891Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature · Published: 2026-11-10T16:00:26.015Z · Discovered: 2026-12-01T10:15:29.877Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-homeview-available-today · Published: 2026-11-13T13:59:07.218Z · Discovered: 2026-12-01T10:15:29.865Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health · Published: 2026-11-16T01:18:33.934Z · Discovered: 2026-12-01T10:15:29.847Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year · Published: 2026-11-17T10:59:28.025Z · Discovered: 2026-12-01T10:15:29.835Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend · Published: 2026-11-17T16:59:36.179Z · Discovered: 2026-12-01T10:15:29.819Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists · Published: 2026-11-18T13:59:20.769Z · Discovered: 2026-12-01T10:15:29.802Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series · Published: 2026-11-19T15:59:07.903Z · Discovered: 2026-12-01T10:15:29.786Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today · Published: 2026-10-26T18:37:30.189Z · Discovered: 2026-12-01T10:15:30.005Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools · Published: 2026-10-27T12:58:45.444Z · Discovered: 2026-12-01T10:15:29.982Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6 · Published: 2026-10-27T12:59:15.245Z · Discovered: 2026-12-01T10:15:29.968Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6 · Published: 2026-10-27T12:59:39.082Z · Discovered: 2026-12-01T10:15:29.955Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **** — Apple Newsroom RSS
+  - Link: https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display · Published: 2026-10-28T17:09:28.430Z · Discovered: 2026-12-01T10:15:29.943Z
+  - Status: verified · Credibility 90 · Evidence 60
+- **★ Touch and Glow** — Daring Fireball
+  - Link: https://daringfireball.net/2026/11/touch_and_glow · Published: 2026-11-06T19:50:46.000Z · Discovered: 2026-12-01T10:15:42.927Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: I’m not cut out for Los Angeles. It’s hard not to love the place, though. The weather is absurd. The people in LA, by and large, don’t believe in bad weather. It’s like a legend to them, like hearing about the Irish Potato Famine. Angelenos are friendly and good looking. The food is good and varied. But you really do need to drive everywhere. Trips from any one part of the city to another invariab
+- **‘Meet the Anthropic Researcher Behind Silicon Valley’s “Consensual Non-Consent” Orgies’** — Daring Fireball
+  - Link: https://freebeacon.com/america/horrifying-meet-the-anthropic-researcher-behind-silicon-valleys-consensual-non-consent-orgies · Published: 2026-11-16T23:51:54.000Z · Discovered: 2026-12-01T10:15:42.882Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Aaron Sibarium, writing for The Free Beacon: Paul Crowley, a cybersecurity researcher at Anthropic, is listed as a manager of Red Means No LLC, which says that its parties are “designed to be spaces to … ignore the ‘nos’ of others.” Participants can use a safe word, “red,” to end an encounter but give “default consent” to “spanking,” “wrestling,” and “light pain” by entering the orgy, according to
+- **★ The 50-Yard Line** — Daring Fireball
+  - Link: https://daringfireball.net/2026/11/the_50-yard_line · Published: 2026-11-18T20:42:23.000Z · Discovered: 2026-12-01T10:15:42.782Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Ever since the Huang/Nvidia scandal erupted, I’ve been thinking about a short post I wrote back in March, under the headline “ Jensen Huang Doesn’t Smell Anything ”: Nvidia CEO Jensen Huang, during an on-stage interview at The Hill & Valley Forum last summer , was asked “What do you see as America’s unique advantages that other countries don’t have?” His answer, after taking a moment to think, “Am
+- **Grand Theft Auto 6** — Daring Fireball
+  - Link: https://www.theverge.com/games/1035801/grand-theft-auto-6-review?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjJ2dm1YT25YaEwiLCJwIjoiL2dhbWVzLzEwMzU4MDEvZ3JhbmQtdGhlZnQtYXV0by02LXJldmlldyIsImV4cCI6MTc5NTU1MTkzNiwiaWF0IjoxNzk1MTE5OTM2fQ.XQt8Qcs5vUE3Paa_aDtLGeZOo2ZDaOU7mB0dTBzXrrQ · Published: 2026-11-19T20:30:10.000Z · Discovered: 2026-12-01T10:15:42.737Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Andrew Webster, The Verge (gift link): How do you follow a game like Grand Theft Auto V ? Thirteen years ago, Rockstar’s crime-fueled epic went on to redefine what an open-world game could be and became an enormous success, selling more than 230 million copies across three generations of game consoles. It sits just behind Tetris and Minecraft on the list of the best-selling games of all time, and 
+- **The U.S. — Utterly Predictably — Has Lost Measles Elimination Status Under Trump and RFK Jr.** — Daring Fireball
+  - Link: https://www.wsj.com/health/measles-is-back-it-will-take-years-to-eliminate-it-again-9971736e?st=GKiu3E · Published: 2026-11-21T18:28:22.000Z · Discovered: 2026-12-01T10:15:42.628Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Sumathi Reddy, writing for The Wall Street Journal (gift link): The U.S.’s loss of what is known as measles-elimination status is a massive public-health defeat that begs a question: How long will it take to regain it? Based on other countries’ experience it could be up to five years, say doctors and epidemiologists. But that assumes the federal government is a robust and willing participant proac
+- **Ivy** — Daring Fireball
+  - Link: https://semantical.com/ · Published: 2026-11-22T23:04:30.000Z · Discovered: 2026-12-01T10:15:42.581Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: My thanks to Semantical for sponsoring DF last week to promote Ivy, the to-do list that ends. Typical to-do lists run forever. Ivy runs for one day. The concept is delightfully simple, but very effective. Each morning you make of list of things to do today, adding new items or pulling from a list of “ideas”. At the end of the day, whatever was left undone from your list goes back into the pool of 
+- **Nvidia Board Reinstates Jensen Huang** — Daring Fireball
+  - Link: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director · Published: 2026-11-23T14:43:27.000Z · Discovered: 2026-12-01T10:15:42.555Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Nvidia Newsroom: Nvidia today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead Nvidia. In
+- **Elon Musk Claims to Be Unfamiliar With MAGA** — Daring Fireball
+  - Link: https://www.usatoday.com/story/opinion/columnist/2026/11/19/musk-maga-trump-republicans-billionaires/92855121007 · Published: 2026-11-23T15:16:35.000Z · Discovered: 2026-12-01T10:15:42.490Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Rex Huppke, writing at USA Today: As the latest rich schmuck trying to pivot away from President Donald Trump and the electorally walloped GOP, Musk said : “I’m not sure what MAGA means, but if that means sort of blind adherence to a set of policies by the Republican Party, then I certainly don’t have that.” What are you talking about, you strange man? My dude paraded around in a MAGA hat , spoke 
+- **Donald Trump on Jensen Huang’s Reinstatement at Nvidia** — Daring Fireball
+  - Link: https://truthsocial.com/@realDonaldTrump/posts/117666713950631493 · Published: 2026-11-23T17:22:03.000Z · Discovered: 2026-12-01T10:15:42.453Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: The President of the United States, on his blog, at 11:30am today: He posted this after spending 50 minutes on a phone interview with CNBC in which he took credit for “the deal” to reinstate Huang. I must say, it does capture the moment. ★ ]]>
+- **Jensen Huang Returns to Work** — Daring Fireball
+  - Link: https://www.businessinsider.com/jensen-huang-returns-to-nvidia-hq-im-terribly-sorry-2026-11 · Published: 2026-11-23T23:53:25.000Z · Discovered: 2026-12-01T10:15:42.439Z
+  - Status: interpretation · Credibility 60 · Evidence 60
+  - Snippet: Geoff Weiss, reporting for Business Insider: Nvidia employees gathered at headquarters to mark the moment, chanting “Jensen! Jensen!” as he arrived back at the office, according to a person familiar with the scene. The crowd was so packed that employees jostled for a glimpse. Rather than his signature black leather jacket, the source said he appeared to be wearing a navy cotton coat. Huang put his
