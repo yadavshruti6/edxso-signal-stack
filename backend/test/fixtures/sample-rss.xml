@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Test Feed — Example News</title>
+    <link>https://example.com/news</link>
+    <description>Sample RSS fixture for unit tests (test data only, not real research).</description>
+    <item>
+      <title>Acme launches new AI tutoring feature for students</title>
+      <link>https://example.com/news/acme-launches-ai-tutoring</link>
+      <pubDate>Mon, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Acme announced the launch of an AI tutoring feature, expanding its product line for undergraduate students.</description>
+    </item>
+    <item>
+      <title>Regulator fines rival EdTech firm over misleading ads</title>
+      <link>https://example.com/news/regulator-fines-rival</link>
+      <pubDate>Sun, 30 Nov 2026 10:30:00 GMT</pubDate>
+      <description>The regulator imposed a fine on a rival firm after finding misleading advertising claims.</description>
+    </item>
+    <item>
+      <title>Weekly market roundup: edtech funding slows</title>
+      <link>https://example.com/news/edtech-funding-slows</link>
+      <pubDate>Sat, 29 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A roundup of funding activity in the education technology sector this week.</description>
+    </item>
+  </channel>
+</rss>
